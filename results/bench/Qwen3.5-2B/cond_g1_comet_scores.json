@@ -1,0 +1,154 @@
+{
+  "model": "Qwen3.5-2B",
+  "task": "mt-comet",
+  "n": 14968,
+  "overall": {
+    "comet": 0.7883649831184771
+  },
+  "per_lang": {
+    "dani1285": {
+      "scores": {
+        "comet": 0.8695253757635752
+      },
+      "n": 150,
+      "lang_name": "Danish",
+      "family": "Indo-European"
+    },
+    "dutc1256": {
+      "scores": {
+        "comet": 0.839940288968115
+      },
+      "n": 664,
+      "lang_name": "Dutch",
+      "family": "Indo-European"
+    },
+    "finn1318": {
+      "scores": {
+        "comet": 0.828369181267783
+      },
+      "n": 833,
+      "lang_name": "Finnish",
+      "family": "Uralic"
+    },
+    "hebr1245": {
+      "scores": {
+        "comet": 0.7955299851024713
+      },
+      "n": 403,
+      "lang_name": "Modern Hebrew",
+      "family": "Afro-Asiatic"
+    },
+    "hind1269": {
+      "scores": {
+        "comet": 0.8063018289224015
+      },
+      "n": 191,
+      "lang_name": "Hindi",
+      "family": "Indo-European"
+    },
+    "hung1274": {
+      "scores": {
+        "comet": 0.8378981634029825
+      },
+      "n": 489,
+      "lang_name": "Hungarian",
+      "family": "Uralic"
+    },
+    "indo1316": {
+      "scores": {
+        "comet": 0.8473985873517536
+      },
+      "n": 525,
+      "lang_name": "Standard Indonesian",
+      "family": "Austronesian"
+    },
+    "ital1282": {
+      "scores": {
+        "comet": 0.8544737623959053
+      },
+      "n": 492,
+      "lang_name": "Italian",
+      "family": "Indo-European"
+    },
+    "kore1280": {
+      "scores": {
+        "comet": 0.7124856182038785
+      },
+      "n": 2000,
+      "lang_name": "Korean",
+      "family": "Koreanic"
+    },
+    "mand1415": {
+      "scores": {
+        "comet": 0.732466937623918
+      },
+      "n": 2000,
+      "lang_name": "Mandarin Chinese",
+      "family": "Sino-Tibetan"
+    },
+    "nucl1301": {
+      "scores": {
+        "comet": 0.813731690779308
+      },
+      "n": 729,
+      "lang_name": "Turkish",
+      "family": "Turkic"
+    },
+    "nucl1643": {
+      "scores": {
+        "comet": 0.7347025565048317
+      },
+      "n": 1925,
+      "lang_name": "Japanese",
+      "family": "Japonic"
+    },
+    "roma1327": {
+      "scores": {
+        "comet": 0.7917679273549405
+      },
+      "n": 179,
+      "lang_name": "Romanian",
+      "family": "Indo-European"
+    },
+    "russ1263": {
+      "scores": {
+        "comet": 0.8090607712840007
+      },
+      "n": 743,
+      "lang_name": "Russian",
+      "family": "Indo-European"
+    },
+    "stan1288": {
+      "scores": {
+        "comet": 0.8273318987670738
+      },
+      "n": 619,
+      "lang_name": "Spanish",
+      "family": "Indo-European"
+    },
+    "stan1290": {
+      "scores": {
+        "comet": 0.836867316271046
+      },
+      "n": 753,
+      "lang_name": "French",
+      "family": "Indo-European"
+    },
+    "stan1295": {
+      "scores": {
+        "comet": 0.8354051390141248
+      },
+      "n": 2000,
+      "lang_name": "German",
+      "family": "Indo-European"
+    },
+    "swed1254": {
+      "scores": {
+        "comet": 0.802491708116217
+      },
+      "n": 273,
+      "lang_name": "Swedish",
+      "family": "Indo-European"
+    }
+  }
+}

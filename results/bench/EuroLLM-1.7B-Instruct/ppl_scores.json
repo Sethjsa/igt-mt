@@ -1,0 +1,3168 @@
+{
+  "_meta": {
+    "split": "test",
+    "max_per_lang": 2000,
+    "model": "utter-project/EuroLLM-1.7B-Instruct",
+    "n_languages": 395
+  },
+  "abaz1241": {
+    "ppl": 2274.9301,
+    "bpc": 6.741605,
+    "iso3": "abq",
+    "lang_name": "Abaza",
+    "n": 51,
+    "n_skipped": 0
+  },
+  "abkh1244": {
+    "ppl": 1598.4008,
+    "bpc": 7.495241,
+    "iso3": "abk",
+    "lang_name": "Abkhaz",
+    "n": 24,
+    "n_skipped": 0
+  },
+  "abui1241": {
+    "ppl": 5647.8002,
+    "bpc": 4.765801,
+    "iso3": "abz",
+    "lang_name": "Abui",
+    "n": 42,
+    "n_skipped": 0
+  },
+  "achi1257": {
+    "ppl": 4961.2982,
+    "bpc": 5.105466,
+    "iso3": "ace",
+    "lang_name": "Acehnese",
+    "n": 10,
+    "n_skipped": 0
+  },
+  "afri1274": {
+    "ppl": 2955.15,
+    "bpc": 3.516202,
+    "iso3": "afr",
+    "lang_name": "Afrikaans",
+    "n": 325,
+    "n_skipped": 0
+  },
+  "agut1237": {
+    "ppl": 5120.4476,
+    "bpc": 4.518087,
+    "iso3": "agn",
+    "lang_name": "Agutaynen",
+    "n": 12,
+    "n_skipped": 0
+  },
+  "aika1237": {
+    "ppl": 2141.631,
+    "bpc": 5.444669,
+    "iso3": "tba",
+    "lang_name": "Aikanã",
+    "n": 138,
+    "n_skipped": 0
+  },
+  "aime1238": {
+    "ppl": 437.0895,
+    "bpc": 5.281441,
+    "iso3": "ail",
+    "lang_name": "Aimele",
+    "n": 23,
+    "n_skipped": 0
+  },
+  "ainu1240": {
+    "ppl": 4934.2453,
+    "bpc": 4.562302,
+    "iso3": "ain",
+    "lang_name": "Hokkaido Ainu",
+    "n": 2000,
+    "n_skipped": 0
+  },
+  "ainu1252": {
+    "ppl": 11043.8846,
+    "bpc": 5.252702,
+    "iso3": "ain",
+    "lang_name": "Ainu",
+    "n": 10,
+    "n_skipped": 0
+  },
+  "akan1250": {
+    "ppl": 1263.9938,
+    "bpc": 5.52453,
+    "iso3": "aka",
+    "lang_name": "Akan",
+    "n": 227,
+    "n_skipped": 0
+  },
+  "alam1246": {
+    "ppl": 7234.2537,
+    "bpc": 5.927817,
+    "iso3": "amp",
+    "lang_name": "Alamblak",
+    "n": 18,
+    "n_skipped": 0
+  },
+  "amar1273": {
+    "ppl": 5445.631,
+    "bpc": 5.263134,
+    "iso3": "aaz",
+    "lang_name": "Amarasi",
+    "n": 45,
+    "n_skipped": 0
+  },
+  "amel1241": {
+    "ppl": 6315.0661,
+    "bpc": 5.053495,
+    "iso3": "aey",
+    "lang_name": "Amele",
+    "n": 54,
+    "n_skipped": 0
+  },
+  "amha1245": {
+    "ppl": 1640.0833,
+    "bpc": 6.111603,
+    "iso3": "amh",
+    "lang_name": "Amharic",
+    "n": 28,
+    "n_skipped": 0
+  },
+  "anci1242": {
+    "ppl": 3537.3947,
+    "bpc": 5.136501,
+    "iso3": "grc",
+    "lang_name": "Ionic-Attic Ancient Greek",
+    "n": 31,
+    "n_skipped": 0
+  },
+  "apah1238": {
+    "ppl": 11277.5572,
+    "bpc": 4.846325,
+    "iso3": "yac",
+    "lang_name": "Apahapsili",
+    "n": 487,
+    "n_skipped": 0
+  },
+  "arab1395": {
+    "ppl": 1341.9717,
+    "bpc": 5.195069,
+    "iso3": "ayh",
+    "lang_name": "Arabic",
+    "n": 148,
+    "n_skipped": 0
+  },
+  "arap1274": {
+    "ppl": 1094.0199,
+    "bpc": 4.799176,
+    "iso3": "arp",
+    "lang_name": "Arapaho",
+    "n": 2000,
+    "n_skipped": 0
+  },
+  "arta1239": {
+    "ppl": 4152.7899,
+    "bpc": 4.947784,
+    "iso3": "atz",
+    "lang_name": "Arta",
+    "n": 106,
+    "n_skipped": 0
+  },
+  "atay1247": {
+    "ppl": 2634.2314,
+    "bpc": 5.363514,
+    "iso3": "tay",
+    "lang_name": "Atayal",
+    "n": 56,
+    "n_skipped": 0
+  },
+  "atin1240": {
+    "ppl": 5849.0877,
+    "bpc": 5.252327,
+    "iso3": "lzz",
+    "lang_name": "Atina-Pazar",
+    "n": 60,
+    "n_skipped": 0
+  },
+  "avar1256": {
+    "ppl": 6891.0428,
+    "bpc": 6.255717,
+    "iso3": "ava",
+    "lang_name": "Avar",
+    "n": 13,
+    "n_skipped": 0
+  },
+  "avat1244": {
+    "ppl": 540.0366,
+    "bpc": 5.777182,
+    "iso3": "avn",
+    "lang_name": "Avatime",
+    "n": 53,
+    "n_skipped": 0
+  },
+  "bagi1246": {
+    "ppl": 1864.6782,
+    "bpc": 3.947933,
+    "iso3": "bmi",
+    "lang_name": "Bagirmi",
+    "n": 10,
+    "n_skipped": 0
+  },
+  "baha1260": {
+    "ppl": 790.8064,
+    "bpc": 2.299074,
+    "iso3": "bah",
+    "lang_name": "Bahamas Creole English",
+    "n": 68,
+    "n_skipped": 0
+  },
+  "bali1278": {
+    "ppl": 5239.3345,
+    "bpc": 4.619936,
+    "iso3": "ban",
+    "lang_name": "Balinese",
+    "n": 84,
+    "n_skipped": 0
+  },
+  "balk1252": {
+    "ppl": 3319.0576,
+    "bpc": 4.202016,
+    "iso3": "rmn",
+    "lang_name": "Balkan Romani",
+    "n": 264,
+    "n_skipped": 0
+  },
+  "bamb1262": {
+    "ppl": 3861.7929,
+    "bpc": 7.315063,
+    "iso3": "myf",
+    "lang_name": "Bambassi",
+    "n": 65,
+    "n_skipped": 0
+  },
+  "bang1341": {
+    "ppl": 5416.1292,
+    "bpc": 4.71346,
+    "iso3": "ndi",
+    "lang_name": "Bangla",
+    "n": 18,
+    "n_skipped": 0
+  },
+  "barg1250": {
+    "ppl": 145.4777,
+    "bpc": 5.068914,
+    "iso3": "bxr",
+    "lang_name": "Barguzin",
+    "n": 55,
+    "n_skipped": 0
+  },
+  "basq1248": {
+    "ppl": 4066.7476,
+    "bpc": 4.543385,
+    "iso3": "eus",
+    "lang_name": "Basque",
+    "n": 194,
+    "n_skipped": 0
+  },
+  "bata1298": {
+    "ppl": 9435.0788,
+    "bpc": 5.09577,
+    "iso3": "ifb",
+    "lang_name": "Batad Ifugao",
+    "n": 18,
+    "n_skipped": 0
+  },
+  "bava1246": {
+    "ppl": 5578.145,
+    "bpc": 4.581053,
+    "iso3": "bar",
+    "lang_name": "Bavarian",
+    "n": 36,
+    "n_skipped": 0
+  },
+  "beja1238": {
+    "ppl": 1613.7176,
+    "bpc": 6.297706,
+    "iso3": "bej",
+    "lang_name": "Beja",
+    "n": 1270,
+    "n_skipped": 0
+  },
+  "belh1239": {
+    "ppl": 2001.5488,
+    "bpc": 5.850125,
+    "iso3": "byw",
+    "lang_name": "Belhariya",
+    "n": 64,
+    "n_skipped": 0
+  },
+  "beng1280": {
+    "ppl": 9164.9407,
+    "bpc": 5.281678,
+    "iso3": "ben",
+    "lang_name": "Bengali",
+    "n": 71,
+    "n_skipped": 0
+  },
+  "berb1259": {
+    "ppl": 1383.8881,
+    "bpc": 4.649178,
+    "iso3": "brc",
+    "lang_name": "Berbice Creole Dutch",
+    "n": 221,
+    "n_skipped": 0
+  },
+  "bini1246": {
+    "ppl": 1346.3125,
+    "bpc": 6.733879,
+    "iso3": "bin",
+    "lang_name": "Bini",
+    "n": 195,
+    "n_skipped": 0
+  },
+  "bora1263": {
+    "ppl": 1103.7476,
+    "bpc": 5.372264,
+    "iso3": "boa",
+    "lang_name": "Bora",
+    "n": 443,
+    "n_skipped": 0
+  },
+  "bret1244": {
+    "ppl": 11408.0074,
+    "bpc": 4.922834,
+    "iso3": "bre",
+    "lang_name": "Breton",
+    "n": 13,
+    "n_skipped": 0
+  },
+  "buku1249": {
+    "ppl": 2811.2773,
+    "bpc": 4.442141,
+    "iso3": "bxk",
+    "lang_name": "Bukusu",
+    "n": 114,
+    "n_skipped": 0
+  },
+  "bulg1262": {
+    "ppl": 4563.6328,
+    "bpc": 4.282037,
+    "iso3": "bul",
+    "lang_name": "Bulgarian",
+    "n": 27,
+    "n_skipped": 0
+  },
+  "buli1254": {
+    "ppl": 1178.7865,
+    "bpc": 6.154934,
+    "iso3": "bwu",
+    "lang_name": "Buli (Ghana)",
+    "n": 40,
+    "n_skipped": 0
+  },
+  "capp1239": {
+    "ppl": 2517.1345,
+    "bpc": 5.164069,
+    "iso3": "cpg",
+    "lang_name": "Cappadocian Greek",
+    "n": 40,
+    "n_skipped": 0
+  },
+  "cayu1261": {
+    "ppl": 1763.8811,
+    "bpc": 8.270097,
+    "iso3": "cay",
+    "lang_name": "Cayuga",
+    "n": 2000,
+    "n_skipped": 0
+  },
+  "cebu1242": {
+    "ppl": 7533.0481,
+    "bpc": 4.664841,
+    "iso3": "ceb",
+    "lang_name": "Cebuano",
+    "n": 11,
+    "n_skipped": 0
+  },
+  "cent1812": {
+    "ppl": 12072.7507,
+    "bpc": 5.0848,
+    "iso3": "vep",
+    "lang_name": "Central Veps",
+    "n": 33,
+    "n_skipped": 0
+  },
+  "cent2127": {
+    "ppl": 6301.9937,
+    "bpc": 5.212156,
+    "iso3": "esu",
+    "lang_name": "Central Alaskan Yupik",
+    "n": 28,
+    "n_skipped": 0
+  },
+  "chad1249": {
+    "ppl": 368.6736,
+    "bpc": 3.448666,
+    "iso3": "shu",
+    "lang_name": "Chadian Arabic",
+    "n": 11,
+    "n_skipped": 0
+  },
+  "cham1312": {
+    "ppl": 3316.3017,
+    "bpc": 4.802095,
+    "iso3": "cha",
+    "lang_name": "Chamorro",
+    "n": 88,
+    "n_skipped": 0
+  },
+  "chav1241": {
+    "ppl": 5902.4804,
+    "bpc": 5.048867,
+    "iso3": "cbk",
+    "lang_name": "Chavacano",
+    "n": 80,
+    "n_skipped": 0
+  },
+  "chhi1245": {
+    "ppl": 2812.2393,
+    "bpc": 5.334313,
+    "iso3": "ctn",
+    "lang_name": "Chintang",
+    "n": 10,
+    "n_skipped": 0
+  },
+  "chic1270": {
+    "ppl": 8133.0903,
+    "bpc": 5.09718,
+    "iso3": "cic",
+    "lang_name": "Chickasaw",
+    "n": 11,
+    "n_skipped": 0
+  },
+  "choc1276": {
+    "ppl": 6151.2661,
+    "bpc": 5.004074,
+    "iso3": "cho",
+    "lang_name": "Choctaw",
+    "n": 39,
+    "n_skipped": 0
+  },
+  "chol1282": {
+    "ppl": 2873.7338,
+    "bpc": 6.007599,
+    "iso3": "ctu",
+    "lang_name": "Chol",
+    "n": 56,
+    "n_skipped": 0
+  },
+  "chuk1273": {
+    "ppl": 1437.0153,
+    "bpc": 6.09802,
+    "iso3": "ckt",
+    "lang_name": "Chukchi",
+    "n": 69,
+    "n_skipped": 0
+  },
+  "copt1239": {
+    "ppl": 5282.0407,
+    "bpc": 6.066403,
+    "iso3": "cop",
+    "lang_name": "Coptic",
+    "n": 53,
+    "n_skipped": 0
+  },
+  "crow1244": {
+    "ppl": 3888.8874,
+    "bpc": 5.487938,
+    "iso3": "cro",
+    "lang_name": "Crow",
+    "n": 11,
+    "n_skipped": 0
+  },
+  "cupe1243": {
+    "ppl": 2654.2333,
+    "bpc": 5.493895,
+    "iso3": "cup",
+    "lang_name": "Cupeño",
+    "n": 11,
+    "n_skipped": 0
+  },
+  "cusc1236": {
+    "ppl": 2949.7775,
+    "bpc": 4.483766,
+    "iso3": "quz",
+    "lang_name": "Cusco Quechua",
+    "n": 180,
+    "n_skipped": 0
+  },
+  "czec1258": {
+    "ppl": 1309.9669,
+    "bpc": 3.905232,
+    "iso3": "ces",
+    "lang_name": "Czech",
+    "n": 92,
+    "n_skipped": 0
+  },
+  "daka1243": {
+    "ppl": 7610.2885,
+    "bpc": 5.185524,
+    "iso3": "bpa",
+    "lang_name": "Dakaka",
+    "n": 70,
+    "n_skipped": 0
+  },
+  "dama1278": {
+    "ppl": 2104.4574,
+    "bpc": 5.468414,
+    "iso3": "idb",
+    "lang_name": "Daman-Diu Portuguese",
+    "n": 77,
+    "n_skipped": 0
+  },
+  "dani1285": {
+    "ppl": 669.3377,
+    "bpc": 2.683743,
+    "iso3": "dan",
+    "lang_name": "Danish",
+    "n": 150,
+    "n_skipped": 0
+  },
+  "dann1241": {
+    "ppl": 77.3892,
+    "bpc": 7.153416,
+    "iso3": "daf",
+    "lang_name": "Dan",
+    "n": 20,
+    "n_skipped": 0
+  },
+  "darg1241": {
+    "ppl": 2902.0976,
+    "bpc": 5.721009,
+    "iso3": "dar",
+    "lang_name": "North-Central Dargwa",
+    "n": 531,
+    "n_skipped": 0
+  },
+  "dido1241": {
+    "ppl": 1061.3439,
+    "bpc": 5.182957,
+    "iso3": "ddo",
+    "lang_name": "Tsez",
+    "n": 2000,
+    "n_skipped": 0
+  },
+  "dier1241": {
+    "ppl": 1832.8357,
+    "bpc": 4.562796,
+    "iso3": "dif",
+    "lang_name": "Dieri",
+    "n": 29,
+    "n_skipped": 0
+  },
+  "dink1262": {
+    "ppl": 1284.3612,
+    "bpc": 8.712268,
+    "iso3": "din",
+    "lang_name": "Dinka",
+    "n": 44,
+    "n_skipped": 0
+  },
+  "djin1251": {
+    "ppl": 2931.5268,
+    "bpc": 4.353981,
+    "iso3": "jig",
+    "lang_name": "Jingulu",
+    "n": 100,
+    "n_skipped": 0
+  },
+  "dogr1252": {
+    "ppl": 710.5919,
+    "bpc": 7.43809,
+    "iso3": "dgr",
+    "lang_name": "Dogrib",
+    "n": 29,
+    "n_skipped": 0
+  },
+  "dolg1241": {
+    "ppl": 1379.6482,
+    "bpc": 4.979985,
+    "iso3": "dlg",
+    "lang_name": "Dolgan",
+    "n": 2000,
+    "n_skipped": 0
+  },
+  "drun1238": {
+    "ppl": 2385.3688,
+    "bpc": 8.136065,
+    "iso3": "duu",
+    "lang_name": "Drung",
+    "n": 53,
+    "n_skipped": 0
+  },
+  "dutc1256": {
+    "ppl": 522.3651,
+    "bpc": 2.396451,
+    "iso3": "nld",
+    "lang_name": "Dutch",
+    "n": 664,
+    "n_skipped": 0
+  },
+  "east1436": {
+    "ppl": 2616.4763,
+    "bpc": 6.072161,
+    "iso3": "nep",
+    "lang_name": "Eastern Pahari",
+    "n": 13,
+    "n_skipped": 0
+  },
+  "east2295": {
+    "ppl": 4047.3681,
+    "bpc": 4.155176,
+    "iso3": "ydd",
+    "lang_name": "Eastern Yiddish",
+    "n": 15,
+    "n_skipped": 0
+  },
+  "east2379": {
+    "ppl": 4395.0582,
+    "bpc": 4.708365,
+    "iso3": "aer",
+    "lang_name": "Eastern Arrernte",
+    "n": 10,
+    "n_skipped": 0
+  },
+  "east2534": {
+    "ppl": 4893.5986,
+    "bpc": 4.927296,
+    "iso3": "ike",
+    "lang_name": "Eastern Canadian Inuktitut",
+    "n": 178,
+    "n_skipped": 0
+  },
+  "east2542": {
+    "ppl": 3076.3644,
+    "bpc": 5.127252,
+    "iso3": "ojg",
+    "lang_name": "Eastern Ojibwa",
+    "n": 13,
+    "n_skipped": 0
+  },
+  "east2652": {
+    "ppl": 5185.2451,
+    "bpc": 5.849574,
+    "iso3": "hae",
+    "lang_name": "Eastern Oromo",
+    "n": 17,
+    "n_skipped": 0
+  },
+  "east2879": {
+    "ppl": 958.2944,
+    "bpc": 6.266002,
+    "iso3": "east2879",
+    "lang_name": "East Mansi",
+    "n": 16,
+    "n_skipped": 0
+  },
+  "egyp1253": {
+    "ppl": 4667.4517,
+    "bpc": 4.923571,
+    "iso3": "arz",
+    "lang_name": "Egyptian Arabic",
+    "n": 13,
+    "n_skipped": 0
+  },
+  "erzy1239": {
+    "ppl": 2054.847,
+    "bpc": 5.39933,
+    "iso3": "myv",
+    "lang_name": "Erzya",
+    "n": 107,
+    "n_skipped": 0
+  },
+  "esto1258": {
+    "ppl": 1187.1646,
+    "bpc": 3.193781,
+    "iso3": "ekk",
+    "lang_name": "Estonian",
+    "n": 76,
+    "n_skipped": 0
+  },
+  "even1259": {
+    "ppl": 767.1618,
+    "bpc": 5.179865,
+    "iso3": "evn",
+    "lang_name": "Evenki",
+    "n": 2000,
+    "n_skipped": 0
+  },
+  "ewee1241": {
+    "ppl": 3262.6038,
+    "bpc": 5.817436,
+    "iso3": "ewe",
+    "lang_name": "Ewe",
+    "n": 61,
+    "n_skipped": 0
+  },
+  "fada1250": {
+    "ppl": 7629.0352,
+    "bpc": 4.961512,
+    "iso3": "fab",
+    "lang_name": "Annobonese",
+    "n": 183,
+    "n_skipped": 0
+  },
+  "fana1235": {
+    "ppl": 4265.2224,
+    "bpc": 4.255722,
+    "iso3": "fng",
+    "lang_name": "Fanagalo",
+    "n": 126,
+    "n_skipped": 0
+  },
+  "faro1244": {
+    "ppl": 2753.426,
+    "bpc": 4.541188,
+    "iso3": "fao",
+    "lang_name": "Faroese",
+    "n": 11,
+    "n_skipped": 0
+  },
+  "fern1234": {
+    "ppl": 773.2754,
+    "bpc": 5.084473,
+    "iso3": "fpe",
+    "lang_name": "Pichi",
+    "n": 90,
+    "n_skipped": 0
+  },
+  "fiji1243": {
+    "ppl": 2301.7109,
+    "bpc": 5.006178,
+    "iso3": "fij",
+    "lang_name": "Fijian",
+    "n": 38,
+    "n_skipped": 0
+  },
+  "finn1318": {
+    "ppl": 449.6971,
+    "bpc": 2.886098,
+    "iso3": "fin",
+    "lang_name": "Finnish",
+    "n": 833,
+    "n_skipped": 0
+  },
+  "fonn1241": {
+    "ppl": 2366.7834,
+    "bpc": 6.160513,
+    "iso3": "fon",
+    "lang_name": "Fon",
+    "n": 12,
+    "n_skipped": 0
+  },
+  "fore1265": {
+    "ppl": 1523.913,
+    "bpc": 5.868641,
+    "iso3": "enf",
+    "lang_name": "Forest Enets",
+    "n": 39,
+    "n_skipped": 0
+  },
+  "fwee1238": {
+    "ppl": 3332.3876,
+    "bpc": 6.507135,
+    "iso3": "fwe",
+    "lang_name": "Fwe",
+    "n": 1127,
+    "n_skipped": 0
+  },
+  "gand1255": {
+    "ppl": 3437.1239,
+    "bpc": 5.649207,
+    "iso3": "lug",
+    "lang_name": "Ganda",
+    "n": 66,
+    "n_skipped": 0
+  },
+  "gitx1241": {
+    "ppl": 681.8158,
+    "bpc": 4.687022,
+    "iso3": "git",
+    "lang_name": "Gitxsan",
+    "n": 113,
+    "n_skipped": 0
+  },
+  "goro1270": {
+    "ppl": 4728.692,
+    "bpc": 5.561929,
+    "iso3": "gow",
+    "lang_name": "Gorowa",
+    "n": 846,
+    "n_skipped": 0
+  },
+  "gras1239": {
+    "ppl": 566.7488,
+    "bpc": 6.27883,
+    "iso3": "mhr",
+    "lang_name": "Grassland Mari",
+    "n": 38,
+    "n_skipped": 0
+  },
+  "gree1276": {
+    "ppl": 6911.1606,
+    "bpc": 5.032863,
+    "iso3": "grc",
+    "lang_name": "Greek",
+    "n": 76,
+    "n_skipped": 0
+  },
+  "guad1242": {
+    "ppl": 5816.9634,
+    "bpc": 5.035959,
+    "iso3": "gcf",
+    "lang_name": "Guadeloupe-Martinique Creole French",
+    "n": 112,
+    "n_skipped": 0
+  },
+  "guan1269": {
+    "ppl": 467.8614,
+    "bpc": 6.074553,
+    "iso3": "gvc",
+    "lang_name": "Kotiria",
+    "n": 130,
+    "n_skipped": 0
+  },
+  "guia1246": {
+    "ppl": 2571.6348,
+    "bpc": 4.292576,
+    "iso3": "gcr",
+    "lang_name": "Guianese Creole French",
+    "n": 50,
+    "n_skipped": 0
+  },
+  "guil1236": {
+    "ppl": 1086.268,
+    "bpc": 7.08538,
+    "iso3": "ztu",
+    "lang_name": "Güilá Zapotec",
+    "n": 38,
+    "n_skipped": 0
+  },
+  "gunw1252": {
+    "ppl": 8625.4874,
+    "bpc": 4.973953,
+    "iso3": "gup",
+    "lang_name": "Bininj Kun-Wok",
+    "n": 12,
+    "n_skipped": 0
+  },
+  "guri1247": {
+    "ppl": 4630.4125,
+    "bpc": 4.741865,
+    "iso3": "gue",
+    "lang_name": "Gurindji",
+    "n": 19,
+    "n_skipped": 0
+  },
+  "guri1249": {
+    "ppl": 6422.8549,
+    "bpc": 4.599312,
+    "iso3": "gjr",
+    "lang_name": "Gurindji Kriol",
+    "n": 256,
+    "n_skipped": 0
+  },
+  "gyel1242": {
+    "ppl": 195.1608,
+    "bpc": 6.161977,
+    "iso3": "gyi",
+    "lang_name": "Gyele",
+    "n": 1016,
+    "n_skipped": 0
+  },
+  "hait1244": {
+    "ppl": 4505.6264,
+    "bpc": 4.639981,
+    "iso3": "hat",
+    "lang_name": "Haitian",
+    "n": 46,
+    "n_skipped": 0
+  },
+  "haka1240": {
+    "ppl": 6920.3427,
+    "bpc": 5.381702,
+    "iso3": "cnh",
+    "lang_name": "Haka Chin",
+    "n": 20,
+    "n_skipped": 0
+  },
+  "halh1238": {
+    "ppl": 3955.4637,
+    "bpc": 4.904373,
+    "iso3": "khk",
+    "lang_name": "Halh Mongolian",
+    "n": 116,
+    "n_skipped": 0
+  },
+  "halk1245": {
+    "ppl": 658.4258,
+    "bpc": 6.144388,
+    "iso3": "hur",
+    "lang_name": "Halkomelem",
+    "n": 22,
+    "n_skipped": 0
+  },
+  "haus1257": {
+    "ppl": 2105.1979,
+    "bpc": 5.798363,
+    "iso3": "hau",
+    "lang_name": "Hausa",
+    "n": 182,
+    "n_skipped": 0
+  },
+  "hawa1247": {
+    "ppl": 266.7329,
+    "bpc": 4.717298,
+    "iso3": "hwc",
+    "lang_name": "Hawai'i Creole English",
+    "n": 13,
+    "n_skipped": 0
+  },
+  "hebr1245": {
+    "ppl": 4079.99,
+    "bpc": 4.764517,
+    "iso3": "heb",
+    "lang_name": "Modern Hebrew",
+    "n": 403,
+    "n_skipped": 0
+  },
+  "hehe1240": {
+    "ppl": 3085.8126,
+    "bpc": 5.198221,
+    "iso3": "heh",
+    "lang_name": "Hehe",
+    "n": 34,
+    "n_skipped": 0
+  },
+  "hida1246": {
+    "ppl": 2160.2646,
+    "bpc": 5.787018,
+    "iso3": "hid",
+    "lang_name": "Hidatsa",
+    "n": 10,
+    "n_skipped": 0
+  },
+  "hind1269": {
+    "ppl": 3140.6813,
+    "bpc": 4.630238,
+    "iso3": "hin",
+    "lang_name": "Hindi",
+    "n": 191,
+    "n_skipped": 0
+  },
+  "hoch1243": {
+    "ppl": 2919.8546,
+    "bpc": 5.85915,
+    "iso3": "win",
+    "lang_name": "Ho-Chunk",
+    "n": 95,
+    "n_skipped": 0
+  },
+  "hual1241": {
+    "ppl": 3736.4354,
+    "bpc": 4.632594,
+    "iso3": "qub",
+    "lang_name": "Huallaga Huánuco Quechua",
+    "n": 13,
+    "n_skipped": 0
+  },
+  "hung1274": {
+    "ppl": 472.5565,
+    "bpc": 2.949131,
+    "iso3": "hun",
+    "lang_name": "Hungarian",
+    "n": 489,
+    "n_skipped": 0
+  },
+  "hunz1247": {
+    "ppl": 1010.9144,
+    "bpc": 6.430354,
+    "iso3": "huz",
+    "lang_name": "Hunzib",
+    "n": 16,
+    "n_skipped": 0
+  },
+  "ibib1240": {
+    "ppl": 834.4334,
+    "bpc": 5.961312,
+    "iso3": "ibb",
+    "lang_name": "Ibibio",
+    "n": 44,
+    "n_skipped": 0
+  },
+  "icel1247": {
+    "ppl": 1714.6208,
+    "bpc": 4.606485,
+    "iso3": "isl",
+    "lang_name": "Icelandic",
+    "n": 53,
+    "n_skipped": 0
+  },
+  "ikal1242": {
+    "ppl": 871.9251,
+    "bpc": 5.621791,
+    "iso3": "kck",
+    "lang_name": "Ikalanga",
+    "n": 48,
+    "n_skipped": 0
+  },
+  "ikkk1242": {
+    "ppl": 782.4926,
+    "bpc": 7.763485,
+    "iso3": "ikx",
+    "lang_name": "Ik",
+    "n": 21,
+    "n_skipped": 0
+  },
+  "imba1240": {
+    "ppl": 6321.3191,
+    "bpc": 4.663661,
+    "iso3": "qvi",
+    "lang_name": "Imbabura Highland Quichua",
+    "n": 32,
+    "n_skipped": 0
+  },
+  "indo1316": {
+    "ppl": 529.8482,
+    "bpc": 3.202484,
+    "iso3": "ind",
+    "lang_name": "Standard Indonesian",
+    "n": 525,
+    "n_skipped": 0
+  },
+  "ingu1240": {
+    "ppl": 15232.766,
+    "bpc": 6.18359,
+    "iso3": "inh",
+    "lang_name": "Ingush",
+    "n": 47,
+    "n_skipped": 0
+  },
+  "iris1253": {
+    "ppl": 776.8298,
+    "bpc": 3.385296,
+    "iso3": "gle",
+    "lang_name": "Irish",
+    "n": 168,
+    "n_skipped": 0
+  },
+  "ital1282": {
+    "ppl": 539.8694,
+    "bpc": 2.353877,
+    "iso3": "ita",
+    "lang_name": "Italian",
+    "n": 492,
+    "n_skipped": 0
+  },
+  "iton1250": {
+    "ppl": 1512.4898,
+    "bpc": 5.336851,
+    "iso3": "ito",
+    "lang_name": "Itonama",
+    "n": 35,
+    "n_skipped": 0
+  },
+  "izon1238": {
+    "ppl": 4864.3339,
+    "bpc": 4.927731,
+    "iso3": "ijc",
+    "lang_name": "Izon",
+    "n": 36,
+    "n_skipped": 0
+  },
+  "jaka1246": {
+    "ppl": 10483.6099,
+    "bpc": 5.623515,
+    "iso3": "jai",
+    "lang_name": "Jakalteko, Western",
+    "n": 10,
+    "n_skipped": 0
+  },
+  "jama1262": {
+    "ppl": 8097.4564,
+    "bpc": 4.673352,
+    "iso3": "jam",
+    "lang_name": "Jamaican Creole English",
+    "n": 79,
+    "n_skipped": 0
+  },
+  "jeju1234": {
+    "ppl": 213.8437,
+    "bpc": 5.245494,
+    "iso3": "jje",
+    "lang_name": "Jejueo",
+    "n": 1300,
+    "n_skipped": 0
+  },
+  "jiar1240": {
+    "ppl": 67.6159,
+    "bpc": 5.495384,
+    "iso3": "jya",
+    "lang_name": "Northern Gyalrong",
+    "n": 2000,
+    "n_skipped": 0
+  },
+  "kaba1278": {
+    "ppl": 2749.6832,
+    "bpc": 6.524024,
+    "iso3": "kbd",
+    "lang_name": "Kabardian",
+    "n": 50,
+    "n_skipped": 0
+  },
+  "kabu1256": {
+    "ppl": 4112.6577,
+    "bpc": 4.413917,
+    "iso3": "kea",
+    "lang_name": "Kabuverdianu",
+    "n": 40,
+    "n_skipped": 0
+  },
+  "kach1280": {
+    "ppl": 1353.9318,
+    "bpc": 4.007149,
+    "iso3": "kac",
+    "lang_name": "Southern Jinghpaw",
+    "n": 645,
+    "n_skipped": 0
+  },
+  "kaga1256": {
+    "ppl": 2102.5239,
+    "bpc": 4.078063,
+    "iso3": "cgc",
+    "lang_name": "Kagayanen",
+    "n": 1282,
+    "n_skipped": 0
+  },
+  "kajt1238": {
+    "ppl": 2127.5818,
+    "bpc": 5.669296,
+    "iso3": "xdq",
+    "lang_name": "kajt1238",
+    "n": 996,
+    "n_skipped": 0
+  },
+  "kaka1265": {
+    "ppl": 387.1394,
+    "bpc": 5.141429,
+    "iso3": "kke",
+    "lang_name": "Kakabe",
+    "n": 899,
+    "n_skipped": 0
+  },
+  "kala1399": {
+    "ppl": 5859.9203,
+    "bpc": 5.305572,
+    "iso3": "kal",
+    "lang_name": "Kalaallisut",
+    "n": 14,
+    "n_skipped": 0
+  },
+  "kama1365": {
+    "ppl": 6003.0669,
+    "bpc": 4.965422,
+    "iso3": "woi",
+    "lang_name": "Kamang",
+    "n": 15,
+    "n_skipped": 0
+  },
+  "kama1378": {
+    "ppl": 1873.1481,
+    "bpc": 5.903889,
+    "iso3": "xas",
+    "lang_name": "Kamas (Uralic)",
+    "n": 2000,
+    "n_skipped": 0
+  },
+  "kaqc1270": {
+    "ppl": 3676.7468,
+    "bpc": 5.502073,
+    "iso3": "cak",
+    "lang_name": "Kaqchikel",
+    "n": 58,
+    "n_skipped": 0
+  },
+  "kara1499": {
+    "ppl": 5424.8734,
+    "bpc": 4.454864,
+    "iso3": "kgv",
+    "lang_name": "Kalamang",
+    "n": 472,
+    "n_skipped": 0
+  },
+  "kash1277": {
+    "ppl": 1614.6268,
+    "bpc": 5.256916,
+    "iso3": "kas",
+    "lang_name": "Kashmiri",
+    "n": 45,
+    "n_skipped": 0
+  },
+  "kava1241": {
+    "ppl": 6623.7891,
+    "bpc": 4.943692,
+    "iso3": "ckv",
+    "lang_name": "Kavalan",
+    "n": 72,
+    "n_skipped": 0
+  },
+  "kaya1319": {
+    "ppl": 3544.2668,
+    "bpc": 4.331787,
+    "iso3": "gyd",
+    "lang_name": "Kayardild",
+    "n": 39,
+    "n_skipped": 0
+  },
+  "keni1249": {
+    "ppl": 4674.4922,
+    "bpc": 5.022019,
+    "iso3": "kxi",
+    "lang_name": "Keningau Murut",
+    "n": 208,
+    "n_skipped": 0
+  },
+  "kett1243": {
+    "ppl": 848.4699,
+    "bpc": 5.424249,
+    "iso3": "ket",
+    "lang_name": "Ket",
+    "n": 31,
+    "n_skipped": 0
+  },
+  "khan1273": {
+    "ppl": 939.4543,
+    "bpc": 6.213324,
+    "iso3": "kca",
+    "lang_name": "Kazym-Berezover-Suryskarer Khanty",
+    "n": 50,
+    "n_skipped": 0
+  },
+  "khva1239": {
+    "ppl": 1533.4213,
+    "bpc": 5.947613,
+    "iso3": "khv",
+    "lang_name": "Khwarshi-Inkhoqwari",
+    "n": 21,
+    "n_skipped": 0
+  },
+  "kiny1244": {
+    "ppl": 3050.7599,
+    "bpc": 5.19737,
+    "iso3": "kin",
+    "lang_name": "Kinyarwanda",
+    "n": 62,
+    "n_skipped": 0
+  },
+  "kips1239": {
+    "ppl": 981.601,
+    "bpc": 6.265208,
+    "iso3": "sgc",
+    "lang_name": "Kipsigis",
+    "n": 59,
+    "n_skipped": 0
+  },
+  "kitu1246": {
+    "ppl": 3670.1086,
+    "bpc": 4.19608,
+    "iso3": "ktu",
+    "lang_name": "Kituba (Democratic Republic of Congo)",
+    "n": 29,
+    "n_skipped": 0
+  },
+  "kjac1234": {
+    "ppl": 2509.4543,
+    "bpc": 4.943097,
+    "iso3": "kjac1234",
+    "lang_name": "Chinese Pidgin Russian",
+    "n": 55,
+    "n_skipped": 0
+  },
+  "koas1236": {
+    "ppl": 3887.6327,
+    "bpc": 6.922565,
+    "iso3": "cku",
+    "lang_name": "Koasati",
+    "n": 13,
+    "n_skipped": 0
+  },
+  "komi1268": {
+    "ppl": 698.5617,
+    "bpc": 6.753459,
+    "iso3": "kpv",
+    "lang_name": "Komi-Zyrian",
+    "n": 49,
+    "n_skipped": 0
+  },
+  "komn1238": {
+    "ppl": 2004.8678,
+    "bpc": 5.646646,
+    "iso3": "tci",
+    "lang_name": "Kómnjo",
+    "n": 2000,
+    "n_skipped": 0
+  },
+  "konk1269": {
+    "ppl": 1166.2832,
+    "bpc": 7.822063,
+    "iso3": "xon",
+    "lang_name": "Konkomba",
+    "n": 41,
+    "n_skipped": 0
+  },
+  "kore1280": {
+    "ppl": 4267.509,
+    "bpc": 4.965371,
+    "iso3": "kor",
+    "lang_name": "Korean",
+    "n": 2000,
+    "n_skipped": 0
+  },
+  "korl1238": {
+    "ppl": 2268.0587,
+    "bpc": 4.636774,
+    "iso3": "vkp",
+    "lang_name": "Korlai Portuguese",
+    "n": 178,
+    "n_skipped": 0
+  },
+  "koyr1242": {
+    "ppl": 2584.2167,
+    "bpc": 5.089413,
+    "iso3": "ses",
+    "lang_name": "Koyraboro Senni Songhai",
+    "n": 17,
+    "n_skipped": 0
+  },
+  "kozy1238": {
+    "ppl": 481.1616,
+    "bpc": 6.698582,
+    "iso3": "mrj",
+    "lang_name": "Kozymodemyan",
+    "n": 29,
+    "n_skipped": 0
+  },
+  "krio1252": {
+    "ppl": 5621.6878,
+    "bpc": 4.398655,
+    "iso3": "rop",
+    "lang_name": "Kriol",
+    "n": 363,
+    "n_skipped": 0
+  },
+  "kron1241": {
+    "ppl": 8766.0872,
+    "bpc": 10.206013,
+    "iso3": "kgo",
+    "lang_name": "Krongo",
+    "n": 11,
+    "n_skipped": 0
+  },
+  "kumi1248": {
+    "ppl": 5136.6043,
+    "bpc": 5.635017,
+    "iso3": "dih",
+    "lang_name": "Tipai-Kumeyaay-Huerteno",
+    "n": 22,
+    "n_skipped": 0
+  },
+  "kute1249": {
+    "ppl": 2661.3085,
+    "bpc": 6.004552,
+    "iso3": "kut",
+    "lang_name": "Kutenai",
+    "n": 60,
+    "n_skipped": 0
+  },
+  "kwaz1243": {
+    "ppl": 689.5317,
+    "bpc": 5.32376,
+    "iso3": "xwa",
+    "lang_name": "Kwaza",
+    "n": 43,
+    "n_skipped": 0
+  },
+  "lako1247": {
+    "ppl": 726.5884,
+    "bpc": 5.702997,
+    "iso3": "lkt",
+    "lang_name": "Lakota",
+    "n": 16,
+    "n_skipped": 0
+  },
+  "lati1261": {
+    "ppl": 775.7934,
+    "bpc": 3.344632,
+    "iso3": "lat",
+    "lang_name": "Latin",
+    "n": 12,
+    "n_skipped": 0
+  },
+  "latv1249": {
+    "ppl": 1056.1888,
+    "bpc": 3.410078,
+    "iso3": "lav",
+    "lang_name": "Latvian",
+    "n": 26,
+    "n_skipped": 0
+  },
+  "lezg1247": {
+    "ppl": 630.5676,
+    "bpc": 4.588272,
+    "iso3": "lez",
+    "lang_name": "Lezgian",
+    "n": 715,
+    "n_skipped": 0
+  },
+  "ling1263": {
+    "ppl": 1890.1464,
+    "bpc": 5.501468,
+    "iso3": "lin",
+    "lang_name": "Kinshasa Lingala",
+    "n": 201,
+    "n_skipped": 0
+  },
+  "lith1251": {
+    "ppl": 177.8389,
+    "bpc": 2.251556,
+    "iso3": "lit",
+    "lang_name": "Lithuanian",
+    "n": 26,
+    "n_skipped": 0
+  },
+  "livv1243": {
+    "ppl": 9884.0745,
+    "bpc": 4.796218,
+    "iso3": "olo",
+    "lang_name": "Livvi",
+    "n": 33,
+    "n_skipped": 0
+  },
+  "logo1258": {
+    "ppl": 3313.9416,
+    "bpc": 5.154273,
+    "iso3": "rag",
+    "lang_name": "Logooli",
+    "n": 119,
+    "n_skipped": 0
+  },
+  "logu1236": {
+    "ppl": 7892.8628,
+    "bpc": 4.519447,
+    "iso3": "src",
+    "lang_name": "Logudorese Sardinian",
+    "n": 10,
+    "n_skipped": 0
+  },
+  "loka1252": {
+    "ppl": 1020.778,
+    "bpc": 6.44868,
+    "iso3": "yaz",
+    "lang_name": "Lokaa",
+    "n": 53,
+    "n_skipped": 0
+  },
+  "loui1240": {
+    "ppl": 5152.1386,
+    "bpc": 4.483431,
+    "iso3": "lou",
+    "lang_name": "Louisiana Creole French",
+    "n": 179,
+    "n_skipped": 0
+  },
+  "ludi1246": {
+    "ppl": 8718.035,
+    "bpc": 5.386706,
+    "iso3": "lud",
+    "lang_name": "Ludian",
+    "n": 68,
+    "n_skipped": 0
+  },
+  "mafe1237": {
+    "ppl": 4786.364,
+    "bpc": 4.814762,
+    "iso3": "mkv",
+    "lang_name": "Mafea",
+    "n": 25,
+    "n_skipped": 0
+  },
+  "mala1479": {
+    "ppl": 199.2345,
+    "bpc": 2.712529,
+    "iso3": "zlm",
+    "lang_name": "Central Malay",
+    "n": 14,
+    "n_skipped": 0
+  },
+  "malt1254": {
+    "ppl": 1393.3841,
+    "bpc": 3.91706,
+    "iso3": "mlt",
+    "lang_name": "Maltese",
+    "n": 94,
+    "n_skipped": 0
+  },
+  "mand1415": {
+    "ppl": 605.8886,
+    "bpc": 3.959474,
+    "iso3": "cmn",
+    "lang_name": "Mandarin Chinese",
+    "n": 2000,
+    "n_skipped": 0
+  },
+  "mans1258": {
+    "ppl": 1444.5294,
+    "bpc": 6.304432,
+    "iso3": "mns",
+    "lang_name": "Northern Mansi",
+    "n": 14,
+    "n_skipped": 0
+  },
+  "mapu1245": {
+    "ppl": 5103.6864,
+    "bpc": 5.293517,
+    "iso3": "arn",
+    "lang_name": "Mapudungun",
+    "n": 133,
+    "n_skipped": 0
+  },
+  "mara1378": {
+    "ppl": 432.6036,
+    "bpc": 6.112773,
+    "iso3": "mar",
+    "lang_name": "Marathi",
+    "n": 11,
+    "n_skipped": 0
+  },
+  "mari1440": {
+    "ppl": 1682.1504,
+    "bpc": 5.572367,
+    "iso3": "mrc",
+    "lang_name": "Maricopa",
+    "n": 15,
+    "n_skipped": 0
+  },
+  "mart1255": {
+    "ppl": 1599.1463,
+    "bpc": 4.197137,
+    "iso3": "vma",
+    "lang_name": "Martuthunira",
+    "n": 21,
+    "n_skipped": 0
+  },
+  "maru1252": {
+    "ppl": 6728.2461,
+    "bpc": 5.462266,
+    "iso3": "mzr",
+    "lang_name": "Marúbo",
+    "n": 85,
+    "n_skipped": 0
+  },
+  "mati1253": {
+    "ppl": 3733.8469,
+    "bpc": 5.152355,
+    "iso3": "mzo",
+    "lang_name": "Matipuhy",
+    "n": 344,
+    "n_skipped": 0
+  },
+  "mauw1238": {
+    "ppl": 2550.3228,
+    "bpc": 4.66294,
+    "iso3": "mhl",
+    "lang_name": "Mauwake",
+    "n": 1144,
+    "n_skipped": 0
+  },
+  "mbug1240": {
+    "ppl": 8268.3218,
+    "bpc": 5.761341,
+    "iso3": "mhd",
+    "lang_name": "Mbugu",
+    "n": 62,
+    "n_skipped": 0
+  },
+  "medi1245": {
+    "ppl": 7775.1447,
+    "bpc": 4.476412,
+    "iso3": "mue",
+    "lang_name": "Media Lengua",
+    "n": 164,
+    "n_skipped": 0
+  },
+  "mege1234": {
+    "ppl": 2093.7931,
+    "bpc": 5.565142,
+    "iso3": "dar",
+    "lang_name": "Megeb",
+    "n": 196,
+    "n_skipped": 0
+  },
+  "mesk1242": {
+    "ppl": 3733.278,
+    "bpc": 5.124834,
+    "iso3": "sac",
+    "lang_name": "Meskwaki",
+    "n": 12,
+    "n_skipped": 0
+  },
+  "mich1243": {
+    "ppl": 3521.0817,
+    "bpc": 4.774969,
+    "iso3": "crg",
+    "lang_name": "Heritage Michif",
+    "n": 437,
+    "n_skipped": 0
+  },
+  "minn1241": {
+    "ppl": 3573.429,
+    "bpc": 4.821082,
+    "iso3": "nan",
+    "lang_name": "Min Nan Chinese",
+    "n": 62,
+    "n_skipped": 0
+  },
+  "moha1256": {
+    "ppl": 1796.9729,
+    "bpc": 6.335516,
+    "iso3": "mov",
+    "lang_name": "Mohave",
+    "n": 13,
+    "n_skipped": 0
+  },
+  "moks1248": {
+    "ppl": 901.3332,
+    "bpc": 5.868939,
+    "iso3": "mdf",
+    "lang_name": "Moksha",
+    "n": 95,
+    "n_skipped": 0
+  },
+  "molo1266": {
+    "ppl": 385.1062,
+    "bpc": 5.932999,
+    "iso3": "mlw",
+    "lang_name": "Moloko",
+    "n": 291,
+    "n_skipped": 0
+  },
+  "mong1331": {
+    "ppl": 2354.1121,
+    "bpc": 5.122765,
+    "iso3": "mon",
+    "lang_name": "Mongolian",
+    "n": 13,
+    "n_skipped": 0
+  },
+  "mose1249": {
+    "ppl": 4383.1849,
+    "bpc": 5.531331,
+    "iso3": "cas",
+    "lang_name": "Mosetén-Chimané",
+    "n": 11,
+    "n_skipped": 0
+  },
+  "moss1236": {
+    "ppl": 1206.7679,
+    "bpc": 6.749128,
+    "iso3": "mos",
+    "lang_name": "Mossi",
+    "n": 26,
+    "n_skipped": 0
+  },
+  "nafa1256": {
+    "ppl": 639.7288,
+    "bpc": 6.449343,
+    "iso3": "sef",
+    "lang_name": "Nafara",
+    "n": 14,
+    "n_skipped": 0
+  },
+  "nama1264": {
+    "ppl": 3170.9245,
+    "bpc": 6.127577,
+    "iso3": "naq",
+    "lang_name": "Nama (Namibia)",
+    "n": 31,
+    "n_skipped": 0
+  },
+  "nand1264": {
+    "ppl": 5163.6842,
+    "bpc": 5.133632,
+    "iso3": "nnb",
+    "lang_name": "Nande",
+    "n": 78,
+    "n_skipped": 0
+  },
+  "natu1246": {
+    "ppl": 872.6233,
+    "bpc": 5.025438,
+    "iso3": "ntu",
+    "lang_name": "Natügu",
+    "n": 974,
+    "n_skipped": 0
+  },
+  "nava1243": {
+    "ppl": 3783.454,
+    "bpc": 6.400885,
+    "iso3": "nav",
+    "lang_name": "Navajo",
+    "n": 50,
+    "n_skipped": 0
+  },
+  "neap1235": {
+    "ppl": 3114.0055,
+    "bpc": 4.692487,
+    "iso3": "nap",
+    "lang_name": "Continental Southern Italian",
+    "n": 38,
+    "n_skipped": 0
+  },
+  "nege1244": {
+    "ppl": 4250.7798,
+    "bpc": 5.155504,
+    "iso3": "dcr",
+    "lang_name": "Virgin Islands Dutch Creole",
+    "n": 24,
+    "n_skipped": 0
+  },
+  "nene1249": {
+    "ppl": 1241.0449,
+    "bpc": 6.103749,
+    "iso3": "yrk",
+    "lang_name": "Tundra Nenets",
+    "n": 67,
+    "n_skipped": 0
+  },
+  "nezp1238": {
+    "ppl": 2621.921,
+    "bpc": 5.735649,
+    "iso3": "nez",
+    "lang_name": "Nez Perce",
+    "n": 42,
+    "n_skipped": 0
+  },
+  "ngal1293": {
+    "ppl": 2355.9285,
+    "bpc": 5.053773,
+    "iso3": "nig",
+    "lang_name": "Ngalakgan",
+    "n": 27,
+    "n_skipped": 0
+  },
+  "ngan1291": {
+    "ppl": 285.4771,
+    "bpc": 6.312203,
+    "iso3": "nio",
+    "lang_name": "Nganasan",
+    "n": 54,
+    "n_skipped": 0
+  },
+  "nias1242": {
+    "ppl": 7164.161,
+    "bpc": 5.488535,
+    "iso3": "nia",
+    "lang_name": "Nias",
+    "n": 24,
+    "n_skipped": 0
+  },
+  "nica1252": {
+    "ppl": 7006.0791,
+    "bpc": 4.300589,
+    "iso3": "bzk",
+    "lang_name": "Nicaragua Creole English",
+    "n": 142,
+    "n_skipped": 0
+  },
+  "nige1253": {
+    "ppl": 3865.2693,
+    "bpc": 5.178602,
+    "iso3": "fuv",
+    "lang_name": "Hausa States Fulfulde",
+    "n": 19,
+    "n_skipped": 0
+  },
+  "nige1257": {
+    "ppl": 850.1326,
+    "bpc": 5.283357,
+    "iso3": "pcm",
+    "lang_name": "Nigerian Pidgin",
+    "n": 15,
+    "n_skipped": 0
+  },
+  "niue1239": {
+    "ppl": 2000.9018,
+    "bpc": 4.342631,
+    "iso3": "niu",
+    "lang_name": "Niuean",
+    "n": 49,
+    "n_skipped": 0
+  },
+  "nngg1234": {
+    "ppl": 406.6311,
+    "bpc": 5.61169,
+    "iso3": "ngh",
+    "lang_name": "N||ng",
+    "n": 1804,
+    "n_skipped": 0
+  },
+  "nort2641": {
+    "ppl": 973.6519,
+    "bpc": 4.345037,
+    "iso3": "kmr",
+    "lang_name": "Northern Kurdish",
+    "n": 358,
+    "n_skipped": 0
+  },
+  "nort2671": {
+    "ppl": 5528.3377,
+    "bpc": 5.150957,
+    "iso3": "sme",
+    "lang_name": "North Saami",
+    "n": 20,
+    "n_skipped": 0
+  },
+  "nort2673": {
+    "ppl": 5496.3351,
+    "bpc": 4.71723,
+    "iso3": "krl",
+    "lang_name": "Northern Karelian",
+    "n": 29,
+    "n_skipped": 0
+  },
+  "nort2690": {
+    "ppl": 2445.6384,
+    "bpc": 4.661257,
+    "iso3": "uzn",
+    "lang_name": "Northern Uzbek",
+    "n": 73,
+    "n_skipped": 0
+  },
+  "nort2722": {
+    "ppl": 3092.9482,
+    "bpc": 6.61219,
+    "iso3": "cng",
+    "lang_name": "Northern Qiang",
+    "n": 478,
+    "n_skipped": 0
+  },
+  "nort2795": {
+    "ppl": 5861.8402,
+    "bpc": 5.245051,
+    "iso3": "nde",
+    "lang_name": "nort2795",
+    "n": 59,
+    "n_skipped": 0
+  },
+  "nort2980": {
+    "ppl": 3024.097,
+    "bpc": 5.294311,
+    "iso3": "qvn",
+    "lang_name": "North Junín Quechua",
+    "n": 12,
+    "n_skipped": 0
+  },
+  "nort3139": {
+    "ppl": 2391.8624,
+    "bpc": 5.430928,
+    "iso3": "apc",
+    "lang_name": "Levantine Arabic",
+    "n": 26,
+    "n_skipped": 0
+  },
+  "norw1258": {
+    "ppl": 433.3381,
+    "bpc": 3.708061,
+    "iso3": "nor",
+    "lang_name": "Norwegian",
+    "n": 30,
+    "n_skipped": 0
+  },
+  "norw1259": {
+    "ppl": 947.7654,
+    "bpc": 2.947861,
+    "iso3": "nob",
+    "lang_name": "Norwegian Bokmål",
+    "n": 522,
+    "n_skipped": 0
+  },
+  "nubi1253": {
+    "ppl": 9113.6687,
+    "bpc": 5.356664,
+    "iso3": "kcn",
+    "lang_name": "Nubi",
+    "n": 51,
+    "n_skipped": 0
+  },
+  "nucl1235": {
+    "ppl": 342.8207,
+    "bpc": 5.956911,
+    "iso3": "hye",
+    "lang_name": "Eastern Armenian",
+    "n": 230,
+    "n_skipped": 0
+  },
+  "nucl1301": {
+    "ppl": 1193.8075,
+    "bpc": 3.549251,
+    "iso3": "tur",
+    "lang_name": "Turkish",
+    "n": 729,
+    "n_skipped": 0
+  },
+  "nucl1302": {
+    "ppl": 5779.4305,
+    "bpc": 5.323108,
+    "iso3": "kat",
+    "lang_name": "Georgian",
+    "n": 249,
+    "n_skipped": 0
+  },
+  "nucl1305": {
+    "ppl": 4377.9429,
+    "bpc": 4.742891,
+    "iso3": "kan",
+    "lang_name": "Kannada",
+    "n": 135,
+    "n_skipped": 0
+  },
+  "nucl1347": {
+    "ppl": 5722.4778,
+    "bpc": 5.321796,
+    "iso3": "wol",
+    "lang_name": "Wolof",
+    "n": 39,
+    "n_skipped": 0
+  },
+  "nucl1417": {
+    "ppl": 513.6212,
+    "bpc": 6.172517,
+    "iso3": "ibo",
+    "lang_name": "Igbo",
+    "n": 63,
+    "n_skipped": 0
+  },
+  "nucl1634": {
+    "ppl": 2547.4958,
+    "bpc": 5.439075,
+    "iso3": "skv",
+    "lang_name": "Skou",
+    "n": 12,
+    "n_skipped": 0
+  },
+  "nucl1643": {
+    "ppl": 3079.2008,
+    "bpc": 4.316278,
+    "iso3": "jpn",
+    "lang_name": "Japanese",
+    "n": 1925,
+    "n_skipped": 0
+  },
+  "nupe1254": {
+    "ppl": 3749.8397,
+    "bpc": 5.343408,
+    "iso3": "nup",
+    "lang_name": "Nupe-Nupe-Tako",
+    "n": 64,
+    "n_skipped": 0
+  },
+  "nyan1308": {
+    "ppl": 2588.3611,
+    "bpc": 4.817848,
+    "iso3": "nya",
+    "lang_name": "Nyanja",
+    "n": 153,
+    "n_skipped": 0
+  },
+  "olde1238": {
+    "ppl": 1007.2718,
+    "bpc": 3.949471,
+    "iso3": "ang",
+    "lang_name": "Old English (ca. 450-1100)",
+    "n": 70,
+    "n_skipped": 0
+  },
+  "oldf1239": {
+    "ppl": 3576.4443,
+    "bpc": 3.730716,
+    "iso3": "fro",
+    "lang_name": "Old French (842-ca. 1400)",
+    "n": 28,
+    "n_skipped": 0
+  },
+  "oldj1239": {
+    "ppl": 1648.0229,
+    "bpc": 3.983561,
+    "iso3": "ojp",
+    "lang_name": "Old Japanese",
+    "n": 106,
+    "n_skipped": 0
+  },
+  "oldn1244": {
+    "ppl": 541.3938,
+    "bpc": 3.841366,
+    "iso3": "non",
+    "lang_name": "Old Norse",
+    "n": 23,
+    "n_skipped": 0
+  },
+  "olds1249": {
+    "ppl": 936.3395,
+    "bpc": 2.85052,
+    "iso3": "osp",
+    "lang_name": "Old Spanish",
+    "n": 77,
+    "n_skipped": 0
+  },
+  "omah1247": {
+    "ppl": 7101.8864,
+    "bpc": 5.429381,
+    "iso3": "oma",
+    "lang_name": "Omaha-Ponca",
+    "n": 13,
+    "n_skipped": 0
+  },
+  "orok1265": {
+    "ppl": 1012.6085,
+    "bpc": 5.230707,
+    "iso3": "oaa",
+    "lang_name": "Orok",
+    "n": 28,
+    "n_skipped": 0
+  },
+  "paiw1248": {
+    "ppl": 4034.5687,
+    "bpc": 5.144821,
+    "iso3": "pwn",
+    "lang_name": "Paiwan",
+    "n": 81,
+    "n_skipped": 0
+  },
+  "pale1260": {
+    "ppl": 6750.944,
+    "bpc": 4.83196,
+    "iso3": "pln",
+    "lang_name": "Palenquero",
+    "n": 73,
+    "n_skipped": 0
+  },
+  "panj1256": {
+    "ppl": 2450.9717,
+    "bpc": 5.32381,
+    "iso3": "pan",
+    "lang_name": "Eastern Panjabi",
+    "n": 23,
+    "n_skipped": 0
+  },
+  "papi1253": {
+    "ppl": 3435.2928,
+    "bpc": 3.939003,
+    "iso3": "pap",
+    "lang_name": "Papiamento",
+    "n": 40,
+    "n_skipped": 0
+  },
+  "penn1240": {
+    "ppl": 2520.4188,
+    "bpc": 3.823724,
+    "iso3": "pdc",
+    "lang_name": "Pennsylvania German",
+    "n": 18,
+    "n_skipped": 0
+  },
+  "phal1254": {
+    "ppl": 1559.3242,
+    "bpc": 5.609765,
+    "iso3": "phl",
+    "lang_name": "Palula",
+    "n": 631,
+    "n_skipped": 0
+  },
+  "pidg1251": {
+    "ppl": 7529.1287,
+    "bpc": 4.496153,
+    "iso3": "pidg1251",
+    "lang_name": "Pidgin Hindustani",
+    "n": 12,
+    "n_skipped": 0
+  },
+  "pite1240": {
+    "ppl": 9791.666,
+    "bpc": 5.171935,
+    "iso3": "sje",
+    "lang_name": "Pite Saami",
+    "n": 261,
+    "n_skipped": 0
+  },
+  "piti1243": {
+    "ppl": 8761.0687,
+    "bpc": 5.431517,
+    "iso3": "pcn",
+    "lang_name": "Piti",
+    "n": 64,
+    "n_skipped": 0
+  },
+  "plai1258": {
+    "ppl": 2381.6386,
+    "bpc": 5.506728,
+    "iso3": "crk",
+    "lang_name": "Plains Cree",
+    "n": 44,
+    "n_skipped": 0
+  },
+  "plat1254": {
+    "ppl": 5286.2469,
+    "bpc": 4.707866,
+    "iso3": "plt",
+    "lang_name": "Plateau Malagasy",
+    "n": 505,
+    "n_skipped": 0
+  },
+  "pnar1238": {
+    "ppl": 1202.3731,
+    "bpc": 4.175693,
+    "iso3": "pbv",
+    "lang_name": "Pnar",
+    "n": 22,
+    "n_skipped": 0
+  },
+  "poli1260": {
+    "ppl": 390.0756,
+    "bpc": 2.673171,
+    "iso3": "pol",
+    "lang_name": "Polish",
+    "n": 31,
+    "n_skipped": 0
+  },
+  "popt1235": {
+    "ppl": 4727.1646,
+    "bpc": 5.217791,
+    "iso3": "jac",
+    "lang_name": "Popti'",
+    "n": 20,
+    "n_skipped": 0
+  },
+  "port1283": {
+    "ppl": 513.8573,
+    "bpc": 2.408272,
+    "iso3": "por",
+    "lang_name": "Portuguese",
+    "n": 125,
+    "n_skipped": 0
+  },
+  "port1286": {
+    "ppl": 3374.8063,
+    "bpc": 4.229718,
+    "iso3": "ptv",
+    "lang_name": "Daakie",
+    "n": 1052,
+    "n_skipped": 0
+  },
+  "pula1263": {
+    "ppl": 1731.1229,
+    "bpc": 5.027892,
+    "iso3": "fuc",
+    "lang_name": "Pulaar",
+    "n": 67,
+    "n_skipped": 0
+  },
+  "puyu1239": {
+    "ppl": 3775.9044,
+    "bpc": 4.937521,
+    "iso3": "pyu",
+    "lang_name": "Puyuma",
+    "n": 17,
+    "n_skipped": 0
+  },
+  "pwoe1235": {
+    "ppl": 789.8159,
+    "bpc": 6.269554,
+    "iso3": "kjp",
+    "lang_name": "Pwo Eastern Karen",
+    "n": 20,
+    "n_skipped": 0
+  },
+  "roma1326": {
+    "ppl": 11617.3023,
+    "bpc": 4.467937,
+    "iso3": "roh",
+    "lang_name": "Romansh",
+    "n": 19,
+    "n_skipped": 0
+  },
+  "roma1327": {
+    "ppl": 892.5521,
+    "bpc": 3.16915,
+    "iso3": "ron",
+    "lang_name": "Romanian",
+    "n": 179,
+    "n_skipped": 0
+  },
+  "russ1263": {
+    "ppl": 2157.4017,
+    "bpc": 4.141233,
+    "iso3": "rus",
+    "lang_name": "Russian",
+    "n": 743,
+    "n_skipped": 0
+  },
+  "russ1264": {
+    "ppl": 668.7431,
+    "bpc": 6.409927,
+    "iso3": "bxr",
+    "lang_name": "Russia Buriat",
+    "n": 36,
+    "n_skipped": 0
+  },
+  "ruul1235": {
+    "ppl": 2307.6614,
+    "bpc": 5.51371,
+    "iso3": "ruc",
+    "lang_name": "Ruuli",
+    "n": 1866,
+    "n_skipped": 0
+  },
+  "saku1239": {
+    "ppl": 2068.6634,
+    "bpc": 5.21955,
+    "iso3": "skf",
+    "lang_name": "Sakurabiat",
+    "n": 10,
+    "n_skipped": 0
+  },
+  "samo1305": {
+    "ppl": 1195.7072,
+    "bpc": 4.361611,
+    "iso3": "smo",
+    "lang_name": "Samoan",
+    "n": 152,
+    "n_skipped": 0
+  },
+  "sana1297": {
+    "ppl": 9832.0721,
+    "bpc": 4.500724,
+    "iso3": "icr",
+    "lang_name": "San Andres Creole English",
+    "n": 42,
+    "n_skipped": 0
+  },
+  "sang1328": {
+    "ppl": 2208.1562,
+    "bpc": 4.071408,
+    "iso3": "sag",
+    "lang_name": "Sango",
+    "n": 281,
+    "n_skipped": 0
+  },
+  "savo1255": {
+    "ppl": 2794.5952,
+    "bpc": 4.090791,
+    "iso3": "svs",
+    "lang_name": "Savosavo",
+    "n": 373,
+    "n_skipped": 0
+  },
+  "scot1245": {
+    "ppl": 1294.9453,
+    "bpc": 3.94162,
+    "iso3": "gla",
+    "lang_name": "Scottish Gaelic",
+    "n": 12,
+    "n_skipped": 0
+  },
+  "selk1253": {
+    "ppl": 622.7797,
+    "bpc": 5.449071,
+    "iso3": "sel",
+    "lang_name": "Selkup",
+    "n": 2000,
+    "n_skipped": 0
+  },
+  "serb1264": {
+    "ppl": 1917.7451,
+    "bpc": 3.623207,
+    "iso3": "srp",
+    "lang_name": "Serbian Standard",
+    "n": 353,
+    "n_skipped": 0
+  },
+  "sere1260": {
+    "ppl": 2164.0895,
+    "bpc": 5.049658,
+    "iso3": "srr",
+    "lang_name": "Sereer",
+    "n": 29,
+    "n_skipped": 0
+  },
+  "ship1254": {
+    "ppl": 12141.6324,
+    "bpc": 5.416128,
+    "iso3": "shp",
+    "lang_name": "Shipibo-Conibo",
+    "n": 11,
+    "n_skipped": 0
+  },
+  "shon1251": {
+    "ppl": 3614.6074,
+    "bpc": 5.359649,
+    "iso3": "sna",
+    "lang_name": "Shona",
+    "n": 12,
+    "n_skipped": 0
+  },
+  "siar1238": {
+    "ppl": 6313.9159,
+    "bpc": 4.530542,
+    "iso3": "sjr",
+    "lang_name": "Siar-Lak",
+    "n": 382,
+    "n_skipped": 0
+  },
+  "sida1246": {
+    "ppl": 1238.5075,
+    "bpc": 5.046221,
+    "iso3": "sid",
+    "lang_name": "Sidamo",
+    "n": 944,
+    "n_skipped": 0
+  },
+  "sing1272": {
+    "ppl": 383.9893,
+    "bpc": 2.123994,
+    "iso3": "eng",
+    "lang_name": "Singlish",
+    "n": 71,
+    "n_skipped": 0
+  },
+  "siwi1239": {
+    "ppl": 799.2811,
+    "bpc": 7.018223,
+    "iso3": "siz",
+    "lang_name": "Siwi",
+    "n": 29,
+    "n_skipped": 0
+  },
+  "slav1254": {
+    "ppl": 4283.0092,
+    "bpc": 4.184967,
+    "iso3": "svm",
+    "lang_name": "Slavomolisano",
+    "n": 501,
+    "n_skipped": 0
+  },
+  "slov1268": {
+    "ppl": 1543.6057,
+    "bpc": 3.630152,
+    "iso3": "slv",
+    "lang_name": "Slovenian",
+    "n": 47,
+    "n_skipped": 0
+  },
+  "soma1255": {
+    "ppl": 8197.3578,
+    "bpc": 5.55525,
+    "iso3": "som",
+    "lang_name": "Somali",
+    "n": 28,
+    "n_skipped": 0
+  },
+  "sout1528": {
+    "ppl": 878.2795,
+    "bpc": 3.297747,
+    "iso3": "hbs",
+    "lang_name": "Serbian-Croatian-Bosnian",
+    "n": 32,
+    "n_skipped": 0
+  },
+  "sout2649": {
+    "ppl": 4742.5534,
+    "bpc": 4.959903,
+    "iso3": "pbt",
+    "lang_name": "Southern Pashto",
+    "n": 78,
+    "n_skipped": 0
+  },
+  "sout2750": {
+    "ppl": 2466.8264,
+    "bpc": 5.737196,
+    "iso3": "yux",
+    "lang_name": "Southern Yukaghir",
+    "n": 12,
+    "n_skipped": 0
+  },
+  "sout2789": {
+    "ppl": 247.963,
+    "bpc": 5.945719,
+    "iso3": "dga",
+    "lang_name": "Central Dagaare",
+    "n": 42,
+    "n_skipped": 0
+  },
+  "sout2807": {
+    "ppl": 5001.2738,
+    "bpc": 5.22897,
+    "iso3": "sot",
+    "lang_name": "Southern Sotho",
+    "n": 13,
+    "n_skipped": 0
+  },
+  "sout2972": {
+    "ppl": 365.9084,
+    "bpc": 5.716741,
+    "iso3": "tcu",
+    "lang_name": "Southeastern Tarahumara",
+    "n": 420,
+    "n_skipped": 0
+  },
+  "sout2978": {
+    "ppl": 1750.9912,
+    "bpc": 5.77453,
+    "iso3": "crj",
+    "lang_name": "Southern East Cree",
+    "n": 14,
+    "n_skipped": 0
+  },
+  "sout3123": {
+    "ppl": 1837.2337,
+    "bpc": 5.744738,
+    "iso3": "ajp",
+    "lang_name": "South Levantine Arabic",
+    "n": 37,
+    "n_skipped": 0
+  },
+  "soyk1238": {
+    "ppl": 1134.9003,
+    "bpc": 6.533562,
+    "iso3": "izh",
+    "lang_name": "Soikkola",
+    "n": 20,
+    "n_skipped": 0
+  },
+  "sran1240": {
+    "ppl": 3022.4528,
+    "bpc": 4.217404,
+    "iso3": "srn",
+    "lang_name": "Sranan Tongo",
+    "n": 59,
+    "n_skipped": 0
+  },
+  "sril1245": {
+    "ppl": 3125.3219,
+    "bpc": 4.758936,
+    "iso3": "sci",
+    "lang_name": "Sri Lanka Malay",
+    "n": 207,
+    "n_skipped": 0
+  },
+  "stan1288": {
+    "ppl": 497.1071,
+    "bpc": 2.604851,
+    "iso3": "spa",
+    "lang_name": "Spanish",
+    "n": 619,
+    "n_skipped": 0
+  },
+  "stan1289": {
+    "ppl": 737.0715,
+    "bpc": 2.76915,
+    "iso3": "cat",
+    "lang_name": "Catalan",
+    "n": 109,
+    "n_skipped": 0
+  },
+  "stan1290": {
+    "ppl": 334.4978,
+    "bpc": 2.492876,
+    "iso3": "fra",
+    "lang_name": "French",
+    "n": 753,
+    "n_skipped": 0
+  },
+  "stan1295": {
+    "ppl": 452.364,
+    "bpc": 2.238626,
+    "iso3": "deu",
+    "lang_name": "German",
+    "n": 2000,
+    "n_skipped": 0
+  },
+  "stan1318": {
+    "ppl": 2389.0543,
+    "bpc": 4.889539,
+    "iso3": "arb",
+    "lang_name": "Standard Arabic",
+    "n": 94,
+    "n_skipped": 0
+  },
+  "subt1250": {
+    "ppl": 2337.8823,
+    "bpc": 7.625717,
+    "iso3": "sut",
+    "lang_name": "Subtiaba",
+    "n": 13,
+    "n_skipped": 0
+  },
+  "suda1237": {
+    "ppl": 3939.9405,
+    "bpc": 4.690036,
+    "iso3": "pga",
+    "lang_name": "South Sudanese Creole Arabic",
+    "n": 13,
+    "n_skipped": 0
+  },
+  "sumb1241": {
+    "ppl": 2594.7179,
+    "bpc": 4.284354,
+    "iso3": "smw",
+    "lang_name": "Sumbawa",
+    "n": 358,
+    "n_skipped": 0
+  },
+  "sumi1235": {
+    "ppl": 5758.9572,
+    "bpc": 5.297451,
+    "iso3": "nsm",
+    "lang_name": "Sumi Naga",
+    "n": 582,
+    "n_skipped": 0
+  },
+  "surg1248": {
+    "ppl": 1635.5979,
+    "bpc": 6.809303,
+    "iso3": "surg1248",
+    "lang_name": "Surgut Khanty",
+    "n": 35,
+    "n_skipped": 0
+  },
+  "surs1245": {
+    "ppl": 707.8553,
+    "bpc": 4.401285,
+    "iso3": "roh",
+    "lang_name": "Sursilvan-Oberland",
+    "n": 26,
+    "n_skipped": 0
+  },
+  "suru1262": {
+    "ppl": 1465.2645,
+    "bpc": 4.646932,
+    "iso3": "sru",
+    "lang_name": "Suruí",
+    "n": 54,
+    "n_skipped": 0
+  },
+  "swah1253": {
+    "ppl": 2759.3978,
+    "bpc": 4.479418,
+    "iso3": "swh",
+    "lang_name": "Swahili",
+    "n": 277,
+    "n_skipped": 0
+  },
+  "swed1254": {
+    "ppl": 1455.6586,
+    "bpc": 3.239595,
+    "iso3": "swe",
+    "lang_name": "Swedish",
+    "n": 273,
+    "n_skipped": 0
+  },
+  "swis1247": {
+    "ppl": 5890.1939,
+    "bpc": 4.349862,
+    "iso3": "gsw",
+    "lang_name": "Central Alemannic",
+    "n": 24,
+    "n_skipped": 0
+  },
+  "taba1259": {
+    "ppl": 948.7459,
+    "bpc": 5.524906,
+    "iso3": "tab",
+    "lang_name": "Tabasaran",
+    "n": 156,
+    "n_skipped": 0
+  },
+  "taba1266": {
+    "ppl": 2037.4512,
+    "bpc": 4.806266,
+    "iso3": "chf",
+    "lang_name": "Tabasco Chontal",
+    "n": 12,
+    "n_skipped": 0
+  },
+  "taga1270": {
+    "ppl": 968.7885,
+    "bpc": 3.834877,
+    "iso3": "tgl",
+    "lang_name": "Tagalog",
+    "n": 56,
+    "n_skipped": 0
+  },
+  "tami1289": {
+    "ppl": 1513.885,
+    "bpc": 5.278006,
+    "iso3": "tam",
+    "lang_name": "Tamil",
+    "n": 81,
+    "n_skipped": 0
+  },
+  "tari1263": {
+    "ppl": 3537.465,
+    "bpc": 5.56218,
+    "iso3": "rif",
+    "lang_name": "Tarifiyt-Beni-Iznasen-Eastern Middle Atlas Berber",
+    "n": 13,
+    "n_skipped": 0
+  },
+  "taro1264": {
+    "ppl": 2888.8028,
+    "bpc": 4.669601,
+    "iso3": "trv",
+    "lang_name": "Seediq",
+    "n": 57,
+    "n_skipped": 0
+  },
+  "tata1255": {
+    "ppl": 4284.7944,
+    "bpc": 5.217302,
+    "iso3": "tat",
+    "lang_name": "Tatar",
+    "n": 10,
+    "n_skipped": 0
+  },
+  "taul1251": {
+    "ppl": 1626.8536,
+    "bpc": 5.118965,
+    "iso3": "tuh",
+    "lang_name": "Taulil",
+    "n": 32,
+    "n_skipped": 0
+  },
+  "tayo1238": {
+    "ppl": 9576.2657,
+    "bpc": 4.399938,
+    "iso3": "cks",
+    "lang_name": "Tayo",
+    "n": 34,
+    "n_skipped": 0
+  },
+  "tehr1242": {
+    "ppl": 1496.292,
+    "bpc": 4.338294,
+    "iso3": "pes",
+    "lang_name": "Tehrani",
+    "n": 177,
+    "n_skipped": 0
+  },
+  "teiw1235": {
+    "ppl": 3437.7108,
+    "bpc": 4.691455,
+    "iso3": "twe",
+    "lang_name": "Teiwa",
+    "n": 77,
+    "n_skipped": 0
+  },
+  "teop1238": {
+    "ppl": 5066.1426,
+    "bpc": 4.386253,
+    "iso3": "tio",
+    "lang_name": "Teop",
+    "n": 774,
+    "n_skipped": 0
+  },
+  "tete1251": {
+    "ppl": 5062.0245,
+    "bpc": 5.287519,
+    "iso3": "nhg",
+    "lang_name": "Tetelcingo Nahuatl",
+    "n": 14,
+    "n_skipped": 0
+  },
+  "tewa1260": {
+    "ppl": 2087.9119,
+    "bpc": 6.226804,
+    "iso3": "tew",
+    "lang_name": "Rio Grande Tewa",
+    "n": 17,
+    "n_skipped": 0
+  },
+  "texi1237": {
+    "ppl": 3931.1585,
+    "bpc": 7.044684,
+    "iso3": "poq",
+    "lang_name": "Texistepec Popoluca",
+    "n": 26,
+    "n_skipped": 0
+  },
+  "thai1261": {
+    "ppl": 2258.3634,
+    "bpc": 5.423541,
+    "iso3": "tha",
+    "lang_name": "Thai",
+    "n": 105,
+    "n_skipped": 0
+  },
+  "toho1245": {
+    "ppl": 3597.6046,
+    "bpc": 5.404923,
+    "iso3": "ood",
+    "lang_name": "Tohono O'odham",
+    "n": 24,
+    "n_skipped": 0
+  },
+  "tokp1240": {
+    "ppl": 7716.0261,
+    "bpc": 4.4233,
+    "iso3": "tpi",
+    "lang_name": "Tok Pisin",
+    "n": 140,
+    "n_skipped": 0
+  },
+  "tond1251": {
+    "ppl": 3653.9551,
+    "bpc": 5.142113,
+    "iso3": "tdn",
+    "lang_name": "Tondano",
+    "n": 331,
+    "n_skipped": 0
+  },
+  "tong1325": {
+    "ppl": 941.8376,
+    "bpc": 4.64525,
+    "iso3": "ton",
+    "lang_name": "Tonga (Tonga Islands)",
+    "n": 91,
+    "n_skipped": 0
+  },
+  "tosk1239": {
+    "ppl": 2023.2499,
+    "bpc": 5.051931,
+    "iso3": "als",
+    "lang_name": "Northern Tosk Albanian",
+    "n": 23,
+    "n_skipped": 0
+  },
+  "toto1304": {
+    "ppl": 1225.097,
+    "bpc": 5.560568,
+    "iso3": "txe",
+    "lang_name": "Totoli",
+    "n": 35,
+    "n_skipped": 0
+  },
+  "toto1306": {
+    "ppl": 10273.4874,
+    "bpc": 5.820831,
+    "iso3": "ttk",
+    "lang_name": "Totoro",
+    "n": 32,
+    "n_skipped": 0
+  },
+  "trin1278": {
+    "ppl": 2187.6472,
+    "bpc": 4.545935,
+    "iso3": "trn",
+    "lang_name": "Trinitario",
+    "n": 127,
+    "n_skipped": 0
+  },
+  "trio1238": {
+    "ppl": 2612.0825,
+    "bpc": 6.095899,
+    "iso3": "tri",
+    "lang_name": "Trió",
+    "n": 10,
+    "n_skipped": 0
+  },
+  "tsak1249": {
+    "ppl": 1574.2126,
+    "bpc": 5.942659,
+    "iso3": "tkr",
+    "lang_name": "Tsakhur",
+    "n": 14,
+    "n_skipped": 0
+  },
+  "tsou1248": {
+    "ppl": 2110.7531,
+    "bpc": 5.085543,
+    "iso3": "tsu",
+    "lang_name": "Tsou",
+    "n": 103,
+    "n_skipped": 0
+  },
+  "tuka1247": {
+    "ppl": 2335.1107,
+    "bpc": 4.811168,
+    "iso3": "khc",
+    "lang_name": "Tukang Besi",
+    "n": 20,
+    "n_skipped": 0
+  },
+  "tuka1249": {
+    "ppl": 3225.1148,
+    "bpc": 4.644527,
+    "iso3": "bhq",
+    "lang_name": "Tukang Besi South",
+    "n": 32,
+    "n_skipped": 0
+  },
+  "turo1239": {
+    "ppl": 5091.1699,
+    "bpc": 5.397201,
+    "iso3": "tru",
+    "lang_name": "Turoyo",
+    "n": 16,
+    "n_skipped": 0
+  },
+  "tver1240": {
+    "ppl": 8848.3677,
+    "bpc": 4.983788,
+    "iso3": "krl",
+    "lang_name": "Tver",
+    "n": 16,
+    "n_skipped": 0
+  },
+  "tzel1255": {
+    "ppl": 9489.5458,
+    "bpc": 5.454096,
+    "iso3": "tzb",
+    "lang_name": "Tzeltal, Bachajón",
+    "n": 229,
+    "n_skipped": 0
+  },
+  "tzot1259": {
+    "ppl": 3502.2466,
+    "bpc": 5.540736,
+    "iso3": "tzo",
+    "lang_name": "Tzotzil",
+    "n": 10,
+    "n_skipped": 0
+  },
+  "tzot1262": {
+    "ppl": 4658.4383,
+    "bpc": 5.157939,
+    "iso3": "tzc",
+    "lang_name": "Tzotzil, Chamula",
+    "n": 10,
+    "n_skipped": 0
+  },
+  "tzot1264": {
+    "ppl": 4812.1276,
+    "bpc": 5.203649,
+    "iso3": "tzz",
+    "lang_name": "Tzotzil, Zinacantán",
+    "n": 10,
+    "n_skipped": 0
+  },
+  "udih1248": {
+    "ppl": 3365.2466,
+    "bpc": 5.242001,
+    "iso3": "ude",
+    "lang_name": "Udihe",
+    "n": 26,
+    "n_skipped": 0
+  },
+  "udii1243": {
+    "ppl": 3334.5164,
+    "bpc": 5.581335,
+    "iso3": "udi",
+    "lang_name": "Udi",
+    "n": 119,
+    "n_skipped": 0
+  },
+  "udmu1245": {
+    "ppl": 1686.5237,
+    "bpc": 6.501538,
+    "iso3": "udm",
+    "lang_name": "Udmurt",
+    "n": 82,
+    "n_skipped": 0
+  },
+  "uigh1240": {
+    "ppl": 4055.1726,
+    "bpc": 5.393496,
+    "iso3": "uig",
+    "lang_name": "Uighur",
+    "n": 11,
+    "n_skipped": 0
+  },
+  "ukra1253": {
+    "ppl": 2236.0429,
+    "bpc": 4.518602,
+    "iso3": "ukr",
+    "lang_name": "Ukrainian",
+    "n": 17,
+    "n_skipped": 0
+  },
+  "uppe1455": {
+    "ppl": 3954.4524,
+    "bpc": 4.683145,
+    "iso3": "pov",
+    "lang_name": "Upper Guinea Crioulo",
+    "n": 47,
+    "n_skipped": 0
+  },
+  "urdu1245": {
+    "ppl": 3433.5264,
+    "bpc": 5.556026,
+    "iso3": "urd",
+    "lang_name": "Urdu",
+    "n": 34,
+    "n_skipped": 0
+  },
+  "urub1250": {
+    "ppl": 197.0845,
+    "bpc": 5.169021,
+    "iso3": "urb",
+    "lang_name": "Urubú-Kaapor",
+    "n": 30,
+    "n_skipped": 0
+  },
+  "usan1239": {
+    "ppl": 15108.6909,
+    "bpc": 5.492875,
+    "iso3": "wnu",
+    "lang_name": "Usan",
+    "n": 30,
+    "n_skipped": 0
+  },
+  "valm1241": {
+    "ppl": 6269.8594,
+    "bpc": 4.956929,
+    "iso3": "van",
+    "lang_name": "Walman",
+    "n": 62,
+    "n_skipped": 0
+  },
+  "vend1245": {
+    "ppl": 3851.4065,
+    "bpc": 4.407133,
+    "iso3": "ven",
+    "lang_name": "Venda",
+    "n": 10,
+    "n_skipped": 0
+  },
+  "vene1258": {
+    "ppl": 3654.4735,
+    "bpc": 4.368582,
+    "iso3": "vec",
+    "lang_name": "Venetian",
+    "n": 29,
+    "n_skipped": 0
+  },
+  "vera1241": {
+    "ppl": 1604.3803,
+    "bpc": 5.204788,
+    "iso3": "vra",
+    "lang_name": "Vera'a",
+    "n": 455,
+    "n_skipped": 0
+  },
+  "viet1252": {
+    "ppl": 2970.343,
+    "bpc": 4.559135,
+    "iso3": "vie",
+    "lang_name": "Vietnamese",
+    "n": 63,
+    "n_skipped": 0
+  },
+  "vinc1243": {
+    "ppl": 4842.7659,
+    "bpc": 4.596398,
+    "iso3": "svc",
+    "lang_name": "Vincentian Creole English",
+    "n": 46,
+    "n_skipped": 0
+  },
+  "vlaa1240": {
+    "ppl": 2906.0483,
+    "bpc": 3.380639,
+    "iso3": "vls",
+    "lang_name": "Western Flemish",
+    "n": 57,
+    "n_skipped": 0
+  },
+  "voro1241": {
+    "ppl": 5416.5886,
+    "bpc": 4.947712,
+    "iso3": "vro",
+    "lang_name": "Võro-Mulgi-Tartu",
+    "n": 19,
+    "n_skipped": 0
+  },
+  "wamb1258": {
+    "ppl": 1790.0236,
+    "bpc": 4.300694,
+    "iso3": "wmb",
+    "lang_name": "Wambayan",
+    "n": 14,
+    "n_skipped": 0
+  },
+  "wapp1239": {
+    "ppl": 2852.6508,
+    "bpc": 5.466883,
+    "iso3": "wao",
+    "lang_name": "Wappo",
+    "n": 17,
+    "n_skipped": 0
+  },
+  "wara1294": {
+    "ppl": 3704.1804,
+    "bpc": 5.451251,
+    "iso3": "tci",
+    "lang_name": "Anta-Komnzo-Wára-Wérè-Kémä",
+    "n": 130,
+    "n_skipped": 0
+  },
+  "warl1254": {
+    "ppl": 2600.8756,
+    "bpc": 4.330905,
+    "iso3": "wbp",
+    "lang_name": "Warlpiri",
+    "n": 304,
+    "n_skipped": 0
+  },
+  "west1760": {
+    "ppl": 5241.7821,
+    "bpc": 6.783105,
+    "iso3": "liv",
+    "lang_name": "Courland Livonian",
+    "n": 26,
+    "n_skipped": 0
+  },
+  "west2369": {
+    "ppl": 3752.5539,
+    "bpc": 5.006374,
+    "iso3": "pes",
+    "lang_name": "Western Farsi",
+    "n": 382,
+    "n_skipped": 0
+  },
+  "west2391": {
+    "ppl": 10583.1493,
+    "bpc": 5.446826,
+    "iso3": "vot",
+    "lang_name": "West Vod",
+    "n": 24,
+    "n_skipped": 0
+  },
+  "west2635": {
+    "ppl": 6556.9872,
+    "bpc": 5.883764,
+    "iso3": "knj",
+    "lang_name": "Akateko",
+    "n": 27,
+    "n_skipped": 0
+  },
+  "west2863": {
+    "ppl": 1401.0329,
+    "bpc": 4.210532,
+    "iso3": "fri",
+    "lang_name": "Western Frisian (Retired)",
+    "n": 13,
+    "n_skipped": 0
+  },
+  "yaku1245": {
+    "ppl": 5890.0265,
+    "bpc": 5.001447,
+    "iso3": "sah",
+    "lang_name": "Sakha",
+    "n": 314,
+    "n_skipped": 0
+  },
+  "yami1254": {
+    "ppl": 2010.9992,
+    "bpc": 4.252515,
+    "iso3": "tao",
+    "lang_name": "Yami",
+    "n": 52,
+    "n_skipped": 0
+  },
+  "yaqu1251": {
+    "ppl": 3739.7577,
+    "bpc": 4.81447,
+    "iso3": "yaq",
+    "lang_name": "Yaqui",
+    "n": 306,
+    "n_skipped": 0
+  },
+  "yaul1241": {
+    "ppl": 6666.5004,
+    "bpc": 5.258978,
+    "iso3": "yla",
+    "lang_name": "Ulwa (Papua New Guinea)",
+    "n": 303,
+    "n_skipped": 0
+  },
+  "yecu1235": {
+    "ppl": 608.6206,
+    "bpc": 7.050486,
+    "iso3": "tlc",
+    "lang_name": "Yecuatla Totonac",
+    "n": 11,
+    "n_skipped": 0
+  },
+  "yima1244": {
+    "ppl": 1875.7414,
+    "bpc": 4.942384,
+    "iso3": "yima1244",
+    "lang_name": "Yimas-Arafundi-Pidgin",
+    "n": 75,
+    "n_skipped": 0
+  },
+  "yong1288": {
+    "ppl": 43.1266,
+    "bpc": 6.588338,
+    "iso3": "nru",
+    "lang_name": "Yongning Na",
+    "n": 109,
+    "n_skipped": 0
+  },
+  "yoru1245": {
+    "ppl": 3515.1272,
+    "bpc": 5.581525,
+    "iso3": "yor",
+    "lang_name": "Yoruba",
+    "n": 73,
+    "n_skipped": 0
+  },
+  "yuca1254": {
+    "ppl": 1351.9252,
+    "bpc": 5.120875,
+    "iso3": "yua",
+    "lang_name": "Yucatec Maya",
+    "n": 349,
+    "n_skipped": 0
+  },
+  "yuec1235": {
+    "ppl": 2955.6938,
+    "bpc": 4.93726,
+    "iso3": "yue",
+    "lang_name": "Yue Chinese",
+    "n": 173,
+    "n_skipped": 0
+  },
+  "zoro1242": {
+    "ppl": 2315.2884,
+    "bpc": 5.50424,
+    "iso3": "gbz",
+    "lang_name": "Zoroastrian Yazdi",
+    "n": 11,
+    "n_skipped": 0
+  },
+  "zulu1248": {
+    "ppl": 2609.781,
+    "bpc": 4.821161,
+    "iso3": "zul",
+    "lang_name": "Zulu",
+    "n": 78,
+    "n_skipped": 0
+  }
+}

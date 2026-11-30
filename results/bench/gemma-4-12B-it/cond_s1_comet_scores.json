@@ -1,0 +1,154 @@
+{
+  "model": "gemma-4-12B-it",
+  "task": "mt-comet",
+  "n": 14968,
+  "overall": {
+    "comet": 0.741925785591789
+  },
+  "per_lang": {
+    "dani1285": {
+      "scores": {
+        "comet": 0.8747692122062047
+      },
+      "n": 150,
+      "lang_name": "Danish",
+      "family": "Indo-European"
+    },
+    "dutc1256": {
+      "scores": {
+        "comet": 0.8290276430008641
+      },
+      "n": 664,
+      "lang_name": "Dutch",
+      "family": "Indo-European"
+    },
+    "finn1318": {
+      "scores": {
+        "comet": 0.8344910015292815
+      },
+      "n": 833,
+      "lang_name": "Finnish",
+      "family": "Uralic"
+    },
+    "hebr1245": {
+      "scores": {
+        "comet": 0.6797248482260455
+      },
+      "n": 403,
+      "lang_name": "Modern Hebrew",
+      "family": "Afro-Asiatic"
+    },
+    "hind1269": {
+      "scores": {
+        "comet": 0.7896746239425
+      },
+      "n": 191,
+      "lang_name": "Hindi",
+      "family": "Indo-European"
+    },
+    "hung1274": {
+      "scores": {
+        "comet": 0.8271171398201846
+      },
+      "n": 489,
+      "lang_name": "Hungarian",
+      "family": "Uralic"
+    },
+    "indo1316": {
+      "scores": {
+        "comet": 0.8601747139862606
+      },
+      "n": 525,
+      "lang_name": "Standard Indonesian",
+      "family": "Austronesian"
+    },
+    "ital1282": {
+      "scores": {
+        "comet": 0.8406303536480035
+      },
+      "n": 492,
+      "lang_name": "Italian",
+      "family": "Indo-European"
+    },
+    "kore1280": {
+      "scores": {
+        "comet": 0.520793941244483
+      },
+      "n": 2000,
+      "lang_name": "Korean",
+      "family": "Koreanic"
+    },
+    "mand1415": {
+      "scores": {
+        "comet": 0.6335697289258242
+      },
+      "n": 2000,
+      "lang_name": "Mandarin Chinese",
+      "family": "Sino-Tibetan"
+    },
+    "nucl1301": {
+      "scores": {
+        "comet": 0.8110413645765909
+      },
+      "n": 729,
+      "lang_name": "Turkish",
+      "family": "Turkic"
+    },
+    "nucl1643": {
+      "scores": {
+        "comet": 0.7161887929501471
+      },
+      "n": 1925,
+      "lang_name": "Japanese",
+      "family": "Japonic"
+    },
+    "roma1327": {
+      "scores": {
+        "comet": 0.7756171591122057
+      },
+      "n": 179,
+      "lang_name": "Romanian",
+      "family": "Indo-European"
+    },
+    "russ1263": {
+      "scores": {
+        "comet": 0.8016414989693489
+      },
+      "n": 743,
+      "lang_name": "Russian",
+      "family": "Indo-European"
+    },
+    "stan1288": {
+      "scores": {
+        "comet": 0.805667834275181
+      },
+      "n": 619,
+      "lang_name": "Spanish",
+      "family": "Indo-European"
+    },
+    "stan1290": {
+      "scores": {
+        "comet": 0.8407830997292264
+      },
+      "n": 753,
+      "lang_name": "French",
+      "family": "Indo-European"
+    },
+    "stan1295": {
+      "scores": {
+        "comet": 0.8404133592769504
+      },
+      "n": 2000,
+      "lang_name": "German",
+      "family": "Indo-European"
+    },
+    "swed1254": {
+      "scores": {
+        "comet": 0.7625842550735333
+      },
+      "n": 273,
+      "lang_name": "Swedish",
+      "family": "Indo-European"
+    }
+  }
+}

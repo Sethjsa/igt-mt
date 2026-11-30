@@ -1,0 +1,13 @@
+
+==============================================================================
+RQ2 VERDICT
+==============================================================================
+  E4 MT : gold−baseline +19.281 (helps), self−baseline -1.349 (hurts)  [ChrF++]
+  E4 IGT: gold−baseline -0.080 (helps), self−baseline +0.032 (hurts)  [MER]
+  E4 sym: self-penalty MT 0.045 vs IGT 0.135, p=3.23e-28***
+  E5 baseline: interaction (IGT−MT) -0.0025 [-0.0126, +0.0076] p=0.629
+  E5 exposure: interaction (IGT−MT) -0.0057 [-0.0133, +0.0020] p=0.148
+  E6    : lexical content carries the usable signal
+
+  No competence-dependent asymmetry at the input–output level
+  (H1 here); the asymmetry claim rests on RQ3.

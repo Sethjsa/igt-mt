@@ -1,0 +1,3973 @@
+{
+  "n_test": 84105,
+  "n_dev": 3950,
+  "n_pool": 61476,
+  "n_langs": 395,
+  "n_langs_with_dev": 395,
+  "n_langs_with_pool": 13,
+  "max_test_per_lang": 2000,
+  "min_total_examples": 20,
+  "min_dev_per_lang": 10,
+  "max_input_tokens": 1000,
+  "strip_punct": true,
+  "filter_segmentation": true,
+  "filter_word_align": true,
+  "word_align_tolerance": 1,
+  "filter_morpheme_align": true,
+  "dev_sample_seed": 42,
+  "n_dropped_blank_seg": 59782,
+  "n_dropped_word_mismatch": 9908,
+  "n_dropped_morpheme_mismatch": 42939,
+  "per_lang": {
+    "abaz1241": {
+      "lang_name": "Abaza",
+      "iso3": "abq",
+      "family": "Abkhaz-Adyge",
+      "corpus": "odin",
+      "n_test": 51,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 68
+    },
+    "abkh1244": {
+      "lang_name": "Abkhaz",
+      "iso3": "abk",
+      "family": "Abkhaz-Adyge",
+      "corpus": "imtvault",
+      "n_test": 24,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 63
+    },
+    "abui1241": {
+      "lang_name": "Abui",
+      "iso3": "abz",
+      "family": "Timor-Alor-Pantar",
+      "corpus": "imtvault",
+      "n_test": 42,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 79
+    },
+    "achi1257": {
+      "lang_name": "Acehnese",
+      "iso3": "ace",
+      "family": "Austronesian",
+      "corpus": "odin",
+      "n_test": 10,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 56
+    },
+    "afri1274": {
+      "lang_name": "Afrikaans",
+      "iso3": "afr",
+      "family": "Indo-European",
+      "corpus": "odin",
+      "n_test": 325,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 728
+    },
+    "agut1237": {
+      "lang_name": "Agutaynen",
+      "iso3": "agn",
+      "family": "Austronesian",
+      "corpus": "odin",
+      "n_test": 12,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 92
+    },
+    "aika1237": {
+      "lang_name": "Aikanã",
+      "iso3": "tba",
+      "family": "aika",
+      "corpus": "imtvault",
+      "n_test": 138,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 152
+    },
+    "aime1238": {
+      "lang_name": "Aimele",
+      "iso3": "ail",
+      "family": "Bosavi",
+      "corpus": "imtvault",
+      "n_test": 23,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 81
+    },
+    "ainu1240": {
+      "lang_name": "Hokkaido Ainu",
+      "iso3": "ain",
+      "family": "Ainu",
+      "corpus": "wav2gloss",
+      "n_test": 2000,
+      "n_dev": 10,
+      "n_pool": 59,
+      "n_total": 7501
+    },
+    "ainu1252": {
+      "lang_name": "Ainu",
+      "iso3": "ain",
+      "family": "ainu",
+      "corpus": "imtvault",
+      "n_test": 10,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 85
+    },
+    "akan1250": {
+      "lang_name": "Akan",
+      "iso3": "aka",
+      "family": "Atlantic-Congo",
+      "corpus": "imtvault",
+      "n_test": 227,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 378
+    },
+    "alam1246": {
+      "lang_name": "Alamblak",
+      "iso3": "amp",
+      "family": "Sepik",
+      "corpus": "imtvault",
+      "n_test": 18,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 46
+    },
+    "amar1273": {
+      "lang_name": "Amarasi",
+      "iso3": "aaz",
+      "family": "Austronesian",
+      "corpus": "imtvault",
+      "n_test": 45,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 253
+    },
+    "amel1241": {
+      "lang_name": "Amele",
+      "iso3": "aey",
+      "family": "Nuclear Trans New Guinea",
+      "corpus": "odin",
+      "n_test": 54,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 97
+    },
+    "amha1245": {
+      "lang_name": "Amharic",
+      "iso3": "amh",
+      "family": "Afro-Asiatic",
+      "corpus": "imtvault",
+      "n_test": 28,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 75
+    },
+    "anci1242": {
+      "lang_name": "Ionic-Attic Ancient Greek",
+      "iso3": "grc",
+      "family": "Indo-European",
+      "corpus": "odin",
+      "n_test": 31,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 179
+    },
+    "apah1238": {
+      "lang_name": "Apahapsili",
+      "iso3": "yac",
+      "family": "Nuclear Trans New Guinea",
+      "corpus": "wav2gloss",
+      "n_test": 487,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 673
+    },
+    "arab1395": {
+      "lang_name": "Arabic",
+      "iso3": "ayh",
+      "family": "Afro-Asiatic",
+      "corpus": "imtvault",
+      "n_test": 148,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 208
+    },
+    "arap1274": {
+      "lang_name": "Arapaho",
+      "iso3": "arp",
+      "family": "Algic",
+      "corpus": "sigmorphon_st",
+      "n_test": 2000,
+      "n_dev": 10,
+      "n_pool": 42565,
+      "n_total": 45931
+    },
+    "arta1239": {
+      "lang_name": "Arta",
+      "iso3": "atz",
+      "family": "Austronesian",
+      "corpus": "wav2gloss",
+      "n_test": 106,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 782
+    },
+    "atay1247": {
+      "lang_name": "Atayal",
+      "iso3": "tay",
+      "family": "Austronesian",
+      "corpus": "odin",
+      "n_test": 56,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 163
+    },
+    "atin1240": {
+      "lang_name": "Atina-Pazar",
+      "iso3": "lzz",
+      "family": "Kartvelian",
+      "corpus": "imtvault",
+      "n_test": 60,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 74
+    },
+    "avar1256": {
+      "lang_name": "Avar",
+      "iso3": "ava",
+      "family": "Nakh-Daghestanian",
+      "corpus": "imtvault",
+      "n_test": 13,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 54
+    },
+    "avat1244": {
+      "lang_name": "Avatime",
+      "iso3": "avn",
+      "family": "Atlantic-Congo",
+      "corpus": "imtvault",
+      "n_test": 53,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 69
+    },
+    "bagi1246": {
+      "lang_name": "Bagirmi",
+      "iso3": "bmi",
+      "family": "Central Sudanic",
+      "corpus": "odin",
+      "n_test": 10,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 38
+    },
+    "baha1260": {
+      "lang_name": "Bahamas Creole English",
+      "iso3": "bah",
+      "family": "Indo-European",
+      "corpus": "apics",
+      "n_test": 68,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 531
+    },
+    "bali1278": {
+      "lang_name": "Balinese",
+      "iso3": "ban",
+      "family": "Austronesian",
+      "corpus": "odin",
+      "n_test": 84,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 218
+    },
+    "balk1252": {
+      "lang_name": "Balkan Romani",
+      "iso3": "rmn",
+      "family": "Indo-European",
+      "corpus": "wav2gloss",
+      "n_test": 264,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 289
+    },
+    "bamb1262": {
+      "lang_name": "Bambassi",
+      "iso3": "myf",
+      "family": "Blue Nile Mao",
+      "corpus": "imtvault",
+      "n_test": 65,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 76
+    },
+    "bang1341": {
+      "lang_name": "Bangla",
+      "iso3": "ndi",
+      "family": "Atlantic-Congo",
+      "corpus": "imtvault",
+      "n_test": 18,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 58
+    },
+    "barg1250": {
+      "lang_name": "Barguzin",
+      "iso3": "bxr",
+      "family": "Mongolic-Khitan",
+      "corpus": "imtvault",
+      "n_test": 55,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 67
+    },
+    "basq1248": {
+      "lang_name": "Basque",
+      "iso3": "eus",
+      "family": "basq",
+      "corpus": "odin",
+      "n_test": 194,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 631
+    },
+    "bata1298": {
+      "lang_name": "Batad Ifugao",
+      "iso3": "ifb",
+      "family": "Austronesian",
+      "corpus": "odin",
+      "n_test": 18,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 47
+    },
+    "bava1246": {
+      "lang_name": "Bavarian",
+      "iso3": "bar",
+      "family": "Indo-European",
+      "corpus": "odin",
+      "n_test": 36,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 143
+    },
+    "beja1238": {
+      "lang_name": "Beja",
+      "iso3": "bej",
+      "family": "Afro-Asiatic",
+      "corpus": "wav2gloss",
+      "n_test": 1270,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 5568
+    },
+    "belh1239": {
+      "lang_name": "Belhariya",
+      "iso3": "byw",
+      "family": "Sino-Tibetan",
+      "corpus": "odin",
+      "n_test": 64,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 130
+    },
+    "beng1280": {
+      "lang_name": "Bengali",
+      "iso3": "ben",
+      "family": "Indo-European",
+      "corpus": "odin",
+      "n_test": 71,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 153
+    },
+    "berb1259": {
+      "lang_name": "Berbice Creole Dutch",
+      "iso3": "brc",
+      "family": "Indo-European",
+      "corpus": "imtvault",
+      "n_test": 221,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 395
+    },
+    "bini1246": {
+      "lang_name": "Bini",
+      "iso3": "bin",
+      "family": "Atlantic-Congo",
+      "corpus": "odin",
+      "n_test": 195,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 275
+    },
+    "bora1263": {
+      "lang_name": "Bora",
+      "iso3": "boa",
+      "family": "Boran",
+      "corpus": "wav2gloss",
+      "n_test": 443,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 465
+    },
+    "bret1244": {
+      "lang_name": "Breton",
+      "iso3": "bre",
+      "family": "Indo-European",
+      "corpus": "odin",
+      "n_test": 13,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 63
+    },
+    "buku1249": {
+      "lang_name": "Bukusu",
+      "iso3": "bxk",
+      "family": "Atlantic-Congo",
+      "corpus": "imtvault",
+      "n_test": 114,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 156
+    },
+    "bulg1262": {
+      "lang_name": "Bulgarian",
+      "iso3": "bul",
+      "family": "Indo-European",
+      "corpus": "imtvault",
+      "n_test": 27,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 164
+    },
+    "buli1254": {
+      "lang_name": "Buli (Ghana)",
+      "iso3": "bwu",
+      "family": "Atlantic-Congo",
+      "corpus": "imtvault",
+      "n_test": 40,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 146
+    },
+    "capp1239": {
+      "lang_name": "Cappadocian Greek",
+      "iso3": "cpg",
+      "family": "Indo-European",
+      "corpus": "imtvault",
+      "n_test": 40,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 52
+    },
+    "cayu1261": {
+      "lang_name": "Cayuga",
+      "iso3": "cay",
+      "family": "Iroquoian",
+      "corpus": "imtvault",
+      "n_test": 2000,
+      "n_dev": 10,
+      "n_pool": 4,
+      "n_total": 3045
+    },
+    "cebu1242": {
+      "lang_name": "Cebuano",
+      "iso3": "ceb",
+      "family": "Austronesian",
+      "corpus": "odin",
+      "n_test": 11,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 30
+    },
+    "cent1812": {
+      "lang_name": "Central Veps",
+      "iso3": "vep",
+      "family": "Uralic",
+      "corpus": "uratyp",
+      "n_test": 33,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 51
+    },
+    "cent2127": {
+      "lang_name": "Central Alaskan Yupik",
+      "iso3": "esu",
+      "family": "Eskimo-Aleut",
+      "corpus": "imtvault",
+      "n_test": 28,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 55
+    },
+    "chad1249": {
+      "lang_name": "Chadian Arabic",
+      "iso3": "shu",
+      "family": "Afro-Asiatic",
+      "corpus": "odin",
+      "n_test": 11,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 34
+    },
+    "cham1312": {
+      "lang_name": "Chamorro",
+      "iso3": "cha",
+      "family": "Austronesian",
+      "corpus": "odin",
+      "n_test": 88,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 259
+    },
+    "chav1241": {
+      "lang_name": "Chavacano",
+      "iso3": "cbk",
+      "family": "Indo-European",
+      "corpus": "apics",
+      "n_test": 80,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 302
+    },
+    "chhi1245": {
+      "lang_name": "Chintang",
+      "iso3": "ctn",
+      "family": "Sino-Tibetan",
+      "corpus": "imtvault",
+      "n_test": 10,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 29
+    },
+    "chic1270": {
+      "lang_name": "Chickasaw",
+      "iso3": "cic",
+      "family": "Muskogean",
+      "corpus": "odin",
+      "n_test": 11,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 33
+    },
+    "choc1276": {
+      "lang_name": "Choctaw",
+      "iso3": "cho",
+      "family": "Muskogean",
+      "corpus": "odin",
+      "n_test": 39,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 137
+    },
+    "chol1282": {
+      "lang_name": "Chol",
+      "iso3": "ctu",
+      "family": "Mayan",
+      "corpus": "imtvault",
+      "n_test": 56,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 77
+    },
+    "chuk1273": {
+      "lang_name": "Chukchi",
+      "iso3": "ckt",
+      "family": "Chukotko-Kamchatkan",
+      "corpus": "odin",
+      "n_test": 69,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 149
+    },
+    "copt1239": {
+      "lang_name": "Coptic",
+      "iso3": "cop",
+      "family": "Afro-Asiatic",
+      "corpus": "imtvault",
+      "n_test": 53,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 91
+    },
+    "crow1244": {
+      "lang_name": "Crow",
+      "iso3": "cro",
+      "family": "Siouan",
+      "corpus": "imtvault",
+      "n_test": 11,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 26
+    },
+    "cupe1243": {
+      "lang_name": "Cupeño",
+      "iso3": "cup",
+      "family": "Uto-Aztecan",
+      "corpus": "odin",
+      "n_test": 11,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 116
+    },
+    "cusc1236": {
+      "lang_name": "Cusco Quechua",
+      "iso3": "quz",
+      "family": "Quechuan",
+      "corpus": "odin",
+      "n_test": 180,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 282
+    },
+    "czec1258": {
+      "lang_name": "Czech",
+      "iso3": "ces",
+      "family": "Indo-European",
+      "corpus": "odin",
+      "n_test": 92,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 537
+    },
+    "daka1243": {
+      "lang_name": "Dakaka",
+      "iso3": "bpa",
+      "family": "Austronesian",
+      "corpus": "imtvault",
+      "n_test": 70,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 755
+    },
+    "dama1278": {
+      "lang_name": "Daman-Diu Portuguese",
+      "iso3": "idb",
+      "family": "Indo-European",
+      "corpus": "apics",
+      "n_test": 77,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 155
+    },
+    "dani1285": {
+      "lang_name": "Danish",
+      "iso3": "dan",
+      "family": "Indo-European",
+      "corpus": "odin",
+      "n_test": 150,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 471
+    },
+    "dann1241": {
+      "lang_name": "Dan",
+      "iso3": "daf",
+      "family": "Mande",
+      "corpus": "imtvault",
+      "n_test": 20,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 57
+    },
+    "darg1241": {
+      "lang_name": "North-Central Dargwa",
+      "iso3": "dar",
+      "family": "Nakh-Daghestanian",
+      "corpus": "imtvault",
+      "n_test": 531,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 583
+    },
+    "dido1241": {
+      "lang_name": "Tsez",
+      "iso3": "ddo",
+      "family": "Nakh-Daghestanian",
+      "corpus": "sigmorphon_st",
+      "n_test": 2000,
+      "n_dev": 10,
+      "n_pool": 2357,
+      "n_total": 4511
+    },
+    "dier1241": {
+      "lang_name": "Dieri",
+      "iso3": "dif",
+      "family": "Pama-Nyungan",
+      "corpus": "odin",
+      "n_test": 29,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 45
+    },
+    "dink1262": {
+      "lang_name": "Dinka",
+      "iso3": "din",
+      "family": "Nilotic",
+      "corpus": "imtvault",
+      "n_test": 44,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 105
+    },
+    "djin1251": {
+      "lang_name": "Jingulu",
+      "iso3": "jig",
+      "family": "Mirndi",
+      "corpus": "odin",
+      "n_test": 100,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 120
+    },
+    "dogr1252": {
+      "lang_name": "Dogrib",
+      "iso3": "dgr",
+      "family": "Athabaskan-Eyak-Tlingit",
+      "corpus": "imtvault",
+      "n_test": 29,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 62
+    },
+    "dolg1241": {
+      "lang_name": "Dolgan",
+      "iso3": "dlg",
+      "family": "Turkic",
+      "corpus": "wav2gloss",
+      "n_test": 2000,
+      "n_dev": 10,
+      "n_pool": 7089,
+      "n_total": 10144
+    },
+    "drun1238": {
+      "lang_name": "Drung",
+      "iso3": "duu",
+      "family": "Sino-Tibetan",
+      "corpus": "odin",
+      "n_test": 53,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 108
+    },
+    "dutc1256": {
+      "lang_name": "Dutch",
+      "iso3": "nld",
+      "family": "Indo-European",
+      "corpus": "odin",
+      "n_test": 664,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 1570
+    },
+    "east1436": {
+      "lang_name": "Eastern Pahari",
+      "iso3": "nep",
+      "family": "Indo-European",
+      "corpus": "odin",
+      "n_test": 13,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 35
+    },
+    "east2295": {
+      "lang_name": "Eastern Yiddish",
+      "iso3": "ydd",
+      "family": "Indo-European",
+      "corpus": "odin",
+      "n_test": 15,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 71
+    },
+    "east2379": {
+      "lang_name": "Eastern Arrernte",
+      "iso3": "aer",
+      "family": "Pama-Nyungan",
+      "corpus": "odin",
+      "n_test": 10,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 24
+    },
+    "east2534": {
+      "lang_name": "Eastern Canadian Inuktitut",
+      "iso3": "ike",
+      "family": "Eskimo-Aleut",
+      "corpus": "odin",
+      "n_test": 178,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 279
+    },
+    "east2542": {
+      "lang_name": "Eastern Ojibwa",
+      "iso3": "ojg",
+      "family": "Algic",
+      "corpus": "imtvault",
+      "n_test": 13,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 27
+    },
+    "east2652": {
+      "lang_name": "Eastern Oromo",
+      "iso3": "hae",
+      "family": "Afro-Asiatic",
+      "corpus": "imtvault",
+      "n_test": 17,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 45
+    },
+    "east2879": {
+      "lang_name": "East Mansi",
+      "iso3": "east2879",
+      "family": "Uralic",
+      "corpus": "uratyp",
+      "n_test": 16,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 42
+    },
+    "egyp1253": {
+      "lang_name": "Egyptian Arabic",
+      "iso3": "arz",
+      "family": "Afro-Asiatic",
+      "corpus": "odin",
+      "n_test": 13,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 47
+    },
+    "erzy1239": {
+      "lang_name": "Erzya",
+      "iso3": "myv",
+      "family": "Uralic",
+      "corpus": "uratyp",
+      "n_test": 107,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 130
+    },
+    "esto1258": {
+      "lang_name": "Estonian",
+      "iso3": "ekk",
+      "family": "Uralic",
+      "corpus": "imtvault",
+      "n_test": 76,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 118
+    },
+    "even1259": {
+      "lang_name": "Evenki",
+      "iso3": "evn",
+      "family": "Tungusic",
+      "corpus": "wav2gloss",
+      "n_test": 2000,
+      "n_dev": 10,
+      "n_pool": 47,
+      "n_total": 2230
+    },
+    "ewee1241": {
+      "lang_name": "Ewe",
+      "iso3": "ewe",
+      "family": "Atlantic-Congo",
+      "corpus": "odin",
+      "n_test": 61,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 137
+    },
+    "fada1250": {
+      "lang_name": "Annobonese",
+      "iso3": "fab",
+      "family": "Indo-European",
+      "corpus": "apics",
+      "n_test": 183,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 322
+    },
+    "fana1235": {
+      "lang_name": "Fanagalo",
+      "iso3": "fng",
+      "family": "Pidgin",
+      "corpus": "imtvault",
+      "n_test": 126,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 221
+    },
+    "faro1244": {
+      "lang_name": "Faroese",
+      "iso3": "fao",
+      "family": "Indo-European",
+      "corpus": "odin",
+      "n_test": 11,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 78
+    },
+    "fern1234": {
+      "lang_name": "Pichi",
+      "iso3": "fpe",
+      "family": "Indo-European",
+      "corpus": "imtvault",
+      "n_test": 90,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 1826
+    },
+    "fiji1243": {
+      "lang_name": "Fijian",
+      "iso3": "fij",
+      "family": "Austronesian",
+      "corpus": "odin",
+      "n_test": 38,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 69
+    },
+    "finn1318": {
+      "lang_name": "Finnish",
+      "iso3": "fin",
+      "family": "Uralic",
+      "corpus": "odin",
+      "n_test": 833,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 2187
+    },
+    "fonn1241": {
+      "lang_name": "Fon",
+      "iso3": "fon",
+      "family": "Atlantic-Congo",
+      "corpus": "odin",
+      "n_test": 12,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 85
+    },
+    "fore1265": {
+      "lang_name": "Forest Enets",
+      "iso3": "enf",
+      "family": "Uralic",
+      "corpus": "uratyp",
+      "n_test": 39,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 53
+    },
+    "fwee1238": {
+      "lang_name": "Fwe",
+      "iso3": "fwe",
+      "family": "Atlantic-Congo",
+      "corpus": "imtvault",
+      "n_test": 1127,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 1386
+    },
+    "gand1255": {
+      "lang_name": "Ganda",
+      "iso3": "lug",
+      "family": "Atlantic-Congo",
+      "corpus": "imtvault",
+      "n_test": 66,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 117
+    },
+    "gitx1241": {
+      "lang_name": "Gitxsan",
+      "iso3": "git",
+      "family": "Tsimshian",
+      "corpus": "sigmorphon_st",
+      "n_test": 113,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 168
+    },
+    "goro1270": {
+      "lang_name": "Gorowa",
+      "iso3": "gow",
+      "family": "Afro-Asiatic",
+      "corpus": "wav2gloss",
+      "n_test": 846,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 2031
+    },
+    "gras1239": {
+      "lang_name": "Grassland Mari",
+      "iso3": "mhr",
+      "family": "Uralic",
+      "corpus": "uratyp",
+      "n_test": 38,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 55
+    },
+    "gree1276": {
+      "lang_name": "Greek",
+      "iso3": "grc",
+      "family": "Indo-European",
+      "corpus": "imtvault",
+      "n_test": 76,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 524
+    },
+    "guad1242": {
+      "lang_name": "Guadeloupe-Martinique Creole French",
+      "iso3": "gcf",
+      "family": "Indo-European",
+      "corpus": "apics",
+      "n_test": 112,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 467
+    },
+    "guan1269": {
+      "lang_name": "Kotiria",
+      "iso3": "gvc",
+      "family": "Tucanoan",
+      "corpus": "imtvault",
+      "n_test": 130,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 261
+    },
+    "guia1246": {
+      "lang_name": "Guianese Creole French",
+      "iso3": "gcr",
+      "family": "Indo-European",
+      "corpus": "imtvault",
+      "n_test": 50,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 216
+    },
+    "guil1236": {
+      "lang_name": "Güilá Zapotec",
+      "iso3": "ztu",
+      "family": "Otomanguean",
+      "corpus": "odin",
+      "n_test": 38,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 91
+    },
+    "gunw1252": {
+      "lang_name": "Bininj Kun-Wok",
+      "iso3": "gup",
+      "family": "Gunwinyguan",
+      "corpus": "odin",
+      "n_test": 12,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 23
+    },
+    "guri1247": {
+      "lang_name": "Gurindji",
+      "iso3": "gue",
+      "family": "Pama-Nyungan",
+      "corpus": "odin",
+      "n_test": 19,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 45
+    },
+    "guri1249": {
+      "lang_name": "Gurindji Kriol",
+      "iso3": "gjr",
+      "family": "Mixed Language",
+      "corpus": "imtvault",
+      "n_test": 256,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 326
+    },
+    "gyel1242": {
+      "lang_name": "Gyele",
+      "iso3": "gyi",
+      "family": "Atlantic-Congo",
+      "corpus": "imtvault",
+      "n_test": 1016,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 1330
+    },
+    "hait1244": {
+      "lang_name": "Haitian",
+      "iso3": "hat",
+      "family": "Indo-European",
+      "corpus": "odin",
+      "n_test": 46,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 768
+    },
+    "haka1240": {
+      "lang_name": "Haka Chin",
+      "iso3": "cnh",
+      "family": "Sino-Tibetan",
+      "corpus": "odin",
+      "n_test": 20,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 52
+    },
+    "halh1238": {
+      "lang_name": "Halh Mongolian",
+      "iso3": "khk",
+      "family": "Mongolic-Khitan",
+      "corpus": "imtvault",
+      "n_test": 116,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 150
+    },
+    "halk1245": {
+      "lang_name": "Halkomelem",
+      "iso3": "hur",
+      "family": "Salishan",
+      "corpus": "odin",
+      "n_test": 22,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 91
+    },
+    "haus1257": {
+      "lang_name": "Hausa",
+      "iso3": "hau",
+      "family": "Afro-Asiatic",
+      "corpus": "odin",
+      "n_test": 182,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 1336
+    },
+    "hawa1247": {
+      "lang_name": "Hawai'i Creole English",
+      "iso3": "hwc",
+      "family": "Indo-European",
+      "corpus": "apics",
+      "n_test": 13,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 113
+    },
+    "hebr1245": {
+      "lang_name": "Modern Hebrew",
+      "iso3": "heb",
+      "family": "Afro-Asiatic",
+      "corpus": "odin",
+      "n_test": 403,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 732
+    },
+    "hehe1240": {
+      "lang_name": "Hehe",
+      "iso3": "heh",
+      "family": "Atlantic-Congo",
+      "corpus": "imtvault",
+      "n_test": 34,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 50
+    },
+    "hida1246": {
+      "lang_name": "Hidatsa",
+      "iso3": "hid",
+      "family": "Siouan",
+      "corpus": "imtvault",
+      "n_test": 10,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 29
+    },
+    "hind1269": {
+      "lang_name": "Hindi",
+      "iso3": "hin",
+      "family": "Indo-European",
+      "corpus": "odin",
+      "n_test": 191,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 587
+    },
+    "hoch1243": {
+      "lang_name": "Ho-Chunk",
+      "iso3": "win",
+      "family": "Siouan",
+      "corpus": "imtvault",
+      "n_test": 95,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 138
+    },
+    "hual1241": {
+      "lang_name": "Huallaga Huánuco Quechua",
+      "iso3": "qub",
+      "family": "Quechuan",
+      "corpus": "odin",
+      "n_test": 13,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 32
+    },
+    "hung1274": {
+      "lang_name": "Hungarian",
+      "iso3": "hun",
+      "family": "Uralic",
+      "corpus": "odin",
+      "n_test": 489,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 1393
+    },
+    "hunz1247": {
+      "lang_name": "Hunzib",
+      "iso3": "huz",
+      "family": "Nakh-Daghestanian",
+      "corpus": "imtvault",
+      "n_test": 16,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 49
+    },
+    "ibib1240": {
+      "lang_name": "Ibibio",
+      "iso3": "ibb",
+      "family": "Atlantic-Congo",
+      "corpus": "imtvault",
+      "n_test": 44,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 62
+    },
+    "icel1247": {
+      "lang_name": "Icelandic",
+      "iso3": "isl",
+      "family": "Indo-European",
+      "corpus": "imtvault",
+      "n_test": 53,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 344
+    },
+    "ikal1242": {
+      "lang_name": "Ikalanga",
+      "iso3": "kck",
+      "family": "Atlantic-Congo",
+      "corpus": "imtvault",
+      "n_test": 48,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 67
+    },
+    "ikkk1242": {
+      "lang_name": "Ik",
+      "iso3": "ikx",
+      "family": "Kuliak",
+      "corpus": "imtvault",
+      "n_test": 21,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 198
+    },
+    "imba1240": {
+      "lang_name": "Imbabura Highland Quichua",
+      "iso3": "qvi",
+      "family": "Quechuan",
+      "corpus": "odin",
+      "n_test": 32,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 69
+    },
+    "indo1316": {
+      "lang_name": "Standard Indonesian",
+      "iso3": "ind",
+      "family": "Austronesian",
+      "corpus": "odin",
+      "n_test": 525,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 832
+    },
+    "ingu1240": {
+      "lang_name": "Ingush",
+      "iso3": "inh",
+      "family": "Nakh-Daghestanian",
+      "corpus": "imtvault",
+      "n_test": 47,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 108
+    },
+    "iris1253": {
+      "lang_name": "Irish",
+      "iso3": "gle",
+      "family": "Indo-European",
+      "corpus": "odin",
+      "n_test": 168,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 459
+    },
+    "ital1282": {
+      "lang_name": "Italian",
+      "iso3": "ita",
+      "family": "Indo-European",
+      "corpus": "odin",
+      "n_test": 492,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 1547
+    },
+    "iton1250": {
+      "lang_name": "Itonama",
+      "iso3": "ito",
+      "family": "iton",
+      "corpus": "odin",
+      "n_test": 35,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 49
+    },
+    "izon1238": {
+      "lang_name": "Izon",
+      "iso3": "ijc",
+      "family": "Ijoid",
+      "corpus": "odin",
+      "n_test": 36,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 57
+    },
+    "jaka1246": {
+      "lang_name": "Jakalteko, Western",
+      "iso3": "jai",
+      "family": "Bookkeeping",
+      "corpus": "odin",
+      "n_test": 10,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 36
+    },
+    "jama1262": {
+      "lang_name": "Jamaican Creole English",
+      "iso3": "jam",
+      "family": "Indo-European",
+      "corpus": "imtvault",
+      "n_test": 79,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 416
+    },
+    "jeju1234": {
+      "lang_name": "Jejueo",
+      "iso3": "jje",
+      "family": "Koreanic",
+      "corpus": "wav2gloss",
+      "n_test": 1300,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 1458
+    },
+    "jiar1240": {
+      "lang_name": "Northern Gyalrong",
+      "iso3": "jya",
+      "family": "Sino-Tibetan",
+      "corpus": "imtvault",
+      "n_test": 2000,
+      "n_dev": 10,
+      "n_pool": 1356,
+      "n_total": 3538
+    },
+    "kaba1278": {
+      "lang_name": "Kabardian",
+      "iso3": "kbd",
+      "family": "Abkhaz-Adyge",
+      "corpus": "odin",
+      "n_test": 50,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 81
+    },
+    "kabu1256": {
+      "lang_name": "Kabuverdianu",
+      "iso3": "kea",
+      "family": "Indo-European",
+      "corpus": "apics",
+      "n_test": 40,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 557
+    },
+    "kach1280": {
+      "lang_name": "Southern Jinghpaw",
+      "iso3": "kac",
+      "family": "Sino-Tibetan",
+      "corpus": "wav2gloss",
+      "n_test": 645,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 1001
+    },
+    "kaga1256": {
+      "lang_name": "Kagayanen",
+      "iso3": "cgc",
+      "family": "Austronesian",
+      "corpus": "imtvault",
+      "n_test": 1282,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 1820
+    },
+    "kajt1238": {
+      "lang_name": "kajt1238",
+      "iso3": "xdq",
+      "family": "kajt",
+      "corpus": "imtvault",
+      "n_test": 996,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 2312
+    },
+    "kaka1265": {
+      "lang_name": "Kakabe",
+      "iso3": "kke",
+      "family": "Mande",
+      "corpus": "wav2gloss",
+      "n_test": 899,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 954
+    },
+    "kala1399": {
+      "lang_name": "Kalaallisut",
+      "iso3": "kal",
+      "family": "Eskimo-Aleut",
+      "corpus": "imtvault",
+      "n_test": 14,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 44
+    },
+    "kama1365": {
+      "lang_name": "Kamang",
+      "iso3": "woi",
+      "family": "Timor-Alor-Pantar",
+      "corpus": "imtvault",
+      "n_test": 15,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 51
+    },
+    "kama1378": {
+      "lang_name": "Kamas (Uralic)",
+      "iso3": "xas",
+      "family": "Uralic",
+      "corpus": "wav2gloss",
+      "n_test": 2000,
+      "n_dev": 10,
+      "n_pool": 6517,
+      "n_total": 9254
+    },
+    "kaqc1270": {
+      "lang_name": "Kaqchikel",
+      "iso3": "cak",
+      "family": "Mayan",
+      "corpus": "imtvault",
+      "n_test": 58,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 77
+    },
+    "kara1499": {
+      "lang_name": "Kalamang",
+      "iso3": "kgv",
+      "family": "West Bomberai",
+      "corpus": "wav2gloss",
+      "n_test": 472,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 1871
+    },
+    "kash1277": {
+      "lang_name": "Kashmiri",
+      "iso3": "kas",
+      "family": "Indo-European",
+      "corpus": "odin",
+      "n_test": 45,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 231
+    },
+    "kava1241": {
+      "lang_name": "Kavalan",
+      "iso3": "ckv",
+      "family": "Austronesian",
+      "corpus": "odin",
+      "n_test": 72,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 113
+    },
+    "kaya1319": {
+      "lang_name": "Kayardild",
+      "iso3": "gyd",
+      "family": "Tangkic",
+      "corpus": "odin",
+      "n_test": 39,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 81
+    },
+    "keni1249": {
+      "lang_name": "Keningau Murut",
+      "iso3": "kxi",
+      "family": "Austronesian",
+      "corpus": "odin",
+      "n_test": 208,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 344
+    },
+    "kett1243": {
+      "lang_name": "Ket",
+      "iso3": "ket",
+      "family": "Yeniseian",
+      "corpus": "imtvault",
+      "n_test": 31,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 68
+    },
+    "khan1273": {
+      "lang_name": "Kazym-Berezover-Suryskarer Khanty",
+      "iso3": "kca",
+      "family": "Uralic",
+      "corpus": "uratyp",
+      "n_test": 50,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 89
+    },
+    "khva1239": {
+      "lang_name": "Khwarshi-Inkhoqwari",
+      "iso3": "khv",
+      "family": "Nakh-Daghestanian",
+      "corpus": "imtvault",
+      "n_test": 21,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 34
+    },
+    "kiny1244": {
+      "lang_name": "Kinyarwanda",
+      "iso3": "kin",
+      "family": "Atlantic-Congo",
+      "corpus": "odin",
+      "n_test": 62,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 195
+    },
+    "kips1239": {
+      "lang_name": "Kipsigis",
+      "iso3": "sgc",
+      "family": "Nilotic",
+      "corpus": "imtvault",
+      "n_test": 59,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 79
+    },
+    "kitu1246": {
+      "lang_name": "Kituba (Democratic Republic of Congo)",
+      "iso3": "ktu",
+      "family": "Atlantic-Congo",
+      "corpus": "apics",
+      "n_test": 29,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 100
+    },
+    "kjac1234": {
+      "lang_name": "Chinese Pidgin Russian",
+      "iso3": "kjac1234",
+      "family": "Pidgin",
+      "corpus": "apics",
+      "n_test": 55,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 306
+    },
+    "koas1236": {
+      "lang_name": "Koasati",
+      "iso3": "cku",
+      "family": "Muskogean",
+      "corpus": "imtvault",
+      "n_test": 13,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 64
+    },
+    "komi1268": {
+      "lang_name": "Komi-Zyrian",
+      "iso3": "kpv",
+      "family": "Uralic",
+      "corpus": "uratyp",
+      "n_test": 49,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 77
+    },
+    "komn1238": {
+      "lang_name": "Kómnjo",
+      "iso3": "tci",
+      "family": "Yam",
+      "corpus": "wav2gloss",
+      "n_test": 2000,
+      "n_dev": 10,
+      "n_pool": 483,
+      "n_total": 2552
+    },
+    "konk1269": {
+      "lang_name": "Konkomba",
+      "iso3": "xon",
+      "family": "Atlantic-Congo",
+      "corpus": "imtvault",
+      "n_test": 41,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 70
+    },
+    "kore1280": {
+      "lang_name": "Korean",
+      "iso3": "kor",
+      "family": "Koreanic",
+      "corpus": "odin",
+      "n_test": 2000,
+      "n_dev": 10,
+      "n_pool": 43,
+      "n_total": 3495
+    },
+    "korl1238": {
+      "lang_name": "Korlai Portuguese",
+      "iso3": "vkp",
+      "family": "Indo-European",
+      "corpus": "apics",
+      "n_test": 178,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 453
+    },
+    "koyr1242": {
+      "lang_name": "Koyraboro Senni Songhai",
+      "iso3": "ses",
+      "family": "Songhay",
+      "corpus": "odin",
+      "n_test": 17,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 53
+    },
+    "kozy1238": {
+      "lang_name": "Kozymodemyan",
+      "iso3": "mrj",
+      "family": "Uralic",
+      "corpus": "uratyp",
+      "n_test": 29,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 43
+    },
+    "krio1252": {
+      "lang_name": "Kriol",
+      "iso3": "rop",
+      "family": "Indo-European",
+      "corpus": "imtvault",
+      "n_test": 363,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 670
+    },
+    "kron1241": {
+      "lang_name": "Krongo",
+      "iso3": "kgo",
+      "family": "Kadugli-Krongo",
+      "corpus": "imtvault",
+      "n_test": 11,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 59
+    },
+    "kumi1248": {
+      "lang_name": "Tipai-Kumeyaay-Huerteno",
+      "iso3": "dih",
+      "family": "Cochimi-Yuman",
+      "corpus": "imtvault",
+      "n_test": 22,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 54
+    },
+    "kute1249": {
+      "lang_name": "Kutenai",
+      "iso3": "kut",
+      "family": "kute",
+      "corpus": "odin",
+      "n_test": 60,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 174
+    },
+    "kwaz1243": {
+      "lang_name": "Kwaza",
+      "iso3": "xwa",
+      "family": "kwaz",
+      "corpus": "imtvault",
+      "n_test": 43,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 68
+    },
+    "lako1247": {
+      "lang_name": "Lakota",
+      "iso3": "lkt",
+      "family": "Siouan",
+      "corpus": "imtvault",
+      "n_test": 16,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 67
+    },
+    "lati1261": {
+      "lang_name": "Latin",
+      "iso3": "lat",
+      "family": "Indo-European",
+      "corpus": "imtvault",
+      "n_test": 12,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 68
+    },
+    "latv1249": {
+      "lang_name": "Latvian",
+      "iso3": "lav",
+      "family": "Indo-European",
+      "corpus": "imtvault",
+      "n_test": 26,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 57
+    },
+    "lezg1247": {
+      "lang_name": "Lezgian",
+      "iso3": "lez",
+      "family": "Nakh-Daghestanian",
+      "corpus": "sigmorphon_st",
+      "n_test": 715,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 750
+    },
+    "ling1263": {
+      "lang_name": "Kinshasa Lingala",
+      "iso3": "lin",
+      "family": "Atlantic-Congo",
+      "corpus": "imtvault",
+      "n_test": 201,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 283
+    },
+    "lith1251": {
+      "lang_name": "Lithuanian",
+      "iso3": "lit",
+      "family": "Indo-European",
+      "corpus": "imtvault",
+      "n_test": 26,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 67
+    },
+    "livv1243": {
+      "lang_name": "Livvi",
+      "iso3": "olo",
+      "family": "Uralic",
+      "corpus": "uratyp",
+      "n_test": 33,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 47
+    },
+    "logo1258": {
+      "lang_name": "Logooli",
+      "iso3": "rag",
+      "family": "Atlantic-Congo",
+      "corpus": "imtvault",
+      "n_test": 119,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 137
+    },
+    "logu1236": {
+      "lang_name": "Logudorese Sardinian",
+      "iso3": "src",
+      "family": "Indo-European",
+      "corpus": "odin",
+      "n_test": 10,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 27
+    },
+    "loka1252": {
+      "lang_name": "Lokaa",
+      "iso3": "yaz",
+      "family": "Atlantic-Congo",
+      "corpus": "odin",
+      "n_test": 53,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 72
+    },
+    "loui1240": {
+      "lang_name": "Louisiana Creole French",
+      "iso3": "lou",
+      "family": "Indo-European",
+      "corpus": "imtvault",
+      "n_test": 179,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 750
+    },
+    "ludi1246": {
+      "lang_name": "Ludian",
+      "iso3": "lud",
+      "family": "Uralic",
+      "corpus": "uratyp",
+      "n_test": 68,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 96
+    },
+    "mafe1237": {
+      "lang_name": "Mafea",
+      "iso3": "mkv",
+      "family": "Austronesian",
+      "corpus": "imtvault",
+      "n_test": 25,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 35
+    },
+    "mala1479": {
+      "lang_name": "Central Malay",
+      "iso3": "zlm",
+      "family": "Austronesian",
+      "corpus": "imtvault",
+      "n_test": 14,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 45
+    },
+    "malt1254": {
+      "lang_name": "Maltese",
+      "iso3": "mlt",
+      "family": "Afro-Asiatic",
+      "corpus": "imtvault",
+      "n_test": 94,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 127
+    },
+    "mand1415": {
+      "lang_name": "Mandarin Chinese",
+      "iso3": "cmn",
+      "family": "Sino-Tibetan",
+      "corpus": "odin",
+      "n_test": 2000,
+      "n_dev": 10,
+      "n_pool": 603,
+      "n_total": 4334
+    },
+    "mans1258": {
+      "lang_name": "Northern Mansi",
+      "iso3": "mns",
+      "family": "Uralic",
+      "corpus": "uratyp",
+      "n_test": 14,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 27
+    },
+    "mapu1245": {
+      "lang_name": "Mapudungun",
+      "iso3": "arn",
+      "family": "Araucanian",
+      "corpus": "odin",
+      "n_test": 133,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 172
+    },
+    "mara1378": {
+      "lang_name": "Marathi",
+      "iso3": "mar",
+      "family": "Indo-European",
+      "corpus": "imtvault",
+      "n_test": 11,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 83
+    },
+    "mari1440": {
+      "lang_name": "Maricopa",
+      "iso3": "mrc",
+      "family": "Cochimi-Yuman",
+      "corpus": "imtvault",
+      "n_test": 15,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 55
+    },
+    "mart1255": {
+      "lang_name": "Martuthunira",
+      "iso3": "vma",
+      "family": "Pama-Nyungan",
+      "corpus": "imtvault",
+      "n_test": 21,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 43
+    },
+    "maru1252": {
+      "lang_name": "Marúbo",
+      "iso3": "mzr",
+      "family": "Pano-Tacanan",
+      "corpus": "imtvault",
+      "n_test": 85,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 97
+    },
+    "mati1253": {
+      "lang_name": "Matipuhy",
+      "iso3": "mzo",
+      "family": "Cariban",
+      "corpus": "imtvault",
+      "n_test": 344,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 579
+    },
+    "mauw1238": {
+      "lang_name": "Mauwake",
+      "iso3": "mhl",
+      "family": "Nuclear Trans New Guinea",
+      "corpus": "imtvault",
+      "n_test": 1144,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 2129
+    },
+    "mbug1240": {
+      "lang_name": "Mbugu",
+      "iso3": "mhd",
+      "family": "Atlantic-Congo",
+      "corpus": "apics",
+      "n_test": 62,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 85
+    },
+    "medi1245": {
+      "lang_name": "Media Lengua",
+      "iso3": "mue",
+      "family": "Mixed Language",
+      "corpus": "imtvault",
+      "n_test": 164,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 182
+    },
+    "mege1234": {
+      "lang_name": "Megeb",
+      "iso3": "dar",
+      "family": "Nakh-Daghestanian",
+      "corpus": "imtvault",
+      "n_test": 196,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 215
+    },
+    "mesk1242": {
+      "lang_name": "Meskwaki",
+      "iso3": "sac",
+      "family": "Algic",
+      "corpus": "odin",
+      "n_test": 12,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 55
+    },
+    "mich1243": {
+      "lang_name": "Heritage Michif",
+      "iso3": "crg",
+      "family": "Algic",
+      "corpus": "apics",
+      "n_test": 437,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 542
+    },
+    "minn1241": {
+      "lang_name": "Min Nan Chinese",
+      "iso3": "nan",
+      "family": "Sino-Tibetan",
+      "corpus": "odin",
+      "n_test": 62,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 161
+    },
+    "moha1256": {
+      "lang_name": "Mohave",
+      "iso3": "mov",
+      "family": "Cochimi-Yuman",
+      "corpus": "imtvault",
+      "n_test": 13,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 25
+    },
+    "moks1248": {
+      "lang_name": "Moksha",
+      "iso3": "mdf",
+      "family": "Uralic",
+      "corpus": "uratyp",
+      "n_test": 95,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 110
+    },
+    "molo1266": {
+      "lang_name": "Moloko",
+      "iso3": "mlw",
+      "family": "Afro-Asiatic",
+      "corpus": "imtvault",
+      "n_test": 291,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 1031
+    },
+    "mong1331": {
+      "lang_name": "Mongolian",
+      "iso3": "mon",
+      "family": "Mongolic-Khitan",
+      "corpus": "imtvault",
+      "n_test": 13,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 50
+    },
+    "mose1249": {
+      "lang_name": "Mosetén-Chimané",
+      "iso3": "cas",
+      "family": "mose",
+      "corpus": "imtvault",
+      "n_test": 11,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 26
+    },
+    "moss1236": {
+      "lang_name": "Mossi",
+      "iso3": "mos",
+      "family": "Atlantic-Congo",
+      "corpus": "imtvault",
+      "n_test": 26,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 43
+    },
+    "nafa1256": {
+      "lang_name": "Nafara",
+      "iso3": "sef",
+      "family": "Atlantic-Congo",
+      "corpus": "imtvault",
+      "n_test": 14,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 25
+    },
+    "nama1264": {
+      "lang_name": "Nama (Namibia)",
+      "iso3": "naq",
+      "family": "Khoe-Kwadi",
+      "corpus": "odin",
+      "n_test": 31,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 118
+    },
+    "nand1264": {
+      "lang_name": "Nande",
+      "iso3": "nnb",
+      "family": "Atlantic-Congo",
+      "corpus": "odin",
+      "n_test": 78,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 125
+    },
+    "natu1246": {
+      "lang_name": "Natügu",
+      "iso3": "ntu",
+      "family": "Austronesian",
+      "corpus": "sigmorphon_st",
+      "n_test": 974,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 984
+    },
+    "nava1243": {
+      "lang_name": "Navajo",
+      "iso3": "nav",
+      "family": "Athabaskan-Eyak-Tlingit",
+      "corpus": "odin",
+      "n_test": 50,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 174
+    },
+    "neap1235": {
+      "lang_name": "Continental Southern Italian",
+      "iso3": "nap",
+      "family": "Indo-European",
+      "corpus": "imtvault",
+      "n_test": 38,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 86
+    },
+    "nege1244": {
+      "lang_name": "Virgin Islands Dutch Creole",
+      "iso3": "dcr",
+      "family": "Indo-European",
+      "corpus": "imtvault",
+      "n_test": 24,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 262
+    },
+    "nene1249": {
+      "lang_name": "Tundra Nenets",
+      "iso3": "yrk",
+      "family": "Uralic",
+      "corpus": "uratyp",
+      "n_test": 67,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 102
+    },
+    "nezp1238": {
+      "lang_name": "Nez Perce",
+      "iso3": "nez",
+      "family": "Sahaptian",
+      "corpus": "odin",
+      "n_test": 42,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 89
+    },
+    "ngal1293": {
+      "lang_name": "Ngalakgan",
+      "iso3": "nig",
+      "family": "Gunwinyguan",
+      "corpus": "odin",
+      "n_test": 27,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 57
+    },
+    "ngan1291": {
+      "lang_name": "Nganasan",
+      "iso3": "nio",
+      "family": "Uralic",
+      "corpus": "imtvault",
+      "n_test": 54,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 71
+    },
+    "nias1242": {
+      "lang_name": "Nias",
+      "iso3": "nia",
+      "family": "Austronesian",
+      "corpus": "imtvault",
+      "n_test": 24,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 49
+    },
+    "nica1252": {
+      "lang_name": "Nicaragua Creole English",
+      "iso3": "bzk",
+      "family": "Indo-European",
+      "corpus": "apics",
+      "n_test": 142,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 658
+    },
+    "nige1253": {
+      "lang_name": "Hausa States Fulfulde",
+      "iso3": "fuv",
+      "family": "Atlantic-Congo",
+      "corpus": "odin",
+      "n_test": 19,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 40
+    },
+    "nige1257": {
+      "lang_name": "Nigerian Pidgin",
+      "iso3": "pcm",
+      "family": "Indo-European",
+      "corpus": "imtvault",
+      "n_test": 15,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 329
+    },
+    "niue1239": {
+      "lang_name": "Niuean",
+      "iso3": "niu",
+      "family": "Austronesian",
+      "corpus": "odin",
+      "n_test": 49,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 87
+    },
+    "nngg1234": {
+      "lang_name": "N||ng",
+      "iso3": "ngh",
+      "family": "Tuu",
+      "corpus": "wav2gloss",
+      "n_test": 1804,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 2008
+    },
+    "nort2641": {
+      "lang_name": "Northern Kurdish",
+      "iso3": "kmr",
+      "family": "Indo-European",
+      "corpus": "wav2gloss",
+      "n_test": 358,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 605
+    },
+    "nort2671": {
+      "lang_name": "North Saami",
+      "iso3": "sme",
+      "family": "Uralic",
+      "corpus": "uratyp",
+      "n_test": 20,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 78
+    },
+    "nort2673": {
+      "lang_name": "Northern Karelian",
+      "iso3": "krl",
+      "family": "Uralic",
+      "corpus": "uratyp",
+      "n_test": 29,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 43
+    },
+    "nort2690": {
+      "lang_name": "Northern Uzbek",
+      "iso3": "uzn",
+      "family": "Turkic",
+      "corpus": "imtvault",
+      "n_test": 73,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 83
+    },
+    "nort2722": {
+      "lang_name": "Northern Qiang",
+      "iso3": "cng",
+      "family": "Sino-Tibetan",
+      "corpus": "odin",
+      "n_test": 478,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 587
+    },
+    "nort2795": {
+      "lang_name": "nort2795",
+      "iso3": "nde",
+      "family": "nort",
+      "corpus": "imtvault",
+      "n_test": 59,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 79
+    },
+    "nort2980": {
+      "lang_name": "North Junín Quechua",
+      "iso3": "qvn",
+      "family": "Quechuan",
+      "corpus": "odin",
+      "n_test": 12,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 28
+    },
+    "nort3139": {
+      "lang_name": "Levantine Arabic",
+      "iso3": "apc",
+      "family": "Afro-Asiatic",
+      "corpus": "imtvault",
+      "n_test": 26,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 66
+    },
+    "norw1258": {
+      "lang_name": "Norwegian",
+      "iso3": "nor",
+      "family": "Indo-European",
+      "corpus": "imtvault",
+      "n_test": 30,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 249
+    },
+    "norw1259": {
+      "lang_name": "Norwegian Bokmål",
+      "iso3": "nob",
+      "family": "Indo-European",
+      "corpus": "odin",
+      "n_test": 522,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 1203
+    },
+    "nubi1253": {
+      "lang_name": "Nubi",
+      "iso3": "kcn",
+      "family": "Afro-Asiatic",
+      "corpus": "apics",
+      "n_test": 51,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 156
+    },
+    "nucl1235": {
+      "lang_name": "Eastern Armenian",
+      "iso3": "hye",
+      "family": "Indo-European",
+      "corpus": "imtvault",
+      "n_test": 230,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 376
+    },
+    "nucl1301": {
+      "lang_name": "Turkish",
+      "iso3": "tur",
+      "family": "Turkic",
+      "corpus": "odin",
+      "n_test": 729,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 1462
+    },
+    "nucl1302": {
+      "lang_name": "Georgian",
+      "iso3": "kat",
+      "family": "Kartvelian",
+      "corpus": "odin",
+      "n_test": 249,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 534
+    },
+    "nucl1305": {
+      "lang_name": "Kannada",
+      "iso3": "kan",
+      "family": "Dravidian",
+      "corpus": "odin",
+      "n_test": 135,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 311
+    },
+    "nucl1347": {
+      "lang_name": "Wolof",
+      "iso3": "wol",
+      "family": "Atlantic-Congo",
+      "corpus": "imtvault",
+      "n_test": 39,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 76
+    },
+    "nucl1417": {
+      "lang_name": "Igbo",
+      "iso3": "ibo",
+      "family": "Atlantic-Congo",
+      "corpus": "imtvault",
+      "n_test": 63,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 153
+    },
+    "nucl1634": {
+      "lang_name": "Skou",
+      "iso3": "skv",
+      "family": "Sko",
+      "corpus": "odin",
+      "n_test": 12,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 387
+    },
+    "nucl1643": {
+      "lang_name": "Japanese",
+      "iso3": "jpn",
+      "family": "Japonic",
+      "corpus": "odin",
+      "n_test": 1925,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 4197
+    },
+    "nupe1254": {
+      "lang_name": "Nupe-Nupe-Tako",
+      "iso3": "nup",
+      "family": "Atlantic-Congo",
+      "corpus": "odin",
+      "n_test": 64,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 84
+    },
+    "nyan1308": {
+      "lang_name": "Nyanja",
+      "iso3": "nya",
+      "family": "Atlantic-Congo",
+      "corpus": "odin",
+      "n_test": 153,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 312
+    },
+    "olde1238": {
+      "lang_name": "Old English (ca. 450-1100)",
+      "iso3": "ang",
+      "family": "Indo-European",
+      "corpus": "odin",
+      "n_test": 70,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 201
+    },
+    "oldf1239": {
+      "lang_name": "Old French (842-ca. 1400)",
+      "iso3": "fro",
+      "family": "Indo-European",
+      "corpus": "odin",
+      "n_test": 28,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 158
+    },
+    "oldj1239": {
+      "lang_name": "Old Japanese",
+      "iso3": "ojp",
+      "family": "Japonic",
+      "corpus": "odin",
+      "n_test": 106,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 232
+    },
+    "oldn1244": {
+      "lang_name": "Old Norse",
+      "iso3": "non",
+      "family": "Indo-European",
+      "corpus": "odin",
+      "n_test": 23,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 84
+    },
+    "olds1249": {
+      "lang_name": "Old Spanish",
+      "iso3": "osp",
+      "family": "Indo-European",
+      "corpus": "odin",
+      "n_test": 77,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 588
+    },
+    "omah1247": {
+      "lang_name": "Omaha-Ponca",
+      "iso3": "oma",
+      "family": "Siouan",
+      "corpus": "odin",
+      "n_test": 13,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 57
+    },
+    "orok1265": {
+      "lang_name": "Orok",
+      "iso3": "oaa",
+      "family": "Tungusic",
+      "corpus": "imtvault",
+      "n_test": 28,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 52
+    },
+    "paiw1248": {
+      "lang_name": "Paiwan",
+      "iso3": "pwn",
+      "family": "Austronesian",
+      "corpus": "odin",
+      "n_test": 81,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 236
+    },
+    "pale1260": {
+      "lang_name": "Palenquero",
+      "iso3": "pln",
+      "family": "Indo-European",
+      "corpus": "imtvault",
+      "n_test": 73,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 370
+    },
+    "panj1256": {
+      "lang_name": "Eastern Panjabi",
+      "iso3": "pan",
+      "family": "Indo-European",
+      "corpus": "imtvault",
+      "n_test": 23,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 72
+    },
+    "papi1253": {
+      "lang_name": "Papiamento",
+      "iso3": "pap",
+      "family": "Indo-European",
+      "corpus": "apics",
+      "n_test": 40,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 482
+    },
+    "penn1240": {
+      "lang_name": "Pennsylvania German",
+      "iso3": "pdc",
+      "family": "Indo-European",
+      "corpus": "odin",
+      "n_test": 18,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 88
+    },
+    "phal1254": {
+      "lang_name": "Palula",
+      "iso3": "phl",
+      "family": "Indo-European",
+      "corpus": "imtvault",
+      "n_test": 631,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 2697
+    },
+    "pidg1251": {
+      "lang_name": "Pidgin Hindustani",
+      "iso3": "pidg1251",
+      "family": "Pidgin",
+      "corpus": "imtvault",
+      "n_test": 12,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 82
+    },
+    "pite1240": {
+      "lang_name": "Pite Saami",
+      "iso3": "sje",
+      "family": "Uralic",
+      "corpus": "imtvault",
+      "n_test": 261,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 354
+    },
+    "piti1243": {
+      "lang_name": "Piti",
+      "iso3": "pcn",
+      "family": "Atlantic-Congo",
+      "corpus": "imtvault",
+      "n_test": 64,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 215
+    },
+    "plai1258": {
+      "lang_name": "Plains Cree",
+      "iso3": "crk",
+      "family": "Algic",
+      "corpus": "odin",
+      "n_test": 44,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 108
+    },
+    "plat1254": {
+      "lang_name": "Plateau Malagasy",
+      "iso3": "plt",
+      "family": "Austronesian",
+      "corpus": "odin",
+      "n_test": 505,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 889
+    },
+    "pnar1238": {
+      "lang_name": "Pnar",
+      "iso3": "pbv",
+      "family": "Austroasiatic",
+      "corpus": "wav2gloss",
+      "n_test": 22,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 341
+    },
+    "poli1260": {
+      "lang_name": "Polish",
+      "iso3": "pol",
+      "family": "Indo-European",
+      "corpus": "imtvault",
+      "n_test": 31,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 314
+    },
+    "popt1235": {
+      "lang_name": "Popti'",
+      "iso3": "jac",
+      "family": "Mayan",
+      "corpus": "odin",
+      "n_test": 20,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 44
+    },
+    "port1283": {
+      "lang_name": "Portuguese",
+      "iso3": "por",
+      "family": "Indo-European",
+      "corpus": "odin",
+      "n_test": 125,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 582
+    },
+    "port1286": {
+      "lang_name": "Daakie",
+      "iso3": "ptv",
+      "family": "Austronesian",
+      "corpus": "wav2gloss",
+      "n_test": 1052,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 1110
+    },
+    "pula1263": {
+      "lang_name": "Pulaar",
+      "iso3": "fuc",
+      "family": "Atlantic-Congo",
+      "corpus": "imtvault",
+      "n_test": 67,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 121
+    },
+    "puyu1239": {
+      "lang_name": "Puyuma",
+      "iso3": "pyu",
+      "family": "Austronesian",
+      "corpus": "imtvault",
+      "n_test": 17,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 145
+    },
+    "pwoe1235": {
+      "lang_name": "Pwo Eastern Karen",
+      "iso3": "kjp",
+      "family": "Sino-Tibetan",
+      "corpus": "odin",
+      "n_test": 20,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 56
+    },
+    "roma1326": {
+      "lang_name": "Romansh",
+      "iso3": "roh",
+      "family": "Indo-European",
+      "corpus": "odin",
+      "n_test": 19,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 81
+    },
+    "roma1327": {
+      "lang_name": "Romanian",
+      "iso3": "ron",
+      "family": "Indo-European",
+      "corpus": "odin",
+      "n_test": 179,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 520
+    },
+    "russ1263": {
+      "lang_name": "Russian",
+      "iso3": "rus",
+      "family": "Indo-European",
+      "corpus": "odin",
+      "n_test": 743,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 2840
+    },
+    "russ1264": {
+      "lang_name": "Russia Buriat",
+      "iso3": "bxr",
+      "family": "Mongolic-Khitan",
+      "corpus": "imtvault",
+      "n_test": 36,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 46
+    },
+    "ruul1235": {
+      "lang_name": "Ruuli",
+      "iso3": "ruc",
+      "family": "Atlantic-Congo",
+      "corpus": "wav2gloss",
+      "n_test": 1866,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 2573
+    },
+    "saku1239": {
+      "lang_name": "Sakurabiat",
+      "iso3": "skf",
+      "family": "Tupian",
+      "corpus": "imtvault",
+      "n_test": 10,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 52
+    },
+    "samo1305": {
+      "lang_name": "Samoan",
+      "iso3": "smo",
+      "family": "Austronesian",
+      "corpus": "odin",
+      "n_test": 152,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 269
+    },
+    "sana1297": {
+      "lang_name": "San Andres Creole English",
+      "iso3": "icr",
+      "family": "Indo-European",
+      "corpus": "apics",
+      "n_test": 42,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 494
+    },
+    "sang1328": {
+      "lang_name": "Sango",
+      "iso3": "sag",
+      "family": "Atlantic-Congo",
+      "corpus": "imtvault",
+      "n_test": 281,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 732
+    },
+    "savo1255": {
+      "lang_name": "Savosavo",
+      "iso3": "svs",
+      "family": "savo",
+      "corpus": "wav2gloss",
+      "n_test": 373,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 792
+    },
+    "scot1245": {
+      "lang_name": "Scottish Gaelic",
+      "iso3": "gla",
+      "family": "Indo-European",
+      "corpus": "odin",
+      "n_test": 12,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 116
+    },
+    "selk1253": {
+      "lang_name": "Selkup",
+      "iso3": "sel",
+      "family": "Uralic",
+      "corpus": "wav2gloss",
+      "n_test": 2000,
+      "n_dev": 10,
+      "n_pool": 258,
+      "n_total": 2555
+    },
+    "serb1264": {
+      "lang_name": "Serbian Standard",
+      "iso3": "srp",
+      "family": "Indo-European",
+      "corpus": "odin",
+      "n_test": 353,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 616
+    },
+    "sere1260": {
+      "lang_name": "Sereer",
+      "iso3": "srr",
+      "family": "Atlantic-Congo",
+      "corpus": "imtvault",
+      "n_test": 29,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 77
+    },
+    "ship1254": {
+      "lang_name": "Shipibo-Conibo",
+      "iso3": "shp",
+      "family": "Pano-Tacanan",
+      "corpus": "imtvault",
+      "n_test": 11,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 34
+    },
+    "shon1251": {
+      "lang_name": "Shona",
+      "iso3": "sna",
+      "family": "Atlantic-Congo",
+      "corpus": "imtvault",
+      "n_test": 12,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 39
+    },
+    "siar1238": {
+      "lang_name": "Siar-Lak",
+      "iso3": "sjr",
+      "family": "Austronesian",
+      "corpus": "odin",
+      "n_test": 382,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 411
+    },
+    "sida1246": {
+      "lang_name": "Sidamo",
+      "iso3": "sid",
+      "family": "Afro-Asiatic",
+      "corpus": "imtvault",
+      "n_test": 944,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 1165
+    },
+    "sing1272": {
+      "lang_name": "Singlish",
+      "iso3": "eng",
+      "family": "Indo-European",
+      "corpus": "imtvault",
+      "n_test": 71,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 308
+    },
+    "siwi1239": {
+      "lang_name": "Siwi",
+      "iso3": "siz",
+      "family": "Afro-Asiatic",
+      "corpus": "imtvault",
+      "n_test": 29,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 44
+    },
+    "slav1254": {
+      "lang_name": "Slavomolisano",
+      "iso3": "svm",
+      "family": "Indo-European",
+      "corpus": "wav2gloss",
+      "n_test": 501,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 851
+    },
+    "slov1268": {
+      "lang_name": "Slovenian",
+      "iso3": "slv",
+      "family": "Indo-European",
+      "corpus": "odin",
+      "n_test": 47,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 252
+    },
+    "soma1255": {
+      "lang_name": "Somali",
+      "iso3": "som",
+      "family": "Afro-Asiatic",
+      "corpus": "imtvault",
+      "n_test": 28,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 56
+    },
+    "sout1528": {
+      "lang_name": "Serbian-Croatian-Bosnian",
+      "iso3": "hbs",
+      "family": "Indo-European",
+      "corpus": "imtvault",
+      "n_test": 32,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 317
+    },
+    "sout2649": {
+      "lang_name": "Southern Pashto",
+      "iso3": "pbt",
+      "family": "Indo-European",
+      "corpus": "odin",
+      "n_test": 78,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 181
+    },
+    "sout2750": {
+      "lang_name": "Southern Yukaghir",
+      "iso3": "yux",
+      "family": "Yukaghir",
+      "corpus": "imtvault",
+      "n_test": 12,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 30
+    },
+    "sout2789": {
+      "lang_name": "Central Dagaare",
+      "iso3": "dga",
+      "family": "Atlantic-Congo",
+      "corpus": "imtvault",
+      "n_test": 42,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 221
+    },
+    "sout2807": {
+      "lang_name": "Southern Sotho",
+      "iso3": "sot",
+      "family": "Atlantic-Congo",
+      "corpus": "odin",
+      "n_test": 13,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 91
+    },
+    "sout2972": {
+      "lang_name": "Southeastern Tarahumara",
+      "iso3": "tcu",
+      "family": "Uto-Aztecan",
+      "corpus": "imtvault",
+      "n_test": 420,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 779
+    },
+    "sout2978": {
+      "lang_name": "Southern East Cree",
+      "iso3": "crj",
+      "family": "Algic",
+      "corpus": "odin",
+      "n_test": 14,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 63
+    },
+    "sout3123": {
+      "lang_name": "South Levantine Arabic",
+      "iso3": "ajp",
+      "family": "Afro-Asiatic",
+      "corpus": "odin",
+      "n_test": 37,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 103
+    },
+    "soyk1238": {
+      "lang_name": "Soikkola",
+      "iso3": "izh",
+      "family": "Uralic",
+      "corpus": "uratyp",
+      "n_test": 20,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 43
+    },
+    "sran1240": {
+      "lang_name": "Sranan Tongo",
+      "iso3": "srn",
+      "family": "Indo-European",
+      "corpus": "apics",
+      "n_test": 59,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 1102
+    },
+    "sril1245": {
+      "lang_name": "Sri Lanka Malay",
+      "iso3": "sci",
+      "family": "Austronesian",
+      "corpus": "imtvault",
+      "n_test": 207,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 248
+    },
+    "stan1288": {
+      "lang_name": "Spanish",
+      "iso3": "spa",
+      "family": "Indo-European",
+      "corpus": "odin",
+      "n_test": 619,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 2087
+    },
+    "stan1289": {
+      "lang_name": "Catalan",
+      "iso3": "cat",
+      "family": "Indo-European",
+      "corpus": "odin",
+      "n_test": 109,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 482
+    },
+    "stan1290": {
+      "lang_name": "French",
+      "iso3": "fra",
+      "family": "Indo-European",
+      "corpus": "odin",
+      "n_test": 753,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 3497
+    },
+    "stan1295": {
+      "lang_name": "German",
+      "iso3": "deu",
+      "family": "Indo-European",
+      "corpus": "odin",
+      "n_test": 2000,
+      "n_dev": 10,
+      "n_pool": 95,
+      "n_total": 5103
+    },
+    "stan1318": {
+      "lang_name": "Standard Arabic",
+      "iso3": "arb",
+      "family": "Afro-Asiatic",
+      "corpus": "odin",
+      "n_test": 94,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 206
+    },
+    "subt1250": {
+      "lang_name": "Subtiaba",
+      "iso3": "sut",
+      "family": "Otomanguean",
+      "corpus": "imtvault",
+      "n_test": 13,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 23
+    },
+    "suda1237": {
+      "lang_name": "South Sudanese Creole Arabic",
+      "iso3": "pga",
+      "family": "Afro-Asiatic",
+      "corpus": "imtvault",
+      "n_test": 13,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 399
+    },
+    "sumb1241": {
+      "lang_name": "Sumbawa",
+      "iso3": "smw",
+      "family": "Austronesian",
+      "corpus": "wav2gloss",
+      "n_test": 358,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 665
+    },
+    "sumi1235": {
+      "lang_name": "Sumi Naga",
+      "iso3": "nsm",
+      "family": "Sino-Tibetan",
+      "corpus": "wav2gloss",
+      "n_test": 582,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 1792
+    },
+    "surg1248": {
+      "lang_name": "Surgut Khanty",
+      "iso3": "surg1248",
+      "family": "Uralic",
+      "corpus": "uratyp",
+      "n_test": 35,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 54
+    },
+    "surs1245": {
+      "lang_name": "Sursilvan-Oberland",
+      "iso3": "roh",
+      "family": "Indo-European",
+      "corpus": "imtvault",
+      "n_test": 26,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 1355
+    },
+    "suru1262": {
+      "lang_name": "Suruí",
+      "iso3": "sru",
+      "family": "Tupian",
+      "corpus": "imtvault",
+      "n_test": 54,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 66
+    },
+    "swah1253": {
+      "lang_name": "Swahili",
+      "iso3": "swh",
+      "family": "Atlantic-Congo",
+      "corpus": "odin",
+      "n_test": 277,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 442
+    },
+    "swed1254": {
+      "lang_name": "Swedish",
+      "iso3": "swe",
+      "family": "Indo-European",
+      "corpus": "odin",
+      "n_test": 273,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 928
+    },
+    "swis1247": {
+      "lang_name": "Central Alemannic",
+      "iso3": "gsw",
+      "family": "Indo-European",
+      "corpus": "odin",
+      "n_test": 24,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 64
+    },
+    "taba1259": {
+      "lang_name": "Tabasaran",
+      "iso3": "tab",
+      "family": "Nakh-Daghestanian",
+      "corpus": "wav2gloss",
+      "n_test": 156,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 635
+    },
+    "taba1266": {
+      "lang_name": "Tabasco Chontal",
+      "iso3": "chf",
+      "family": "Mayan",
+      "corpus": "imtvault",
+      "n_test": 12,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 46
+    },
+    "taga1270": {
+      "lang_name": "Tagalog",
+      "iso3": "tgl",
+      "family": "Austronesian",
+      "corpus": "imtvault",
+      "n_test": 56,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 218
+    },
+    "tami1289": {
+      "lang_name": "Tamil",
+      "iso3": "tam",
+      "family": "Dravidian",
+      "corpus": "imtvault",
+      "n_test": 81,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 120
+    },
+    "tari1263": {
+      "lang_name": "Tarifiyt-Beni-Iznasen-Eastern Middle Atlas Berber",
+      "iso3": "rif",
+      "family": "Afro-Asiatic",
+      "corpus": "odin",
+      "n_test": 13,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 40
+    },
+    "taro1264": {
+      "lang_name": "Seediq",
+      "iso3": "trv",
+      "family": "Austronesian",
+      "corpus": "odin",
+      "n_test": 57,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 156
+    },
+    "tata1255": {
+      "lang_name": "Tatar",
+      "iso3": "tat",
+      "family": "Turkic",
+      "corpus": "imtvault",
+      "n_test": 10,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 28
+    },
+    "taul1251": {
+      "lang_name": "Taulil",
+      "iso3": "tuh",
+      "family": "Taulil-Butam",
+      "corpus": "wav2gloss",
+      "n_test": 32,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 494
+    },
+    "tayo1238": {
+      "lang_name": "Tayo",
+      "iso3": "cks",
+      "family": "Indo-European",
+      "corpus": "apics",
+      "n_test": 34,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 294
+    },
+    "tehr1242": {
+      "lang_name": "Tehrani",
+      "iso3": "pes",
+      "family": "Indo-European",
+      "corpus": "wav2gloss",
+      "n_test": 177,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 541
+    },
+    "teiw1235": {
+      "lang_name": "Teiwa",
+      "iso3": "twe",
+      "family": "Timor-Alor-Pantar",
+      "corpus": "imtvault",
+      "n_test": 77,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 164
+    },
+    "teop1238": {
+      "lang_name": "Teop",
+      "iso3": "tio",
+      "family": "Austronesian",
+      "corpus": "wav2gloss",
+      "n_test": 774,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 1861
+    },
+    "tete1251": {
+      "lang_name": "Tetelcingo Nahuatl",
+      "iso3": "nhg",
+      "family": "Uto-Aztecan",
+      "corpus": "odin",
+      "n_test": 14,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 46
+    },
+    "tewa1260": {
+      "lang_name": "Rio Grande Tewa",
+      "iso3": "tew",
+      "family": "Kiowa-Tanoan",
+      "corpus": "odin",
+      "n_test": 17,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 31
+    },
+    "texi1237": {
+      "lang_name": "Texistepec Popoluca",
+      "iso3": "poq",
+      "family": "Mixe-Zoque",
+      "corpus": "wav2gloss",
+      "n_test": 26,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 44
+    },
+    "thai1261": {
+      "lang_name": "Thai",
+      "iso3": "tha",
+      "family": "Tai-Kadai",
+      "corpus": "odin",
+      "n_test": 105,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 369
+    },
+    "toho1245": {
+      "lang_name": "Tohono O'odham",
+      "iso3": "ood",
+      "family": "Uto-Aztecan",
+      "corpus": "odin",
+      "n_test": 24,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 53
+    },
+    "tokp1240": {
+      "lang_name": "Tok Pisin",
+      "iso3": "tpi",
+      "family": "Indo-European",
+      "corpus": "imtvault",
+      "n_test": 140,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 526
+    },
+    "tond1251": {
+      "lang_name": "Tondano",
+      "iso3": "tdn",
+      "family": "Austronesian",
+      "corpus": "wav2gloss",
+      "n_test": 331,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 1149
+    },
+    "tong1325": {
+      "lang_name": "Tonga (Tonga Islands)",
+      "iso3": "ton",
+      "family": "Austronesian",
+      "corpus": "odin",
+      "n_test": 91,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 228
+    },
+    "tosk1239": {
+      "lang_name": "Northern Tosk Albanian",
+      "iso3": "als",
+      "family": "Indo-European",
+      "corpus": "odin",
+      "n_test": 23,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 82
+    },
+    "toto1304": {
+      "lang_name": "Totoli",
+      "iso3": "txe",
+      "family": "Austronesian",
+      "corpus": "imtvault",
+      "n_test": 35,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 115
+    },
+    "toto1306": {
+      "lang_name": "Totoro",
+      "iso3": "ttk",
+      "family": "Barbacoan",
+      "corpus": "imtvault",
+      "n_test": 32,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 70
+    },
+    "trin1278": {
+      "lang_name": "Trinitario",
+      "iso3": "trn",
+      "family": "Arawakan",
+      "corpus": "wav2gloss",
+      "n_test": 127,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 917
+    },
+    "trio1238": {
+      "lang_name": "Trió",
+      "iso3": "tri",
+      "family": "Cariban",
+      "corpus": "imtvault",
+      "n_test": 10,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 25
+    },
+    "tsak1249": {
+      "lang_name": "Tsakhur",
+      "iso3": "tkr",
+      "family": "Nakh-Daghestanian",
+      "corpus": "odin",
+      "n_test": 14,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 67
+    },
+    "tsou1248": {
+      "lang_name": "Tsou",
+      "iso3": "tsu",
+      "family": "Austronesian",
+      "corpus": "odin",
+      "n_test": 103,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 179
+    },
+    "tuka1247": {
+      "lang_name": "Tukang Besi",
+      "iso3": "khc",
+      "family": "Austronesian",
+      "corpus": "imtvault",
+      "n_test": 20,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 47
+    },
+    "tuka1249": {
+      "lang_name": "Tukang Besi South",
+      "iso3": "bhq",
+      "family": "Austronesian",
+      "corpus": "odin",
+      "n_test": 32,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 108
+    },
+    "turo1239": {
+      "lang_name": "Turoyo",
+      "iso3": "tru",
+      "family": "Afro-Asiatic",
+      "corpus": "imtvault",
+      "n_test": 16,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 44
+    },
+    "tver1240": {
+      "lang_name": "Tver",
+      "iso3": "krl",
+      "family": "Uralic",
+      "corpus": "uratyp",
+      "n_test": 16,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 34
+    },
+    "tzel1255": {
+      "lang_name": "Tzeltal, Bachajón",
+      "iso3": "tzb",
+      "family": "Bookkeeping",
+      "corpus": "odin",
+      "n_test": 229,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 381
+    },
+    "tzot1259": {
+      "lang_name": "Tzotzil",
+      "iso3": "tzo",
+      "family": "Mayan",
+      "corpus": "imtvault",
+      "n_test": 10,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 35
+    },
+    "tzot1262": {
+      "lang_name": "Tzotzil, Chamula",
+      "iso3": "tzc",
+      "family": "Bookkeeping",
+      "corpus": "odin",
+      "n_test": 10,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 29
+    },
+    "tzot1264": {
+      "lang_name": "Tzotzil, Zinacantán",
+      "iso3": "tzz",
+      "family": "Bookkeeping",
+      "corpus": "odin",
+      "n_test": 10,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 31
+    },
+    "udih1248": {
+      "lang_name": "Udihe",
+      "iso3": "ude",
+      "family": "Tungusic",
+      "corpus": "imtvault",
+      "n_test": 26,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 53
+    },
+    "udii1243": {
+      "lang_name": "Udi",
+      "iso3": "udi",
+      "family": "Nakh-Daghestanian",
+      "corpus": "odin",
+      "n_test": 119,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 235
+    },
+    "udmu1245": {
+      "lang_name": "Udmurt",
+      "iso3": "udm",
+      "family": "Uralic",
+      "corpus": "imtvault",
+      "n_test": 82,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 111
+    },
+    "uigh1240": {
+      "lang_name": "Uighur",
+      "iso3": "uig",
+      "family": "Turkic",
+      "corpus": "imtvault",
+      "n_test": 11,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 65
+    },
+    "ukra1253": {
+      "lang_name": "Ukrainian",
+      "iso3": "ukr",
+      "family": "Indo-European",
+      "corpus": "odin",
+      "n_test": 17,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 73
+    },
+    "uppe1455": {
+      "lang_name": "Upper Guinea Crioulo",
+      "iso3": "pov",
+      "family": "Indo-European",
+      "corpus": "apics",
+      "n_test": 47,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 329
+    },
+    "urdu1245": {
+      "lang_name": "Urdu",
+      "iso3": "urd",
+      "family": "Indo-European",
+      "corpus": "odin",
+      "n_test": 34,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 215
+    },
+    "urub1250": {
+      "lang_name": "Urubú-Kaapor",
+      "iso3": "urb",
+      "family": "Tupian",
+      "corpus": "imtvault",
+      "n_test": 30,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 64
+    },
+    "usan1239": {
+      "lang_name": "Usan",
+      "iso3": "wnu",
+      "family": "Nuclear Trans New Guinea",
+      "corpus": "imtvault",
+      "n_test": 30,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 49
+    },
+    "valm1241": {
+      "lang_name": "Walman",
+      "iso3": "van",
+      "family": "Nuclear Torricelli",
+      "corpus": "imtvault",
+      "n_test": 62,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 74
+    },
+    "vend1245": {
+      "lang_name": "Venda",
+      "iso3": "ven",
+      "family": "Atlantic-Congo",
+      "corpus": "odin",
+      "n_test": 10,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 22
+    },
+    "vene1258": {
+      "lang_name": "Venetian",
+      "iso3": "vec",
+      "family": "Indo-European",
+      "corpus": "odin",
+      "n_test": 29,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 53
+    },
+    "vera1241": {
+      "lang_name": "Vera'a",
+      "iso3": "vra",
+      "family": "Austronesian",
+      "corpus": "wav2gloss",
+      "n_test": 455,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 1930
+    },
+    "viet1252": {
+      "lang_name": "Vietnamese",
+      "iso3": "vie",
+      "family": "Austroasiatic",
+      "corpus": "odin",
+      "n_test": 63,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 137
+    },
+    "vinc1243": {
+      "lang_name": "Vincentian Creole English",
+      "iso3": "svc",
+      "family": "Indo-European",
+      "corpus": "apics",
+      "n_test": 46,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 243
+    },
+    "vlaa1240": {
+      "lang_name": "Western Flemish",
+      "iso3": "vls",
+      "family": "Indo-European",
+      "corpus": "odin",
+      "n_test": 57,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 159
+    },
+    "voro1241": {
+      "lang_name": "Võro-Mulgi-Tartu",
+      "iso3": "vro",
+      "family": "Uralic",
+      "corpus": "uratyp",
+      "n_test": 19,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 42
+    },
+    "wamb1258": {
+      "lang_name": "Wambayan",
+      "iso3": "wmb",
+      "family": "Mirndi",
+      "corpus": "odin",
+      "n_test": 14,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 35
+    },
+    "wapp1239": {
+      "lang_name": "Wappo",
+      "iso3": "wao",
+      "family": "Yuki-Wappo",
+      "corpus": "imtvault",
+      "n_test": 17,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 30
+    },
+    "wara1294": {
+      "lang_name": "Anta-Komnzo-Wára-Wérè-Kémä",
+      "iso3": "tci",
+      "family": "Yam",
+      "corpus": "imtvault",
+      "n_test": 130,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 861
+    },
+    "warl1254": {
+      "lang_name": "Warlpiri",
+      "iso3": "wbp",
+      "family": "Pama-Nyungan",
+      "corpus": "odin",
+      "n_test": 304,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 494
+    },
+    "west1760": {
+      "lang_name": "Courland Livonian",
+      "iso3": "liv",
+      "family": "Uralic",
+      "corpus": "uratyp",
+      "n_test": 26,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 46
+    },
+    "west2369": {
+      "lang_name": "Western Farsi",
+      "iso3": "pes",
+      "family": "Indo-European",
+      "corpus": "odin",
+      "n_test": 382,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 741
+    },
+    "west2391": {
+      "lang_name": "West Vod",
+      "iso3": "vot",
+      "family": "Uralic",
+      "corpus": "uratyp",
+      "n_test": 24,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 43
+    },
+    "west2635": {
+      "lang_name": "Akateko",
+      "iso3": "knj",
+      "family": "Mayan",
+      "corpus": "odin",
+      "n_test": 27,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 250
+    },
+    "west2863": {
+      "lang_name": "Western Frisian (Retired)",
+      "iso3": "fri",
+      "family": "Bookkeeping",
+      "corpus": "odin",
+      "n_test": 13,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 36
+    },
+    "yaku1245": {
+      "lang_name": "Sakha",
+      "iso3": "sah",
+      "family": "Turkic",
+      "corpus": "odin",
+      "n_test": 314,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 387
+    },
+    "yami1254": {
+      "lang_name": "Yami",
+      "iso3": "tao",
+      "family": "Austronesian",
+      "corpus": "odin",
+      "n_test": 52,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 108
+    },
+    "yaqu1251": {
+      "lang_name": "Yaqui",
+      "iso3": "yaq",
+      "family": "Uto-Aztecan",
+      "corpus": "odin",
+      "n_test": 306,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 522
+    },
+    "yaul1241": {
+      "lang_name": "Ulwa (Papua New Guinea)",
+      "iso3": "yla",
+      "family": "Keram",
+      "corpus": "imtvault",
+      "n_test": 303,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 1540
+    },
+    "yecu1235": {
+      "lang_name": "Yecuatla Totonac",
+      "iso3": "tlc",
+      "family": "Totonacan",
+      "corpus": "imtvault",
+      "n_test": 11,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 26
+    },
+    "yima1244": {
+      "lang_name": "Yimas-Arafundi-Pidgin",
+      "iso3": "yima1244",
+      "family": "Pidgin",
+      "corpus": "imtvault",
+      "n_test": 75,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 123
+    },
+    "yong1288": {
+      "lang_name": "Yongning Na",
+      "iso3": "nru",
+      "family": "Sino-Tibetan",
+      "corpus": "imtvault",
+      "n_test": 109,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 198
+    },
+    "yoru1245": {
+      "lang_name": "Yoruba",
+      "iso3": "yor",
+      "family": "Atlantic-Congo",
+      "corpus": "odin",
+      "n_test": 73,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 185
+    },
+    "yuca1254": {
+      "lang_name": "Yucatec Maya",
+      "iso3": "yua",
+      "family": "Mayan",
+      "corpus": "odin",
+      "n_test": 349,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 482
+    },
+    "yuec1235": {
+      "lang_name": "Yue Chinese",
+      "iso3": "yue",
+      "family": "Sino-Tibetan",
+      "corpus": "odin",
+      "n_test": 173,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 313
+    },
+    "zoro1242": {
+      "lang_name": "Zoroastrian Yazdi",
+      "iso3": "gbz",
+      "family": "Indo-European",
+      "corpus": "odin",
+      "n_test": 11,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 33
+    },
+    "zulu1248": {
+      "lang_name": "Zulu",
+      "iso3": "zul",
+      "family": "Atlantic-Congo",
+      "corpus": "imtvault",
+      "n_test": 78,
+      "n_dev": 10,
+      "n_pool": 0,
+      "n_total": 111
+    }
+  }
+}

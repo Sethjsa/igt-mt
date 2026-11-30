@@ -1,0 +1,142 @@
+{
+  "config": {
+    "model": "EuroLLM-9B",
+    "k": 0.15,
+    "token_region": "source",
+    "selection": "tan"
+  },
+  "results": {
+    "b2": {
+      "seen": {
+        "none": {
+          "chrf++": 47.5608,
+          "n": 1973,
+          "delta_chrf++": 0.0
+        },
+        "ablate-MT": {
+          "chrf++": 7.6352,
+          "n": 1973,
+          "delta_chrf++": -39.9256
+        },
+        "ablate-IGT": {
+          "chrf++": 7.2347,
+          "n": 1973,
+          "delta_chrf++": -40.3261
+        },
+        "ablate-random": {
+          "chrf++": 45.9983,
+          "n": 1973,
+          "delta_chrf++": -1.5625
+        },
+        "ablate-intersection": {
+          "chrf++": 9.7792,
+          "n": 1973,
+          "delta_chrf++": -37.7816
+        }
+      },
+      "unseen": {
+        "none": {
+          "chrf++": 45.3526,
+          "n": 1598,
+          "delta_chrf++": 0.0
+        },
+        "ablate-MT": {
+          "chrf++": 7.1508,
+          "n": 1598,
+          "delta_chrf++": -38.201800000000006
+        },
+        "ablate-IGT": {
+          "chrf++": 6.5344,
+          "n": 1598,
+          "delta_chrf++": -38.818200000000004
+        },
+        "ablate-random": {
+          "chrf++": 43.535,
+          "n": 1598,
+          "delta_chrf++": -1.8176000000000059
+        },
+        "ablate-intersection": {
+          "chrf++": 8.8752,
+          "n": 1598,
+          "delta_chrf++": -36.4774
+        }
+      }
+    },
+    "b1": {
+      "seen": {
+        "none": {
+          "mer": 0.611655444172148,
+          "chrf++": 41.036,
+          "n": 1973,
+          "delta_chrf++": 0.0,
+          "delta_mer": 0.0
+        },
+        "ablate-MT": {
+          "mer": 0.9090800523653914,
+          "chrf++": 7.9413,
+          "n": 1973,
+          "delta_chrf++": -33.0947,
+          "delta_mer": -0.29742460819324334
+        },
+        "ablate-IGT": {
+          "mer": 0.9468541985552882,
+          "chrf++": 7.0307,
+          "n": 1973,
+          "delta_chrf++": -34.0053,
+          "delta_mer": -0.3351987543831402
+        },
+        "ablate-random": {
+          "mer": 0.6457517660423099,
+          "chrf++": 37.1955,
+          "n": 1973,
+          "delta_chrf++": -3.8404999999999987,
+          "delta_mer": -0.03409632187016187
+        },
+        "ablate-intersection": {
+          "mer": 0.913626408100159,
+          "chrf++": 8.7677,
+          "n": 1973,
+          "delta_chrf++": -32.2683,
+          "delta_mer": -0.30197096392801104
+        }
+      },
+      "unseen": {
+        "none": {
+          "mer": 0.5640663453360115,
+          "chrf++": 45.0166,
+          "n": 1598,
+          "delta_chrf++": 0.0,
+          "delta_mer": 0.0
+        },
+        "ablate-MT": {
+          "mer": 0.9043404772515659,
+          "chrf++": 8.6137,
+          "n": 1598,
+          "delta_chrf++": -36.402899999999995,
+          "delta_mer": -0.34027413191555433
+        },
+        "ablate-IGT": {
+          "mer": 0.9469676738919541,
+          "chrf++": 7.193,
+          "n": 1598,
+          "delta_chrf++": -37.8236,
+          "delta_mer": -0.3829013285559426
+        },
+        "ablate-random": {
+          "mer": 0.5975870382828017,
+          "chrf++": 41.3662,
+          "n": 1598,
+          "delta_chrf++": -3.6503999999999976,
+          "delta_mer": -0.033520692946790165
+        },
+        "ablate-intersection": {
+          "mer": 0.9069905556009511,
+          "chrf++": 9.3531,
+          "n": 1598,
+          "delta_chrf++": -35.6635,
+          "delta_mer": -0.3429242102649396
+        }
+      }
+    }
+  }
+}

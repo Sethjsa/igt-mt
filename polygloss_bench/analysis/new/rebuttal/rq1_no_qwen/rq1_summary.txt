@@ -1,0 +1,27 @@
+
+==============================================================================
+TABLE 1 (E1) — Sequential OLS: incremental variance explained
+==============================================================================
+      Block                         IGT direction        MT direction
+                                    ΔR²        R²       ΔR²        R²
+------------------------------------------------------------------------------
+M0    intercept                       —     0.000         —     0.000
+M1    + BPC                      +0.011     0.011    +0.063     0.063
+M2    + log-params, family       +0.186     0.197    +0.152     0.215
+M3    + typology, morphology     +0.133     0.331    +0.183     0.399
+M4    + other-task score         +0.326     0.657    +0.293     0.691
+------------------------------------------------------------------------------
+  IGT direction, M4 cross-task: β=-0.736 [-0.761, -0.711]  F=3356.5  p=<.001*
+  MT direction, M4 cross-task: β=-0.661 [-0.684, -0.639]  F=3356.5  p=<.001*
+  n = 3546.  DV = z-scored task score; IGT DV is MER, so a negative β means better MT ↔ fewer gloss errors.
+
+==============================================================================
+RQ1 VERDICT
+==============================================================================
+  E1  ΔR² at M4:  IGT +0.326   MT +0.293   (threshold 0.05)
+  E2  within-language β CI excludes 0 both directions: YES
+  E3  residual r = +0.698 [+0.648, +0.744]   CI excludes 0: YES
+
+  H3 (exposure-only) rejected: use and analysis covary beyond
+  exposure, scale, family, typology and morphology, and the
+  coupling holds within a language across models.

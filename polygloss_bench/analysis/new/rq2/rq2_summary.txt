@@ -1,0 +1,78 @@
+
+==============================================================================
+TABLE 2 (E4) — Condition contrasts: gold helps, self hurts
+==============================================================================
+task contrast   estimate              95% CI    p_holm  units
+------------------------------------------------------------------------------
+MT   G−B         +19.321 [+19.135,+19.507]     <.001*  ChrF++
+MT   S−B          -1.324 [ -1.510, -1.138]     <.001*  ChrF++
+MT   G−S         +20.645 [+20.459,+20.831]     <.001*  ChrF++
+IGT  G−B          -0.081 [ -0.083, -0.080]     <.001*  MER
+IGT  S−B          +0.029 [ +0.028, +0.031]     <.001*  MER
+IGT  G−S          -0.111 [ -0.112, -0.110]     <.001*  MER
+------------------------------------------------------------------------------
+  self-penalty (fraction of baseline capability lost, paired over languages): MT +0.050  IGT +0.117  p=<.001*
+  units: MT = ChrF++ (positive = better); IGT = MER (negative = better).
+  G−B/S−B/G−S from score ~ condition + (1|lang) + (1|model).
+
+==============================================================================
+TABLE 2b (E4b) — Stem F1 / Gram F1 by condition
+==============================================================================
+metric    contrast   estimate              95% CI    p_holm
+------------------------------------------------------------------------------
+Stem F1   G−B          +6.450 [ +6.302, +6.597]     <.001*
+Stem F1   S−B          -3.282 [ -3.430, -3.135]     <.001*
+Stem F1   G−S          +9.732 [ +9.585, +9.880]     <.001*
+Gram F1   G−B          +1.045 [ +0.913, +1.178]     <.001*
+Gram F1   S−B          -1.107 [ -1.240, -0.975]     <.001*
+Gram F1   G−S          +2.153 [ +2.021, +2.285]     <.001*
+------------------------------------------------------------------------------
+  gold−baseline: stem +6.450, gram +1.045 → gold translation helps stem (lexical) content more than gram content
+
+==============================================================================
+TABLE 3 (E5) — Competence × task interaction (RQ2 headline)
+==============================================================================
+proxy     term            estimate              95% CI         p
+------------------------------------------------------------------------------
+baseline  slope MT         -0.0116 [-0.0159,-0.0073]     <.001*
+baseline  slope IGT        -0.0044 [-0.0098,+0.0009]    0.1057 
+baseline  interaction      +0.0064 [+0.0010,+0.0118]    0.0209*
+bpc       slope MT         -0.0013 [-0.0055,+0.0029]    0.5404 
+bpc       slope IGT        -0.0095 [-0.0148,-0.0043]     <.001*
+bpc       interaction      -0.0082 [-0.0135,-0.0030]    0.0021*
+------------------------------------------------------------------------------
+  interaction = IGT slope − MT slope (both proxies oriented higher = more competent).
+  Proxies agree in sign: NO   both significant: YES
+
+==============================================================================
+TABLE 4 (E6) — Lexical vs grammatical gloss content
+==============================================================================
+contrast              estimate              95% CI    p_holm
+------------------------------------------------------------------------------
+lex-only−baseline      +17.264 [+17.089,+17.438]     <.001*
+gram-only−baseline      +0.912 [ +0.737, +1.087]     <.001*
+full−baseline          +19.321 [+19.146,+19.496]     <.001*
+full−lex-only           +2.057 [ +1.883, +2.232]     <.001*
+------------------------------------------------------------------------------
+  means (ChrF++): baseline 26.85  gram-only 27.77  lex-only 44.12  full 46.18
+  gram-only recovers 4.7% of the full-gloss benefit.
+  → lexical content carries the usable signal
+
+==============================================================================
+RQ2 VERDICT
+==============================================================================
+  E4 MT : gold−baseline +19.321 (helps), self−baseline -1.324 (hurts)  [ChrF++]
+  E4 IGT: gold−baseline -0.081 (helps), self−baseline +0.029 (hurts)  [MER]
+  E4 sym: self-penalty MT 0.050 vs IGT 0.117, p=1.59e-22***
+  E5 baseline: interaction (IGT−MT) +0.0064 [+0.0010, +0.0118] p=0.0209*
+  E5 exposure: interaction (IGT−MT) -0.0082 [-0.0135, -0.0030] p=0.00209**
+  E6    : lexical content carries the usable signal
+
+  E5 UNRESOLVED — do not claim an input–output asymmetry.
+  The two competence proxies (both oriented higher = more
+  competent) give opposite interactions: baseline score says the
+  IGT penalty grows with competence, exposure says it shrinks.
+  The baseline-score proxy shares its denominator with the DV,
+  which is precisely the circularity the exposure proxy controls,
+  so the exposure result is the more trustworthy of the two.
+  The asymmetry claim therefore rests on RQ3 alone.

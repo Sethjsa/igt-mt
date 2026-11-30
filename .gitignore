@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+.ipynb_checkpoints/
+
+# HuggingFace token (read from ./token if present) — never commit
+token
+
+# SLURM logs and job lists written by the submit scripts
+slurm-out/
+slurm-*.out
+results/bench/*_jobs_*.txt
+task-neuron/cache/neuron_jobs_*.txt
+
+# Raw model generations and activation tensors — large; distributed as a
+# separate archive (see README "Raw outputs"). Every analysis runs from the
+# committed score files.
+results/bench/*/*.jsonl
+task-neuron/outputs/*/*.jsonl
+task-neuron/cache/*.pt
+release/
+
+# External resources, cloned separately (only needed to rebuild lang_meta.json)
+glottolog/
+glottolog-cldf/
+
+# huggingface_hub upload_large_folder state
+.cache/

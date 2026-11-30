@@ -1,0 +1,27 @@
+
+Set-difference inertness (own-task damage: X-only vs random)
+------------------------------------------------------------------------------
+model              k     set   MT-only>rand   IGT-only>rand
+Qwen3.5-9B      0.05    seen        0.0909          0.0128*
+Qwen3.5-9B      0.05  unseen        0.9599          0.0479*
+Qwen3.5-9B      0.10    seen        0.3957          0.0137*
+Qwen3.5-9B      0.10  unseen        0.9258          0.0197*
+Qwen3.5-9B      0.25    seen        0.9258          0.5000 
+Qwen3.5-9B      0.25  unseen        0.9218          0.7375 
+Llama-3.1-8B    0.05    seen        0.0183*         0.3169 
+Llama-3.1-8B    0.05  unseen        0.1627          0.0040*
+Llama-3.1-8B    0.10    seen        0.6043          0.2216 
+Llama-3.1-8B    0.10  unseen        0.4387          0.0124*
+Llama-3.1-8B    0.25    seen        0.9995          0.0518 
+Llama-3.1-8B    0.25  unseen        0.9913          0.0101*
+Qwen3-8B        0.05    seen        0.1376           <.001*
+Qwen3-8B        0.05  unseen        0.5940           <.001*
+Qwen3-8B        0.10    seen        0.0137*         0.0074*
+Qwen3-8B        0.10  unseen        0.5734          0.0017*
+Qwen3-8B        0.15    seen        0.9989           <.001*
+Qwen3-8B        0.15  unseen        0.8438           <.001*
+Qwen3-8B        0.20    seen        0.9803          0.0822 
+Qwen3-8B        0.20  unseen        0.9997          0.0053*
+Qwen3-8B        0.25    seen        0.9999          0.0426*
+Qwen3-8B        0.25  unseen        0.7375          0.0015*
+  5/22 cells inert (neither X-only ablation beats random); p ≥ 0.05 means indistinguishable from random.

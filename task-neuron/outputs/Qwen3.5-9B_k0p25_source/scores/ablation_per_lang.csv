@@ -1,0 +1,701 @@
+model,k,token_region,selection,task,lang_set,condition,glottocode,lang_name,family,score_chrf,score_mer,n,delta_chrf,delta_mer
+Qwen3.5-9B,0.25,source,tan,b2,seen,none,taga1270,Tagalog,Austronesian,39.574,,31,0.000,
+Qwen3.5-9B,0.25,source,tan,b2,seen,none,dutc1256,Dutch,Indo-European,67.208,,100,0.000,
+Qwen3.5-9B,0.25,source,tan,b2,seen,none,stan1295,German,Indo-European,65.515,,100,0.000,
+Qwen3.5-9B,0.25,source,tan,b2,seen,none,swed1254,Swedish,Indo-European,40.189,,100,0.000,
+Qwen3.5-9B,0.25,source,tan,b2,seen,none,dani1285,Danish,Indo-European,62.170,,100,0.000,
+Qwen3.5-9B,0.25,source,tan,b2,seen,none,stan1288,Spanish,Indo-European,71.747,,100,0.000,
+Qwen3.5-9B,0.25,source,tan,b2,seen,none,norw1259,Norwegian Bokmål,Indo-European,69.807,,100,0.000,
+Qwen3.5-9B,0.25,source,tan,b2,seen,none,ital1282,Italian,Indo-European,59.291,,100,0.000,
+Qwen3.5-9B,0.25,source,tan,b2,seen,none,hung1274,Hungarian,Uralic,58.205,,100,0.000,
+Qwen3.5-9B,0.25,source,tan,b2,seen,none,plat1254,Plateau Malagasy,Austronesian,51.543,,100,0.000,
+Qwen3.5-9B,0.25,source,tan,b2,seen,none,west2369,Western Farsi,Indo-European,38.072,,100,0.000,
+Qwen3.5-9B,0.25,source,tan,b2,seen,none,nica1252,Nicaragua Creole English,Indo-European,52.316,,100,0.000,
+Qwen3.5-9B,0.25,source,tan,b2,seen,none,icel1247,Icelandic,Indo-European,39.525,,28,0.000,
+Qwen3.5-9B,0.25,source,tan,b2,seen,none,tokp1240,Tok Pisin,Indo-European,43.917,,100,0.000,
+Qwen3.5-9B,0.25,source,tan,b2,seen,none,iris1253,Irish,Indo-European,62.786,,100,0.000,
+Qwen3.5-9B,0.25,source,tan,b2,seen,none,serb1264,Serbian Standard,Indo-European,65.532,,100,0.000,
+Qwen3.5-9B,0.25,source,tan,b2,seen,none,mand1415,Mandarin Chinese,Sino-Tibetan,30.673,,100,0.000,
+Qwen3.5-9B,0.25,source,tan,b2,seen,none,nucl1301,Turkish,Turkic,50.463,,100,0.000,
+Qwen3.5-9B,0.25,source,tan,b2,seen,none,loka1252,Lokaa,Atlantic-Congo,38.003,,28,0.000,
+Qwen3.5-9B,0.25,source,tan,b2,seen,none,nupe1254,Nupe-Nupe-Tako,Atlantic-Congo,35.659,,39,0.000,
+Qwen3.5-9B,0.25,source,tan,b2,seen,none,nucl1417,Igbo,Atlantic-Congo,47.238,,38,0.000,
+Qwen3.5-9B,0.25,source,tan,b2,seen,none,chav1241,Chavacano,Indo-European,35.437,,55,0.000,
+Qwen3.5-9B,0.25,source,tan,b2,seen,none,beng1280,Bengali,Indo-European,40.207,,46,0.000,
+Qwen3.5-9B,0.25,source,tan,b2,seen,none,drun1238,Drung,Sino-Tibetan,36.026,,28,0.000,
+Qwen3.5-9B,0.25,source,tan,b2,seen,none,thai1261,Thai,Tai-Kadai,25.070,,80,0.000,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-MT,taga1270,Tagalog,Austronesian,14.786,,31,-24.788,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-MT,dutc1256,Dutch,Indo-European,10.203,,100,-57.004,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-MT,stan1295,German,Indo-European,17.166,,100,-48.349,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-MT,swed1254,Swedish,Indo-European,15.670,,100,-24.519,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-MT,dani1285,Danish,Indo-European,10.882,,100,-51.289,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-MT,stan1288,Spanish,Indo-European,39.130,,100,-32.617,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-MT,norw1259,Norwegian Bokmål,Indo-European,19.076,,100,-50.731,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-MT,ital1282,Italian,Indo-European,17.242,,100,-42.049,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-MT,hung1274,Hungarian,Uralic,5.432,,100,-52.772,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-MT,plat1254,Plateau Malagasy,Austronesian,9.632,,100,-41.911,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-MT,west2369,Western Farsi,Indo-European,5.809,,100,-32.264,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-MT,nica1252,Nicaragua Creole English,Indo-European,33.139,,100,-19.177,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-MT,icel1247,Icelandic,Indo-European,23.165,,28,-16.360,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-MT,tokp1240,Tok Pisin,Indo-European,15.529,,100,-28.389,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-MT,iris1253,Irish,Indo-European,21.595,,100,-41.191,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-MT,serb1264,Serbian Standard,Indo-European,22.378,,100,-43.155,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-MT,mand1415,Mandarin Chinese,Sino-Tibetan,9.539,,100,-21.133,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-MT,nucl1301,Turkish,Turkic,6.375,,100,-44.088,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-MT,loka1252,Lokaa,Atlantic-Congo,19.165,,28,-18.838,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-MT,nupe1254,Nupe-Nupe-Tako,Atlantic-Congo,6.589,,39,-29.070,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-MT,nucl1417,Igbo,Atlantic-Congo,19.082,,38,-28.156,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-MT,chav1241,Chavacano,Indo-European,5.449,,55,-29.988,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-MT,beng1280,Bengali,Indo-European,14.820,,46,-25.388,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-MT,drun1238,Drung,Sino-Tibetan,8.247,,28,-27.779,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-MT,thai1261,Thai,Tai-Kadai,5.203,,80,-19.867,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-IGT,taga1270,Tagalog,Austronesian,8.169,,31,-31.405,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-IGT,dutc1256,Dutch,Indo-European,34.762,,100,-32.445,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-IGT,stan1295,German,Indo-European,10.026,,100,-55.489,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-IGT,swed1254,Swedish,Indo-European,5.969,,100,-34.220,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-IGT,dani1285,Danish,Indo-European,7.070,,100,-55.100,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-IGT,stan1288,Spanish,Indo-European,7.199,,100,-64.547,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-IGT,norw1259,Norwegian Bokmål,Indo-European,7.834,,100,-61.973,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-IGT,ital1282,Italian,Indo-European,14.486,,100,-44.805,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-IGT,hung1274,Hungarian,Uralic,8.652,,100,-49.552,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-IGT,plat1254,Plateau Malagasy,Austronesian,19.821,,100,-31.722,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-IGT,west2369,Western Farsi,Indo-European,6.398,,100,-31.675,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-IGT,nica1252,Nicaragua Creole English,Indo-European,17.012,,100,-35.304,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-IGT,icel1247,Icelandic,Indo-European,6.826,,28,-32.700,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-IGT,tokp1240,Tok Pisin,Indo-European,13.304,,100,-30.613,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-IGT,iris1253,Irish,Indo-European,6.942,,100,-55.844,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-IGT,serb1264,Serbian Standard,Indo-European,12.148,,100,-53.384,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-IGT,mand1415,Mandarin Chinese,Sino-Tibetan,7.548,,100,-23.125,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-IGT,nucl1301,Turkish,Turkic,7.509,,100,-42.953,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-IGT,loka1252,Lokaa,Atlantic-Congo,5.687,,28,-32.316,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-IGT,nupe1254,Nupe-Nupe-Tako,Atlantic-Congo,5.724,,39,-29.935,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-IGT,nucl1417,Igbo,Atlantic-Congo,16.324,,38,-30.914,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-IGT,chav1241,Chavacano,Indo-European,5.430,,55,-30.007,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-IGT,beng1280,Bengali,Indo-European,14.795,,46,-25.413,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-IGT,drun1238,Drung,Sino-Tibetan,4.792,,28,-31.234,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-IGT,thai1261,Thai,Tai-Kadai,5.686,,80,-19.384,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-random,taga1270,Tagalog,Austronesian,37.683,,31,-1.892,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-random,dutc1256,Dutch,Indo-European,65.483,,100,-1.725,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-random,stan1295,German,Indo-European,63.078,,100,-2.437,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-random,swed1254,Swedish,Indo-European,35.418,,100,-4.771,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-random,dani1285,Danish,Indo-European,62.170,,100,0.000,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-random,stan1288,Spanish,Indo-European,69.221,,100,-2.526,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-random,norw1259,Norwegian Bokmål,Indo-European,65.385,,100,-4.421,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-random,ital1282,Italian,Indo-European,61.130,,100,1.838,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-random,hung1274,Hungarian,Uralic,54.891,,100,-3.314,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-random,plat1254,Plateau Malagasy,Austronesian,42.510,,100,-9.033,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-random,west2369,Western Farsi,Indo-European,29.570,,100,-8.503,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-random,nica1252,Nicaragua Creole English,Indo-European,51.897,,100,-0.419,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-random,icel1247,Icelandic,Indo-European,39.551,,28,0.026,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-random,tokp1240,Tok Pisin,Indo-European,40.425,,100,-3.492,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-random,iris1253,Irish,Indo-European,56.965,,100,-5.821,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-random,serb1264,Serbian Standard,Indo-European,61.062,,100,-4.471,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-random,mand1415,Mandarin Chinese,Sino-Tibetan,28.681,,100,-1.992,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-random,nucl1301,Turkish,Turkic,46.398,,100,-4.064,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-random,loka1252,Lokaa,Atlantic-Congo,39.842,,28,1.838,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-random,nupe1254,Nupe-Nupe-Tako,Atlantic-Congo,39.529,,39,3.870,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-random,nucl1417,Igbo,Atlantic-Congo,43.465,,38,-3.773,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-random,chav1241,Chavacano,Indo-European,30.226,,55,-5.212,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-random,beng1280,Bengali,Indo-European,37.372,,46,-2.836,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-random,drun1238,Drung,Sino-Tibetan,37.166,,28,1.140,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-random,thai1261,Thai,Tai-Kadai,23.360,,80,-1.710,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-intersection,taga1270,Tagalog,Austronesian,21.529,,31,-18.045,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-intersection,dutc1256,Dutch,Indo-European,51.821,,100,-15.386,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-intersection,stan1295,German,Indo-European,41.411,,100,-24.104,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-intersection,swed1254,Swedish,Indo-European,15.347,,100,-24.842,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-intersection,dani1285,Danish,Indo-European,39.840,,100,-22.330,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-intersection,stan1288,Spanish,Indo-European,50.394,,100,-21.353,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-intersection,norw1259,Norwegian Bokmål,Indo-European,41.624,,100,-28.183,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-intersection,ital1282,Italian,Indo-European,31.255,,100,-28.036,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-intersection,hung1274,Hungarian,Uralic,28.451,,100,-29.753,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-intersection,plat1254,Plateau Malagasy,Austronesian,30.386,,100,-21.157,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-intersection,west2369,Western Farsi,Indo-European,15.227,,100,-22.846,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-intersection,nica1252,Nicaragua Creole English,Indo-European,35.037,,100,-17.279,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-intersection,icel1247,Icelandic,Indo-European,27.865,,28,-11.660,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-intersection,tokp1240,Tok Pisin,Indo-European,23.065,,100,-20.853,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-intersection,iris1253,Irish,Indo-European,13.193,,100,-49.593,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-intersection,serb1264,Serbian Standard,Indo-European,43.518,,100,-22.015,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-intersection,mand1415,Mandarin Chinese,Sino-Tibetan,16.793,,100,-13.880,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-intersection,nucl1301,Turkish,Turkic,25.392,,100,-25.071,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-intersection,loka1252,Lokaa,Atlantic-Congo,25.978,,28,-12.026,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-intersection,nupe1254,Nupe-Nupe-Tako,Atlantic-Congo,15.280,,39,-20.379,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-intersection,nucl1417,Igbo,Atlantic-Congo,20.782,,38,-26.457,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-intersection,chav1241,Chavacano,Indo-European,15.379,,55,-20.058,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-intersection,beng1280,Bengali,Indo-European,18.527,,46,-21.680,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-intersection,drun1238,Drung,Sino-Tibetan,9.707,,28,-26.319,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-intersection,thai1261,Thai,Tai-Kadai,9.794,,80,-15.276,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-mt-only,taga1270,Tagalog,Austronesian,38.054,,31,-1.520,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-mt-only,dutc1256,Dutch,Indo-European,65.789,,100,-1.419,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-mt-only,stan1295,German,Indo-European,65.245,,100,-0.269,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-mt-only,swed1254,Swedish,Indo-European,40.098,,100,-0.091,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-mt-only,dani1285,Danish,Indo-European,62.349,,100,0.178,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-mt-only,stan1288,Spanish,Indo-European,70.988,,100,-0.759,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-mt-only,norw1259,Norwegian Bokmål,Indo-European,66.636,,100,-3.171,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-mt-only,ital1282,Italian,Indo-European,60.515,,100,1.223,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-mt-only,hung1274,Hungarian,Uralic,56.083,,100,-2.122,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-mt-only,plat1254,Plateau Malagasy,Austronesian,51.780,,100,0.238,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-mt-only,west2369,Western Farsi,Indo-European,37.616,,100,-0.457,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-mt-only,nica1252,Nicaragua Creole English,Indo-European,53.320,,100,1.004,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-mt-only,icel1247,Icelandic,Indo-European,38.534,,28,-0.991,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-mt-only,tokp1240,Tok Pisin,Indo-European,43.185,,100,-0.732,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-mt-only,iris1253,Irish,Indo-European,60.769,,100,-2.017,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-mt-only,serb1264,Serbian Standard,Indo-European,64.228,,100,-1.305,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-mt-only,mand1415,Mandarin Chinese,Sino-Tibetan,31.550,,100,0.878,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-mt-only,nucl1301,Turkish,Turkic,48.251,,100,-2.212,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-mt-only,loka1252,Lokaa,Atlantic-Congo,35.560,,28,-2.443,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-mt-only,nupe1254,Nupe-Nupe-Tako,Atlantic-Congo,36.347,,39,0.688,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-mt-only,nucl1417,Igbo,Atlantic-Congo,46.858,,38,-0.381,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-mt-only,chav1241,Chavacano,Indo-European,35.223,,55,-0.214,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-mt-only,beng1280,Bengali,Indo-European,33.313,,46,-6.894,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-mt-only,drun1238,Drung,Sino-Tibetan,36.407,,28,0.381,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-mt-only,thai1261,Thai,Tai-Kadai,25.947,,80,0.877,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-igt-only,taga1270,Tagalog,Austronesian,38.176,,31,-1.398,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-igt-only,dutc1256,Dutch,Indo-European,65.292,,100,-1.916,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-igt-only,stan1295,German,Indo-European,65.174,,100,-0.341,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-igt-only,swed1254,Swedish,Indo-European,38.802,,100,-1.387,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-igt-only,dani1285,Danish,Indo-European,63.710,,100,1.540,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-igt-only,stan1288,Spanish,Indo-European,72.042,,100,0.296,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-igt-only,norw1259,Norwegian Bokmål,Indo-European,69.051,,100,-0.755,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-igt-only,ital1282,Italian,Indo-European,61.005,,100,1.714,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-igt-only,hung1274,Hungarian,Uralic,58.708,,100,0.504,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-igt-only,plat1254,Plateau Malagasy,Austronesian,49.884,,100,-1.659,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-igt-only,west2369,Western Farsi,Indo-European,37.007,,100,-1.065,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-igt-only,nica1252,Nicaragua Creole English,Indo-European,50.194,,100,-2.122,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-igt-only,icel1247,Icelandic,Indo-European,38.855,,28,-0.670,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-igt-only,tokp1240,Tok Pisin,Indo-European,41.452,,100,-2.465,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-igt-only,iris1253,Irish,Indo-European,60.523,,100,-2.263,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-igt-only,serb1264,Serbian Standard,Indo-European,64.960,,100,-0.573,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-igt-only,mand1415,Mandarin Chinese,Sino-Tibetan,29.896,,100,-0.777,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-igt-only,nucl1301,Turkish,Turkic,48.929,,100,-1.533,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-igt-only,loka1252,Lokaa,Atlantic-Congo,36.986,,28,-1.017,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-igt-only,nupe1254,Nupe-Nupe-Tako,Atlantic-Congo,36.903,,39,1.244,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-igt-only,nucl1417,Igbo,Atlantic-Congo,45.278,,38,-1.961,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-igt-only,chav1241,Chavacano,Indo-European,32.641,,55,-2.796,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-igt-only,beng1280,Bengali,Indo-European,38.892,,46,-1.316,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-igt-only,drun1238,Drung,Sino-Tibetan,37.515,,28,1.489,
+Qwen3.5-9B,0.25,source,tan,b2,seen,ablate-igt-only,thai1261,Thai,Tai-Kadai,26.240,,80,1.170,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,none,afri1274,Afrikaans,Indo-European,61.324,,100,0.000,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,none,stan1290,French,Indo-European,59.280,,100,0.000,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,none,port1283,Portuguese,Indo-European,65.295,,100,0.000,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,none,stan1289,Catalan,Indo-European,61.123,,84,0.000,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,none,roma1327,Romanian,Indo-European,52.519,,100,0.000,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,none,baha1260,Bahamas Creole English,Indo-European,41.770,,43,0.000,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,none,sing1272,Singlish,Indo-European,74.885,,46,0.000,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,none,esto1258,Estonian,Uralic,60.109,,51,0.000,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,none,yami1254,Yami,Austronesian,34.144,,27,0.000,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,none,loui1240,Louisiana Creole French,Indo-European,36.850,,100,0.000,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,none,jama1262,Jamaican Creole English,Indo-European,43.796,,54,0.000,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,none,vlaa1240,Western Flemish,Indo-European,48.630,,32,0.000,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,none,hind1269,Hindi,Indo-European,50.932,,100,0.000,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,none,olde1238,Old English (ca. 450-1100),Indo-European,53.451,,45,0.000,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,none,tehr1242,Tehrani,Indo-European,42.866,,100,0.000,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,none,barg1250,Barguzin,Mongolic-Khitan,26.438,,30,0.000,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,none,nort2690,Northern Uzbek,Turkic,49.559,,48,0.000,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,none,kiny1244,Kinyarwanda,Atlantic-Congo,57.990,,37,0.000,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,none,avat1244,Avatime,Atlantic-Congo,48.071,,28,0.000,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,none,yoru1245,Yoruba,Atlantic-Congo,49.626,,48,0.000,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,none,nucl1305,Kannada,Dravidian,41.986,,100,0.000,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,none,guad1242,Guadeloupe-Martinique Creole French,Indo-European,45.757,,87,0.000,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,none,kips1239,Kipsigis,Nilotic,46.801,,34,0.000,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,none,hoch1243,Ho-Chunk,Siouan,30.152,,70,0.000,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,none,nort2795,nort2795,nort,51.274,,34,0.000,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-MT,afri1274,Afrikaans,Indo-European,33.449,,100,-27.875,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-MT,stan1290,French,Indo-European,15.283,,100,-43.997,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-MT,port1283,Portuguese,Indo-European,20.237,,100,-45.058,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-MT,stan1289,Catalan,Indo-European,23.885,,84,-37.237,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-MT,roma1327,Romanian,Indo-European,18.555,,100,-33.964,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-MT,baha1260,Bahamas Creole English,Indo-European,12.643,,43,-29.126,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-MT,sing1272,Singlish,Indo-European,39.071,,46,-35.814,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-MT,esto1258,Estonian,Uralic,28.493,,51,-31.616,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-MT,yami1254,Yami,Austronesian,7.763,,27,-26.382,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-MT,loui1240,Louisiana Creole French,Indo-European,16.464,,100,-20.386,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-MT,jama1262,Jamaican Creole English,Indo-European,23.476,,54,-20.320,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-MT,vlaa1240,Western Flemish,Indo-European,14.954,,32,-33.675,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-MT,hind1269,Hindi,Indo-European,8.546,,100,-42.386,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-MT,olde1238,Old English (ca. 450-1100),Indo-European,18.759,,45,-34.692,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-MT,tehr1242,Tehrani,Indo-European,5.661,,100,-37.205,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-MT,barg1250,Barguzin,Mongolic-Khitan,9.540,,30,-16.899,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-MT,nort2690,Northern Uzbek,Turkic,23.229,,48,-26.330,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-MT,kiny1244,Kinyarwanda,Atlantic-Congo,38.416,,37,-19.574,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-MT,avat1244,Avatime,Atlantic-Congo,28.923,,28,-19.148,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-MT,yoru1245,Yoruba,Atlantic-Congo,12.128,,48,-37.498,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-MT,nucl1305,Kannada,Dravidian,12.402,,100,-29.584,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-MT,guad1242,Guadeloupe-Martinique Creole French,Indo-European,14.468,,87,-31.289,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-MT,kips1239,Kipsigis,Nilotic,12.997,,34,-33.804,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-MT,hoch1243,Ho-Chunk,Siouan,4.855,,70,-25.297,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-MT,nort2795,nort2795,nort,10.238,,34,-41.036,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-IGT,afri1274,Afrikaans,Indo-European,21.164,,100,-40.160,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-IGT,stan1290,French,Indo-European,9.218,,100,-50.062,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-IGT,port1283,Portuguese,Indo-European,10.960,,100,-54.335,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-IGT,stan1289,Catalan,Indo-European,23.838,,84,-37.285,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-IGT,roma1327,Romanian,Indo-European,15.393,,100,-37.126,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-IGT,baha1260,Bahamas Creole English,Indo-European,20.998,,43,-20.771,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-IGT,sing1272,Singlish,Indo-European,8.402,,46,-66.483,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-IGT,esto1258,Estonian,Uralic,8.130,,51,-51.979,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-IGT,yami1254,Yami,Austronesian,13.642,,27,-20.502,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-IGT,loui1240,Louisiana Creole French,Indo-European,6.021,,100,-30.829,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-IGT,jama1262,Jamaican Creole English,Indo-European,10.290,,54,-33.506,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-IGT,vlaa1240,Western Flemish,Indo-European,26.195,,32,-22.434,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-IGT,hind1269,Hindi,Indo-European,16.212,,100,-34.721,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-IGT,olde1238,Old English (ca. 450-1100),Indo-European,18.099,,45,-35.353,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-IGT,tehr1242,Tehrani,Indo-European,10.676,,100,-32.190,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-IGT,barg1250,Barguzin,Mongolic-Khitan,6.762,,30,-19.676,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-IGT,nort2690,Northern Uzbek,Turkic,16.872,,48,-32.688,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-IGT,kiny1244,Kinyarwanda,Atlantic-Congo,20.807,,37,-37.183,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-IGT,avat1244,Avatime,Atlantic-Congo,4.947,,28,-43.124,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-IGT,yoru1245,Yoruba,Atlantic-Congo,8.879,,48,-40.748,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-IGT,nucl1305,Kannada,Dravidian,7.796,,100,-34.191,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-IGT,guad1242,Guadeloupe-Martinique Creole French,Indo-European,10.240,,87,-35.518,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-IGT,kips1239,Kipsigis,Nilotic,17.323,,34,-29.478,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-IGT,hoch1243,Ho-Chunk,Siouan,6.546,,70,-23.606,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-IGT,nort2795,nort2795,nort,4.755,,34,-46.519,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-random,afri1274,Afrikaans,Indo-European,62.690,,100,1.366,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-random,stan1290,French,Indo-European,58.241,,100,-1.039,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-random,port1283,Portuguese,Indo-European,63.675,,100,-1.619,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-random,stan1289,Catalan,Indo-European,65.959,,84,4.836,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-random,roma1327,Romanian,Indo-European,51.257,,100,-1.262,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-random,baha1260,Bahamas Creole English,Indo-European,39.530,,43,-2.240,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-random,sing1272,Singlish,Indo-European,74.623,,46,-0.261,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-random,esto1258,Estonian,Uralic,56.782,,51,-3.326,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-random,yami1254,Yami,Austronesian,31.263,,27,-2.881,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-random,loui1240,Louisiana Creole French,Indo-European,35.959,,100,-0.891,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-random,jama1262,Jamaican Creole English,Indo-European,41.950,,54,-1.846,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-random,vlaa1240,Western Flemish,Indo-European,47.379,,32,-1.251,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-random,hind1269,Hindi,Indo-European,46.677,,100,-4.255,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-random,olde1238,Old English (ca. 450-1100),Indo-European,50.320,,45,-3.131,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-random,tehr1242,Tehrani,Indo-European,37.706,,100,-5.160,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-random,barg1250,Barguzin,Mongolic-Khitan,27.720,,30,1.282,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-random,nort2690,Northern Uzbek,Turkic,46.686,,48,-2.874,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-random,kiny1244,Kinyarwanda,Atlantic-Congo,59.102,,37,1.112,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-random,avat1244,Avatime,Atlantic-Congo,52.685,,28,4.614,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-random,yoru1245,Yoruba,Atlantic-Congo,32.565,,48,-17.061,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-random,nucl1305,Kannada,Dravidian,45.607,,100,3.621,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-random,guad1242,Guadeloupe-Martinique Creole French,Indo-European,42.530,,87,-3.228,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-random,kips1239,Kipsigis,Nilotic,47.893,,34,1.092,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-random,hoch1243,Ho-Chunk,Siouan,30.738,,70,0.586,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-random,nort2795,nort2795,nort,51.723,,34,0.449,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-intersection,afri1274,Afrikaans,Indo-European,21.058,,100,-40.266,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-intersection,stan1290,French,Indo-European,37.953,,100,-21.327,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-intersection,port1283,Portuguese,Indo-European,45.775,,100,-19.520,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-intersection,stan1289,Catalan,Indo-European,44.311,,84,-16.811,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-intersection,roma1327,Romanian,Indo-European,17.134,,100,-35.385,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-intersection,baha1260,Bahamas Creole English,Indo-European,21.934,,43,-19.836,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-intersection,sing1272,Singlish,Indo-European,30.384,,46,-44.501,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-intersection,esto1258,Estonian,Uralic,37.636,,51,-22.473,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-intersection,yami1254,Yami,Austronesian,8.364,,27,-25.781,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-intersection,loui1240,Louisiana Creole French,Indo-European,16.680,,100,-20.169,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-intersection,jama1262,Jamaican Creole English,Indo-European,24.560,,54,-19.235,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-intersection,vlaa1240,Western Flemish,Indo-European,31.799,,32,-16.831,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-intersection,hind1269,Hindi,Indo-European,22.728,,100,-28.204,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-intersection,olde1238,Old English (ca. 450-1100),Indo-European,25.635,,45,-27.816,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-intersection,tehr1242,Tehrani,Indo-European,30.177,,100,-12.689,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-intersection,barg1250,Barguzin,Mongolic-Khitan,9.563,,30,-16.875,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-intersection,nort2690,Northern Uzbek,Turkic,21.372,,48,-28.188,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-intersection,kiny1244,Kinyarwanda,Atlantic-Congo,23.603,,37,-34.387,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-intersection,avat1244,Avatime,Atlantic-Congo,14.089,,28,-33.982,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-intersection,yoru1245,Yoruba,Atlantic-Congo,18.581,,48,-31.045,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-intersection,nucl1305,Kannada,Dravidian,20.362,,100,-21.624,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-intersection,guad1242,Guadeloupe-Martinique Creole French,Indo-European,28.967,,87,-16.791,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-intersection,kips1239,Kipsigis,Nilotic,29.167,,34,-17.634,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-intersection,hoch1243,Ho-Chunk,Siouan,17.899,,70,-12.253,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-intersection,nort2795,nort2795,nort,26.539,,34,-24.735,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-mt-only,afri1274,Afrikaans,Indo-European,62.783,,100,1.459,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-mt-only,stan1290,French,Indo-European,59.127,,100,-0.153,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-mt-only,port1283,Portuguese,Indo-European,65.856,,100,0.561,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-mt-only,stan1289,Catalan,Indo-European,67.704,,84,6.582,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-mt-only,roma1327,Romanian,Indo-European,53.217,,100,0.698,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-mt-only,baha1260,Bahamas Creole English,Indo-European,40.584,,43,-1.185,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-mt-only,sing1272,Singlish,Indo-European,73.076,,46,-1.809,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-mt-only,esto1258,Estonian,Uralic,59.666,,51,-0.443,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-mt-only,yami1254,Yami,Austronesian,35.746,,27,1.602,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-mt-only,loui1240,Louisiana Creole French,Indo-European,36.155,,100,-0.695,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-mt-only,jama1262,Jamaican Creole English,Indo-European,43.502,,54,-0.293,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-mt-only,vlaa1240,Western Flemish,Indo-European,48.052,,32,-0.578,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-mt-only,hind1269,Hindi,Indo-European,49.507,,100,-1.425,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-mt-only,olde1238,Old English (ca. 450-1100),Indo-European,50.877,,45,-2.575,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-mt-only,tehr1242,Tehrani,Indo-European,39.481,,100,-3.385,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-mt-only,barg1250,Barguzin,Mongolic-Khitan,28.640,,30,2.201,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-mt-only,nort2690,Northern Uzbek,Turkic,47.360,,48,-2.199,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-mt-only,kiny1244,Kinyarwanda,Atlantic-Congo,58.788,,37,0.798,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-mt-only,avat1244,Avatime,Atlantic-Congo,47.692,,28,-0.379,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-mt-only,yoru1245,Yoruba,Atlantic-Congo,48.115,,48,-1.511,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-mt-only,nucl1305,Kannada,Dravidian,43.412,,100,1.425,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-mt-only,guad1242,Guadeloupe-Martinique Creole French,Indo-European,45.891,,87,0.134,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-mt-only,kips1239,Kipsigis,Nilotic,44.320,,34,-2.481,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-mt-only,hoch1243,Ho-Chunk,Siouan,27.626,,70,-2.526,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-mt-only,nort2795,nort2795,nort,50.745,,34,-0.529,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-igt-only,afri1274,Afrikaans,Indo-European,63.601,,100,2.277,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-igt-only,stan1290,French,Indo-European,59.186,,100,-0.094,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-igt-only,port1283,Portuguese,Indo-European,63.344,,100,-1.951,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-igt-only,stan1289,Catalan,Indo-European,65.538,,84,4.415,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-igt-only,roma1327,Romanian,Indo-European,52.368,,100,-0.151,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-igt-only,baha1260,Bahamas Creole English,Indo-European,41.435,,43,-0.335,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-igt-only,sing1272,Singlish,Indo-European,72.405,,46,-2.480,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-igt-only,esto1258,Estonian,Uralic,61.731,,51,1.623,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-igt-only,yami1254,Yami,Austronesian,32.170,,27,-1.974,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-igt-only,loui1240,Louisiana Creole French,Indo-European,36.483,,100,-0.367,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-igt-only,jama1262,Jamaican Creole English,Indo-European,46.369,,54,2.573,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-igt-only,vlaa1240,Western Flemish,Indo-European,48.986,,32,0.357,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-igt-only,hind1269,Hindi,Indo-European,50.400,,100,-0.533,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-igt-only,olde1238,Old English (ca. 450-1100),Indo-European,51.481,,45,-1.970,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-igt-only,tehr1242,Tehrani,Indo-European,38.967,,100,-3.899,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-igt-only,barg1250,Barguzin,Mongolic-Khitan,28.569,,30,2.131,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-igt-only,nort2690,Northern Uzbek,Turkic,47.564,,48,-1.995,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-igt-only,kiny1244,Kinyarwanda,Atlantic-Congo,57.419,,37,-0.571,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-igt-only,avat1244,Avatime,Atlantic-Congo,50.102,,28,2.031,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-igt-only,yoru1245,Yoruba,Atlantic-Congo,47.306,,48,-2.320,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-igt-only,nucl1305,Kannada,Dravidian,43.576,,100,1.590,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-igt-only,guad1242,Guadeloupe-Martinique Creole French,Indo-European,44.637,,87,-1.121,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-igt-only,kips1239,Kipsigis,Nilotic,42.967,,34,-3.834,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-igt-only,hoch1243,Ho-Chunk,Siouan,31.002,,70,0.850,
+Qwen3.5-9B,0.25,source,tan,b2,unseen,ablate-igt-only,nort2795,nort2795,nort,43.479,,34,-7.795,
+Qwen3.5-9B,0.25,source,tan,b1,seen,none,taga1270,Tagalog,Austronesian,47.337,0.576,31,0.000,0.000
+Qwen3.5-9B,0.25,source,tan,b1,seen,none,dutc1256,Dutch,Indo-European,76.480,0.209,100,0.000,0.000
+Qwen3.5-9B,0.25,source,tan,b1,seen,none,stan1295,German,Indo-European,65.432,0.352,100,0.000,0.000
+Qwen3.5-9B,0.25,source,tan,b1,seen,none,swed1254,Swedish,Indo-European,33.790,0.716,100,0.000,0.000
+Qwen3.5-9B,0.25,source,tan,b1,seen,none,dani1285,Danish,Indo-European,69.053,0.307,100,0.000,0.000
+Qwen3.5-9B,0.25,source,tan,b1,seen,none,stan1288,Spanish,Indo-European,50.151,0.561,100,0.000,0.000
+Qwen3.5-9B,0.25,source,tan,b1,seen,none,norw1259,Norwegian Bokmål,Indo-European,75.789,0.176,100,0.000,0.000
+Qwen3.5-9B,0.25,source,tan,b1,seen,none,ital1282,Italian,Indo-European,40.711,0.574,100,0.000,0.000
+Qwen3.5-9B,0.25,source,tan,b1,seen,none,hung1274,Hungarian,Uralic,41.665,0.691,100,0.000,0.000
+Qwen3.5-9B,0.25,source,tan,b1,seen,none,plat1254,Plateau Malagasy,Austronesian,47.560,0.505,100,0.000,0.000
+Qwen3.5-9B,0.25,source,tan,b1,seen,none,west2369,Western Farsi,Indo-European,34.304,0.629,100,0.000,0.000
+Qwen3.5-9B,0.25,source,tan,b1,seen,none,nica1252,Nicaragua Creole English,Indo-European,66.524,0.345,100,0.000,0.000
+Qwen3.5-9B,0.25,source,tan,b1,seen,none,icel1247,Icelandic,Indo-European,28.973,0.748,28,0.000,0.000
+Qwen3.5-9B,0.25,source,tan,b1,seen,none,tokp1240,Tok Pisin,Indo-European,52.710,0.415,100,0.000,0.000
+Qwen3.5-9B,0.25,source,tan,b1,seen,none,iris1253,Irish,Indo-European,46.275,0.534,100,0.000,0.000
+Qwen3.5-9B,0.25,source,tan,b1,seen,none,serb1264,Serbian Standard,Indo-European,56.879,0.505,100,0.000,0.000
+Qwen3.5-9B,0.25,source,tan,b1,seen,none,mand1415,Mandarin Chinese,Sino-Tibetan,33.102,0.632,100,0.000,0.000
+Qwen3.5-9B,0.25,source,tan,b1,seen,none,nucl1301,Turkish,Turkic,37.558,0.627,100,0.000,0.000
+Qwen3.5-9B,0.25,source,tan,b1,seen,none,loka1252,Lokaa,Atlantic-Congo,36.215,0.690,28,0.000,0.000
+Qwen3.5-9B,0.25,source,tan,b1,seen,none,nupe1254,Nupe-Nupe-Tako,Atlantic-Congo,40.094,0.547,39,0.000,0.000
+Qwen3.5-9B,0.25,source,tan,b1,seen,none,nucl1417,Igbo,Atlantic-Congo,53.569,0.401,38,0.000,0.000
+Qwen3.5-9B,0.25,source,tan,b1,seen,none,chav1241,Chavacano,Indo-European,35.813,0.617,55,0.000,0.000
+Qwen3.5-9B,0.25,source,tan,b1,seen,none,beng1280,Bengali,Indo-European,33.524,0.673,46,0.000,0.000
+Qwen3.5-9B,0.25,source,tan,b1,seen,none,drun1238,Drung,Sino-Tibetan,40.310,0.457,28,0.000,0.000
+Qwen3.5-9B,0.25,source,tan,b1,seen,none,thai1261,Thai,Tai-Kadai,27.927,0.714,80,0.000,0.000
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-MT,taga1270,Tagalog,Austronesian,3.410,2.900,31,-43.927,2.324
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-MT,dutc1256,Dutch,Indo-European,4.568,2.216,100,-71.912,2.007
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-MT,stan1295,German,Indo-European,4.631,3.860,100,-60.801,3.508
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-MT,swed1254,Swedish,Indo-European,3.605,2.180,100,-30.185,1.464
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-MT,dani1285,Danish,Indo-European,2.080,5.701,100,-66.972,5.393
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-MT,stan1288,Spanish,Indo-European,4.013,1.417,100,-46.137,0.855
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-MT,norw1259,Norwegian Bokmål,Indo-European,5.109,4.317,100,-70.680,4.141
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-MT,ital1282,Italian,Indo-European,3.163,3.743,100,-37.548,3.169
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-MT,hung1274,Hungarian,Uralic,4.363,2.100,100,-37.302,1.409
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-MT,plat1254,Plateau Malagasy,Austronesian,3.864,2.288,100,-43.697,1.783
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-MT,west2369,Western Farsi,Indo-European,2.678,2.090,100,-31.625,1.461
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-MT,nica1252,Nicaragua Creole English,Indo-European,4.302,4.112,100,-62.222,3.768
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-MT,icel1247,Icelandic,Indo-European,2.637,1.107,28,-26.336,0.360
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-MT,tokp1240,Tok Pisin,Indo-European,4.556,1.426,100,-48.154,1.011
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-MT,iris1253,Irish,Indo-European,2.307,3.440,100,-43.967,2.906
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-MT,serb1264,Serbian Standard,Indo-European,2.642,4.620,100,-54.237,4.115
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-MT,mand1415,Mandarin Chinese,Sino-Tibetan,1.870,4.640,100,-31.232,4.008
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-MT,nucl1301,Turkish,Turkic,2.593,3.276,100,-34.965,2.649
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-MT,loka1252,Lokaa,Atlantic-Congo,2.167,3.107,28,-34.048,2.418
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-MT,nupe1254,Nupe-Nupe-Tako,Atlantic-Congo,3.251,1.333,39,-36.844,0.786
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-MT,nucl1417,Igbo,Atlantic-Congo,3.562,1.447,38,-50.008,1.046
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-MT,chav1241,Chavacano,Indo-European,2.953,1.302,55,-32.860,0.684
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-MT,beng1280,Bengali,Indo-European,2.131,4.565,46,-31.393,3.892
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-MT,drun1238,Drung,Sino-Tibetan,2.469,3.429,28,-37.841,2.972
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-MT,thai1261,Thai,Tai-Kadai,2.517,2.800,80,-25.411,2.086
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-IGT,taga1270,Tagalog,Austronesian,4.423,0.990,31,-42.914,0.414
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-IGT,dutc1256,Dutch,Indo-European,24.904,0.679,100,-51.576,0.470
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-IGT,stan1295,German,Indo-European,7.223,0.902,100,-58.210,0.550
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-IGT,swed1254,Swedish,Indo-European,5.017,0.981,100,-28.773,0.265
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-IGT,dani1285,Danish,Indo-European,24.660,0.729,100,-44.393,0.421
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-IGT,stan1288,Spanish,Indo-European,7.647,0.929,100,-42.504,0.368
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-IGT,norw1259,Norwegian Bokmål,Indo-European,27.359,0.571,100,-48.430,0.395
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-IGT,ital1282,Italian,Indo-European,11.960,0.866,100,-28.751,0.292
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-IGT,hung1274,Hungarian,Uralic,6.038,0.981,100,-35.627,0.291
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-IGT,plat1254,Plateau Malagasy,Austronesian,6.471,0.957,100,-41.090,0.453
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-IGT,west2369,Western Farsi,Indo-European,3.501,0.997,100,-30.803,0.367
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-IGT,nica1252,Nicaragua Creole English,Indo-European,6.829,0.977,100,-59.696,0.633
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-IGT,icel1247,Icelandic,Indo-European,2.509,0.973,28,-26.464,0.226
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-IGT,tokp1240,Tok Pisin,Indo-European,3.742,0.966,100,-48.968,0.551
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-IGT,iris1253,Irish,Indo-European,3.734,0.999,100,-42.541,0.465
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-IGT,serb1264,Serbian Standard,Indo-European,17.977,0.899,100,-38.902,0.394
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-IGT,mand1415,Mandarin Chinese,Sino-Tibetan,2.948,0.997,100,-30.153,0.365
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-IGT,nucl1301,Turkish,Turkic,5.070,1.011,100,-32.488,0.383
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-IGT,loka1252,Lokaa,Atlantic-Congo,2.828,1.000,28,-33.387,0.310
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-IGT,nupe1254,Nupe-Nupe-Tako,Atlantic-Congo,3.204,0.997,39,-36.891,0.450
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-IGT,nucl1417,Igbo,Atlantic-Congo,3.550,0.969,38,-50.020,0.568
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-IGT,chav1241,Chavacano,Indo-European,2.582,0.994,55,-33.231,0.377
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-IGT,beng1280,Bengali,Indo-European,4.492,0.956,46,-29.032,0.283
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-IGT,drun1238,Drung,Sino-Tibetan,2.566,1.000,28,-37.744,0.543
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-IGT,thai1261,Thai,Tai-Kadai,2.900,0.996,80,-25.028,0.282
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-random,taga1270,Tagalog,Austronesian,42.829,0.614,31,-4.508,0.038
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-random,dutc1256,Dutch,Indo-European,73.571,0.240,100,-2.909,0.031
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-random,stan1295,German,Indo-European,63.626,0.368,100,-1.807,0.017
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-random,swed1254,Swedish,Indo-European,28.966,0.772,100,-4.824,0.055
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-random,dani1285,Danish,Indo-European,67.493,0.324,100,-1.560,0.017
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-random,stan1288,Spanish,Indo-European,48.432,0.570,100,-1.718,0.009
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-random,norw1259,Norwegian Bokmål,Indo-European,74.614,0.179,100,-1.175,0.003
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-random,ital1282,Italian,Indo-European,40.478,0.581,100,-0.232,0.008
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-random,hung1274,Hungarian,Uralic,34.348,0.737,100,-7.317,0.046
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-random,plat1254,Plateau Malagasy,Austronesian,45.142,0.515,100,-2.418,0.011
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-random,west2369,Western Farsi,Indo-European,28.944,0.707,100,-5.360,0.077
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-random,nica1252,Nicaragua Creole English,Indo-European,63.048,0.396,100,-3.476,0.051
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-random,icel1247,Icelandic,Indo-European,27.988,0.705,28,-0.985,-0.043
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-random,tokp1240,Tok Pisin,Indo-European,45.743,0.474,100,-6.967,0.059
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-random,iris1253,Irish,Indo-European,46.240,0.506,100,-0.035,-0.028
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-random,serb1264,Serbian Standard,Indo-European,57.767,0.492,100,0.888,-0.013
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-random,mand1415,Mandarin Chinese,Sino-Tibetan,26.275,0.683,100,-6.826,0.051
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-random,nucl1301,Turkish,Turkic,37.916,0.614,100,0.357,-0.013
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-random,loka1252,Lokaa,Atlantic-Congo,31.114,0.708,28,-5.101,0.018
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-random,nupe1254,Nupe-Nupe-Tako,Atlantic-Congo,41.298,0.588,39,1.203,0.041
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-random,nucl1417,Igbo,Atlantic-Congo,47.940,0.440,38,-5.629,0.039
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-random,chav1241,Chavacano,Indo-European,31.127,0.656,55,-4.686,0.039
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-random,beng1280,Bengali,Indo-European,28.052,0.736,46,-5.473,0.063
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-random,drun1238,Drung,Sino-Tibetan,39.989,0.515,28,-0.321,0.059
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-random,thai1261,Thai,Tai-Kadai,20.784,0.780,80,-7.144,0.066
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-intersection,taga1270,Tagalog,Austronesian,2.318,1.000,31,-45.019,0.424
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-intersection,dutc1256,Dutch,Indo-European,15.660,0.771,100,-60.820,0.562
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-intersection,stan1295,German,Indo-European,4.790,1.050,100,-60.642,0.699
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-intersection,swed1254,Swedish,Indo-European,7.103,1.176,100,-26.687,0.460
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-intersection,dani1285,Danish,Indo-European,11.310,0.924,100,-57.743,0.617
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-intersection,stan1288,Spanish,Indo-European,3.572,1.060,100,-46.579,0.499
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-intersection,norw1259,Norwegian Bokmål,Indo-European,18.000,0.735,100,-57.789,0.559
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-intersection,ital1282,Italian,Indo-European,2.217,1.000,100,-38.493,0.426
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-intersection,hung1274,Hungarian,Uralic,1.742,1.000,100,-39.922,0.309
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-intersection,plat1254,Plateau Malagasy,Austronesian,2.759,1.006,100,-44.802,0.501
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-intersection,west2369,Western Farsi,Indo-European,2.504,1.280,100,-31.799,0.651
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-intersection,nica1252,Nicaragua Creole English,Indo-European,4.191,1.095,100,-62.333,0.751
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-intersection,icel1247,Icelandic,Indo-European,3.501,0.947,28,-25.472,0.199
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-intersection,tokp1240,Tok Pisin,Indo-European,5.659,0.936,100,-47.051,0.521
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-intersection,iris1253,Irish,Indo-European,3.704,0.992,100,-42.570,0.458
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-intersection,serb1264,Serbian Standard,Indo-European,8.759,1.143,100,-48.120,0.638
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-intersection,mand1415,Mandarin Chinese,Sino-Tibetan,3.195,1.513,100,-29.907,0.881
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-intersection,nucl1301,Turkish,Turkic,2.545,1.127,100,-35.014,0.499
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-intersection,loka1252,Lokaa,Atlantic-Congo,2.267,1.000,28,-33.949,0.310
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-intersection,nupe1254,Nupe-Nupe-Tako,Atlantic-Congo,3.804,1.191,39,-36.290,0.643
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-intersection,nucl1417,Igbo,Atlantic-Congo,3.050,1.000,38,-50.519,0.599
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-intersection,chav1241,Chavacano,Indo-European,1.976,0.997,55,-33.837,0.380
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-intersection,beng1280,Bengali,Indo-European,2.466,0.980,46,-31.058,0.307
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-intersection,drun1238,Drung,Sino-Tibetan,2.046,1.192,28,-38.264,0.735
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-intersection,thai1261,Thai,Tai-Kadai,2.423,1.000,80,-25.505,0.286
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-mt-only,taga1270,Tagalog,Austronesian,45.344,0.584,31,-1.993,0.008
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-mt-only,dutc1256,Dutch,Indo-European,75.048,0.219,100,-1.432,0.010
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-mt-only,stan1295,German,Indo-European,65.294,0.360,100,-0.138,0.008
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-mt-only,swed1254,Swedish,Indo-European,33.401,0.717,100,-0.389,0.001
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-mt-only,dani1285,Danish,Indo-European,68.958,0.307,100,-0.095,-0.001
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-mt-only,stan1288,Spanish,Indo-European,45.936,0.593,100,-4.215,0.032
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-mt-only,norw1259,Norwegian Bokmål,Indo-European,73.684,0.196,100,-2.105,0.020
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-mt-only,ital1282,Italian,Indo-European,39.946,0.586,100,-0.764,0.012
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-mt-only,hung1274,Hungarian,Uralic,38.463,0.726,100,-3.202,0.036
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-mt-only,plat1254,Plateau Malagasy,Austronesian,45.013,0.547,100,-2.548,0.043
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-mt-only,west2369,Western Farsi,Indo-European,30.685,0.667,100,-3.619,0.037
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-mt-only,nica1252,Nicaragua Creole English,Indo-European,64.151,0.389,100,-2.373,0.044
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-mt-only,icel1247,Icelandic,Indo-European,28.407,0.737,28,-0.566,-0.010
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-mt-only,tokp1240,Tok Pisin,Indo-European,47.583,0.455,100,-5.127,0.040
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-mt-only,iris1253,Irish,Indo-European,43.696,0.536,100,-2.579,0.002
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-mt-only,serb1264,Serbian Standard,Indo-European,59.515,0.463,100,2.636,-0.042
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-mt-only,mand1415,Mandarin Chinese,Sino-Tibetan,30.275,0.656,100,-2.826,0.023
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-mt-only,nucl1301,Turkish,Turkic,37.846,0.616,100,0.288,-0.011
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-mt-only,loka1252,Lokaa,Atlantic-Congo,36.564,0.704,28,0.348,0.015
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-mt-only,nupe1254,Nupe-Nupe-Tako,Atlantic-Congo,40.010,0.538,39,-0.085,-0.009
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-mt-only,nucl1417,Igbo,Atlantic-Congo,52.576,0.413,38,-0.993,0.012
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-mt-only,chav1241,Chavacano,Indo-European,33.384,0.645,55,-2.429,0.028
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-mt-only,beng1280,Bengali,Indo-European,30.607,0.703,46,-2.917,0.030
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-mt-only,drun1238,Drung,Sino-Tibetan,41.907,0.465,28,1.597,0.008
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-mt-only,thai1261,Thai,Tai-Kadai,25.913,0.742,80,-2.014,0.028
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-igt-only,taga1270,Tagalog,Austronesian,46.172,0.603,31,-1.165,0.027
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-igt-only,dutc1256,Dutch,Indo-European,75.102,0.231,100,-1.378,0.023
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-igt-only,stan1295,German,Indo-European,65.780,0.344,100,0.348,-0.008
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-igt-only,swed1254,Swedish,Indo-European,34.230,0.717,100,0.440,0.001
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-igt-only,dani1285,Danish,Indo-European,68.518,0.346,100,-0.535,0.039
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-igt-only,stan1288,Spanish,Indo-European,53.837,0.569,100,3.686,0.008
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-igt-only,norw1259,Norwegian Bokmål,Indo-European,70.884,0.223,100,-4.906,0.047
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-igt-only,ital1282,Italian,Indo-European,40.446,0.597,100,-0.264,0.023
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-igt-only,hung1274,Hungarian,Uralic,38.678,0.709,100,-2.987,0.018
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-igt-only,plat1254,Plateau Malagasy,Austronesian,48.136,0.488,100,0.575,-0.017
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-igt-only,west2369,Western Farsi,Indo-European,33.422,0.648,100,-0.881,0.018
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-igt-only,nica1252,Nicaragua Creole English,Indo-European,62.483,0.407,100,-4.041,0.063
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-igt-only,icel1247,Icelandic,Indo-European,28.794,0.724,28,-0.179,-0.023
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-igt-only,tokp1240,Tok Pisin,Indo-European,51.241,0.444,100,-1.469,0.029
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-igt-only,iris1253,Irish,Indo-European,47.580,0.526,100,1.306,-0.008
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-igt-only,serb1264,Serbian Standard,Indo-European,60.260,0.466,100,3.381,-0.039
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-igt-only,mand1415,Mandarin Chinese,Sino-Tibetan,29.982,0.674,100,-3.120,0.042
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-igt-only,nucl1301,Turkish,Turkic,38.608,0.632,100,1.050,0.005
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-igt-only,loka1252,Lokaa,Atlantic-Congo,34.042,0.720,28,-2.173,0.030
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-igt-only,nupe1254,Nupe-Nupe-Tako,Atlantic-Congo,38.905,0.575,39,-1.189,0.028
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-igt-only,nucl1417,Igbo,Atlantic-Congo,52.545,0.438,38,-1.024,0.037
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-igt-only,chav1241,Chavacano,Indo-European,33.871,0.642,55,-1.942,0.024
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-igt-only,beng1280,Bengali,Indo-European,30.499,0.735,46,-3.025,0.062
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-igt-only,drun1238,Drung,Sino-Tibetan,48.784,0.450,28,8.474,-0.007
+Qwen3.5-9B,0.25,source,tan,b1,seen,ablate-igt-only,thai1261,Thai,Tai-Kadai,27.191,0.710,80,-0.736,-0.004
+Qwen3.5-9B,0.25,source,tan,b1,unseen,none,afri1274,Afrikaans,Indo-European,75.118,0.226,100,0.000,0.000
+Qwen3.5-9B,0.25,source,tan,b1,unseen,none,stan1290,French,Indo-European,57.747,0.390,100,0.000,0.000
+Qwen3.5-9B,0.25,source,tan,b1,unseen,none,port1283,Portuguese,Indo-European,47.095,0.582,100,0.000,0.000
+Qwen3.5-9B,0.25,source,tan,b1,unseen,none,stan1289,Catalan,Indo-European,66.749,0.354,84,0.000,0.000
+Qwen3.5-9B,0.25,source,tan,b1,unseen,none,roma1327,Romanian,Indo-European,45.368,0.571,100,0.000,0.000
+Qwen3.5-9B,0.25,source,tan,b1,unseen,none,baha1260,Bahamas Creole English,Indo-European,51.127,0.436,43,0.000,0.000
+Qwen3.5-9B,0.25,source,tan,b1,unseen,none,sing1272,Singlish,Indo-European,70.035,0.289,46,0.000,0.000
+Qwen3.5-9B,0.25,source,tan,b1,unseen,none,esto1258,Estonian,Uralic,48.125,0.569,51,0.000,0.000
+Qwen3.5-9B,0.25,source,tan,b1,unseen,none,yami1254,Yami,Austronesian,31.112,0.635,27,0.000,0.000
+Qwen3.5-9B,0.25,source,tan,b1,unseen,none,loui1240,Louisiana Creole French,Indo-European,41.326,0.554,100,0.000,0.000
+Qwen3.5-9B,0.25,source,tan,b1,unseen,none,jama1262,Jamaican Creole English,Indo-European,61.736,0.338,54,0.000,0.000
+Qwen3.5-9B,0.25,source,tan,b1,unseen,none,vlaa1240,Western Flemish,Indo-European,50.252,0.558,32,0.000,0.000
+Qwen3.5-9B,0.25,source,tan,b1,unseen,none,hind1269,Hindi,Indo-European,31.497,0.699,100,0.000,0.000
+Qwen3.5-9B,0.25,source,tan,b1,unseen,none,olde1238,Old English (ca. 450-1100),Indo-European,54.071,0.454,45,0.000,0.000
+Qwen3.5-9B,0.25,source,tan,b1,unseen,none,tehr1242,Tehrani,Indo-European,62.223,0.453,100,0.000,0.000
+Qwen3.5-9B,0.25,source,tan,b1,unseen,none,barg1250,Barguzin,Mongolic-Khitan,40.753,0.625,30,0.000,0.000
+Qwen3.5-9B,0.25,source,tan,b1,unseen,none,nort2690,Northern Uzbek,Turkic,63.313,0.288,48,0.000,0.000
+Qwen3.5-9B,0.25,source,tan,b1,unseen,none,kiny1244,Kinyarwanda,Atlantic-Congo,38.302,0.608,37,0.000,0.000
+Qwen3.5-9B,0.25,source,tan,b1,unseen,none,avat1244,Avatime,Atlantic-Congo,61.872,0.435,28,0.000,0.000
+Qwen3.5-9B,0.25,source,tan,b1,unseen,none,yoru1245,Yoruba,Atlantic-Congo,49.586,0.437,48,0.000,0.000
+Qwen3.5-9B,0.25,source,tan,b1,unseen,none,nucl1305,Kannada,Dravidian,53.449,0.472,100,0.000,0.000
+Qwen3.5-9B,0.25,source,tan,b1,unseen,none,guad1242,Guadeloupe-Martinique Creole French,Indo-European,61.822,0.354,87,0.000,0.000
+Qwen3.5-9B,0.25,source,tan,b1,unseen,none,kips1239,Kipsigis,Nilotic,48.018,0.500,34,0.000,0.000
+Qwen3.5-9B,0.25,source,tan,b1,unseen,none,hoch1243,Ho-Chunk,Siouan,46.452,0.567,70,0.000,0.000
+Qwen3.5-9B,0.25,source,tan,b1,unseen,none,nort2795,nort2795,nort,59.358,0.328,34,0.000,0.000
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-MT,afri1274,Afrikaans,Indo-European,4.194,4.020,100,-70.924,3.794
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-MT,stan1290,French,Indo-European,5.280,2.286,100,-52.467,1.896
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-MT,port1283,Portuguese,Indo-European,4.062,4.273,100,-43.033,3.691
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-MT,stan1289,Catalan,Indo-European,4.683,3.250,84,-62.067,2.896
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-MT,roma1327,Romanian,Indo-European,1.965,4.923,100,-43.403,4.352
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-MT,baha1260,Bahamas Creole English,Indo-European,3.275,4.186,43,-47.852,3.750
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-MT,sing1272,Singlish,Indo-European,3.948,4.363,46,-66.087,4.074
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-MT,esto1258,Estonian,Uralic,0.932,4.529,51,-47.193,3.960
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-MT,yami1254,Yami,Austronesian,2.368,1.222,27,-28.744,0.587
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-MT,loui1240,Louisiana Creole French,Indo-European,3.324,1.270,100,-38.002,0.715
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-MT,jama1262,Jamaican Creole English,Indo-European,3.107,5.407,54,-58.629,5.070
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-MT,vlaa1240,Western Flemish,Indo-European,4.697,4.581,32,-45.555,4.023
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-MT,hind1269,Hindi,Indo-European,3.122,2.380,100,-28.375,1.681
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-MT,olde1238,Old English (ca. 450-1100),Indo-European,5.075,1.733,45,-48.995,1.279
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-MT,tehr1242,Tehrani,Indo-European,1.077,8.029,100,-61.146,7.576
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-MT,barg1250,Barguzin,Mongolic-Khitan,3.575,3.731,30,-37.178,3.107
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-MT,nort2690,Northern Uzbek,Turkic,4.093,1.581,48,-59.220,1.293
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-MT,kiny1244,Kinyarwanda,Atlantic-Congo,2.884,1.919,37,-35.418,1.310
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-MT,avat1244,Avatime,Atlantic-Congo,1.560,6.464,28,-60.312,6.029
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-MT,yoru1245,Yoruba,Atlantic-Congo,2.217,1.000,48,-47.369,0.563
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-MT,nucl1305,Kannada,Dravidian,1.740,6.350,100,-51.709,5.878
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-MT,guad1242,Guadeloupe-Martinique Creole French,Indo-European,1.803,2.879,87,-60.019,2.525
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-MT,kips1239,Kipsigis,Nilotic,3.388,2.952,34,-44.630,2.452
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-MT,hoch1243,Ho-Chunk,Siouan,2.826,1.643,70,-43.626,1.076
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-MT,nort2795,nort2795,nort,9.924,6.381,34,-49.434,6.053
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-IGT,afri1274,Afrikaans,Indo-European,6.152,0.955,100,-68.966,0.729
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-IGT,stan1290,French,Indo-European,42.712,0.605,100,-15.035,0.215
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-IGT,port1283,Portuguese,Indo-European,16.687,0.837,100,-30.408,0.254
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-IGT,stan1289,Catalan,Indo-European,33.401,0.626,84,-33.348,0.271
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-IGT,roma1327,Romanian,Indo-European,14.455,0.899,100,-30.913,0.327
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-IGT,baha1260,Bahamas Creole English,Indo-European,6.747,0.955,43,-44.379,0.519
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-IGT,sing1272,Singlish,Indo-European,6.976,1.031,46,-63.059,0.742
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-IGT,esto1258,Estonian,Uralic,2.508,0.989,51,-45.618,0.419
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-IGT,yami1254,Yami,Austronesian,2.487,1.000,27,-28.625,0.365
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-IGT,loui1240,Louisiana Creole French,Indo-European,3.550,0.997,100,-37.776,0.442
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-IGT,jama1262,Jamaican Creole English,Indo-European,2.798,1.130,54,-58.937,0.792
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-IGT,vlaa1240,Western Flemish,Indo-European,15.271,0.836,32,-34.981,0.278
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-IGT,hind1269,Hindi,Indo-European,4.845,1.000,100,-26.652,0.301
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-IGT,olde1238,Old English (ca. 450-1100),Indo-European,13.709,0.910,45,-40.362,0.456
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-IGT,tehr1242,Tehrani,Indo-European,5.000,0.985,100,-57.224,0.533
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-IGT,barg1250,Barguzin,Mongolic-Khitan,3.746,1.000,30,-37.007,0.375
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-IGT,nort2690,Northern Uzbek,Turkic,5.261,0.933,48,-58.052,0.645
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-IGT,kiny1244,Kinyarwanda,Atlantic-Congo,3.738,0.990,37,-34.565,0.381
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-IGT,avat1244,Avatime,Atlantic-Congo,2.644,1.000,28,-59.228,0.565
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-IGT,yoru1245,Yoruba,Atlantic-Congo,2.783,0.992,48,-46.803,0.555
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-IGT,nucl1305,Kannada,Dravidian,2.867,0.992,100,-50.582,0.520
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-IGT,guad1242,Guadeloupe-Martinique Creole French,Indo-European,2.716,0.998,87,-59.106,0.644
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-IGT,kips1239,Kipsigis,Nilotic,3.705,0.996,34,-44.313,0.496
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-IGT,hoch1243,Ho-Chunk,Siouan,3.701,1.000,70,-42.751,0.433
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-IGT,nort2795,nort2795,nort,5.019,1.166,34,-54.340,0.837
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-random,afri1274,Afrikaans,Indo-European,74.576,0.242,100,-0.542,0.016
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-random,stan1290,French,Indo-European,56.879,0.386,100,-0.867,-0.004
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-random,port1283,Portuguese,Indo-European,45.702,0.583,100,-1.393,0.001
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-random,stan1289,Catalan,Indo-European,66.208,0.354,84,-0.541,-0.000
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-random,roma1327,Romanian,Indo-European,43.349,0.560,100,-2.019,-0.011
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-random,baha1260,Bahamas Creole English,Indo-European,50.741,0.456,43,-0.385,0.021
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-random,sing1272,Singlish,Indo-European,67.052,0.322,46,-2.984,0.034
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-random,esto1258,Estonian,Uralic,40.859,0.626,51,-7.266,0.057
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-random,yami1254,Yami,Austronesian,32.972,0.668,27,1.860,0.033
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-random,loui1240,Louisiana Creole French,Indo-European,39.278,0.578,100,-2.048,0.024
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-random,jama1262,Jamaican Creole English,Indo-European,59.307,0.373,54,-2.428,0.035
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-random,vlaa1240,Western Flemish,Indo-European,50.363,0.566,32,0.111,0.008
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-random,hind1269,Hindi,Indo-European,28.331,0.741,100,-3.166,0.043
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-random,olde1238,Old English (ca. 450-1100),Indo-European,47.243,0.504,45,-6.828,0.050
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-random,tehr1242,Tehrani,Indo-European,57.409,0.479,100,-4.814,0.026
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-random,barg1250,Barguzin,Mongolic-Khitan,37.093,0.649,30,-3.661,0.024
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-random,nort2690,Northern Uzbek,Turkic,60.547,0.334,48,-2.767,0.046
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-random,kiny1244,Kinyarwanda,Atlantic-Congo,32.366,0.676,37,-5.937,0.068
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-random,avat1244,Avatime,Atlantic-Congo,58.632,0.470,28,-3.240,0.035
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-random,yoru1245,Yoruba,Atlantic-Congo,31.455,0.645,48,-18.131,0.207
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-random,nucl1305,Kannada,Dravidian,49.694,0.497,100,-3.755,0.025
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-random,guad1242,Guadeloupe-Martinique Creole French,Indo-European,58.908,0.394,87,-2.913,0.040
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-random,kips1239,Kipsigis,Nilotic,38.029,0.578,34,-9.989,0.078
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-random,hoch1243,Ho-Chunk,Siouan,45.771,0.566,70,-0.681,-0.000
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-random,nort2795,nort2795,nort,47.675,0.431,34,-11.684,0.102
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-intersection,afri1274,Afrikaans,Indo-European,4.934,1.016,100,-70.184,0.789
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-intersection,stan1290,French,Indo-European,2.757,0.993,100,-54.990,0.603
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-intersection,port1283,Portuguese,Indo-European,3.017,1.015,100,-44.078,0.432
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-intersection,stan1289,Catalan,Indo-European,11.092,0.808,84,-55.657,0.453
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-intersection,roma1327,Romanian,Indo-European,13.163,0.876,100,-32.205,0.304
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-intersection,baha1260,Bahamas Creole English,Indo-European,2.813,1.000,43,-48.314,0.564
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-intersection,sing1272,Singlish,Indo-European,2.989,1.060,46,-67.046,0.772
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-intersection,esto1258,Estonian,Uralic,6.611,0.942,51,-41.514,0.372
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-intersection,yami1254,Yami,Austronesian,2.811,0.956,27,-28.302,0.321
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-intersection,loui1240,Louisiana Creole French,Indo-European,2.896,1.250,100,-38.430,0.696
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-intersection,jama1262,Jamaican Creole English,Indo-European,3.892,1.883,54,-57.844,1.545
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-intersection,vlaa1240,Western Flemish,Indo-European,4.291,0.985,32,-45.961,0.427
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-intersection,hind1269,Hindi,Indo-European,2.719,1.000,100,-28.778,0.301
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-intersection,olde1238,Old English (ca. 450-1100),Indo-European,3.497,1.000,45,-50.574,0.546
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-intersection,tehr1242,Tehrani,Indo-European,3.583,1.264,100,-58.640,0.811
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-intersection,barg1250,Barguzin,Mongolic-Khitan,3.937,1.000,30,-36.816,0.375
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-intersection,nort2690,Northern Uzbek,Turkic,2.361,0.989,48,-60.952,0.701
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-intersection,kiny1244,Kinyarwanda,Atlantic-Congo,2.341,1.970,37,-35.962,1.361
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-intersection,avat1244,Avatime,Atlantic-Congo,2.917,1.321,28,-58.955,0.886
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-intersection,yoru1245,Yoruba,Atlantic-Congo,2.911,1.000,48,-46.675,0.563
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-intersection,nucl1305,Kannada,Dravidian,2.437,1.237,100,-51.011,0.764
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-intersection,guad1242,Guadeloupe-Martinique Creole French,Indo-European,2.150,1.051,87,-59.672,0.697
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-intersection,kips1239,Kipsigis,Nilotic,2.701,1.392,34,-45.317,0.892
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-intersection,hoch1243,Ho-Chunk,Siouan,2.420,1.000,70,-44.032,0.433
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-intersection,nort2795,nort2795,nort,8.343,1.241,34,-51.015,0.913
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-mt-only,afri1274,Afrikaans,Indo-European,70.657,0.253,100,-4.461,0.027
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-mt-only,stan1290,French,Indo-European,58.482,0.373,100,0.736,-0.016
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-mt-only,port1283,Portuguese,Indo-European,47.485,0.573,100,0.390,-0.009
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-mt-only,stan1289,Catalan,Indo-European,66.251,0.349,84,-0.498,-0.005
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-mt-only,roma1327,Romanian,Indo-European,45.387,0.543,100,0.019,-0.028
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-mt-only,baha1260,Bahamas Creole English,Indo-European,50.497,0.434,43,-0.630,-0.002
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-mt-only,sing1272,Singlish,Indo-European,68.116,0.308,46,-1.919,0.019
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-mt-only,esto1258,Estonian,Uralic,48.109,0.575,51,-0.016,0.006
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-mt-only,yami1254,Yami,Austronesian,31.108,0.659,27,-0.005,0.024
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-mt-only,loui1240,Louisiana Creole French,Indo-European,41.019,0.556,100,-0.307,0.002
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-mt-only,jama1262,Jamaican Creole English,Indo-European,60.437,0.355,54,-1.299,0.018
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-mt-only,vlaa1240,Western Flemish,Indo-European,51.798,0.525,32,1.546,-0.033
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-mt-only,hind1269,Hindi,Indo-European,29.969,0.747,100,-1.528,0.048
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-mt-only,olde1238,Old English (ca. 450-1100),Indo-European,49.700,0.511,45,-4.371,0.057
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-mt-only,tehr1242,Tehrani,Indo-European,60.436,0.450,100,-1.787,-0.003
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-mt-only,barg1250,Barguzin,Mongolic-Khitan,39.774,0.633,30,-0.979,0.008
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-mt-only,nort2690,Northern Uzbek,Turkic,61.742,0.306,48,-1.572,0.018
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-mt-only,kiny1244,Kinyarwanda,Atlantic-Congo,38.505,0.632,37,0.203,0.024
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-mt-only,avat1244,Avatime,Atlantic-Congo,64.092,0.402,28,2.220,-0.033
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-mt-only,yoru1245,Yoruba,Atlantic-Congo,44.673,0.468,48,-4.913,0.031
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-mt-only,nucl1305,Kannada,Dravidian,54.625,0.469,100,1.177,-0.004
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-mt-only,guad1242,Guadeloupe-Martinique Creole French,Indo-European,60.485,0.373,87,-1.337,0.019
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-mt-only,kips1239,Kipsigis,Nilotic,44.024,0.527,34,-3.994,0.027
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-mt-only,hoch1243,Ho-Chunk,Siouan,46.984,0.541,70,0.532,-0.026
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-mt-only,nort2795,nort2795,nort,58.889,0.317,34,-0.469,-0.012
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-igt-only,afri1274,Afrikaans,Indo-European,75.695,0.279,100,0.577,0.053
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-igt-only,stan1290,French,Indo-European,56.870,0.403,100,-0.877,0.013
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-igt-only,port1283,Portuguese,Indo-European,45.974,0.599,100,-1.121,0.017
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-igt-only,stan1289,Catalan,Indo-European,66.595,0.373,84,-0.154,0.019
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-igt-only,roma1327,Romanian,Indo-European,44.662,0.567,100,-0.706,-0.004
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-igt-only,baha1260,Bahamas Creole English,Indo-European,47.170,0.484,43,-3.957,0.049
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-igt-only,sing1272,Singlish,Indo-European,67.751,0.309,46,-2.284,0.020
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-igt-only,esto1258,Estonian,Uralic,44.355,0.583,51,-3.770,0.014
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-igt-only,yami1254,Yami,Austronesian,33.102,0.641,27,1.990,0.006
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-igt-only,loui1240,Louisiana Creole French,Indo-European,41.886,0.533,100,0.560,-0.021
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-igt-only,jama1262,Jamaican Creole English,Indo-European,60.102,0.368,54,-1.634,0.031
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-igt-only,vlaa1240,Western Flemish,Indo-European,51.258,0.588,32,1.006,0.030
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-igt-only,hind1269,Hindi,Indo-European,32.304,0.670,100,0.807,-0.029
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-igt-only,olde1238,Old English (ca. 450-1100),Indo-European,48.859,0.534,45,-5.212,0.080
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-igt-only,tehr1242,Tehrani,Indo-European,60.588,0.461,100,-1.635,0.008
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-igt-only,barg1250,Barguzin,Mongolic-Khitan,40.689,0.637,30,-0.064,0.012
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-igt-only,nort2690,Northern Uzbek,Turkic,59.120,0.341,48,-4.194,0.053
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-igt-only,kiny1244,Kinyarwanda,Atlantic-Congo,34.813,0.647,37,-3.489,0.039
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-igt-only,avat1244,Avatime,Atlantic-Congo,62.828,0.405,28,0.956,-0.031
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-igt-only,yoru1245,Yoruba,Atlantic-Congo,49.628,0.436,48,0.042,-0.001
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-igt-only,nucl1305,Kannada,Dravidian,51.269,0.486,100,-2.180,0.014
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-igt-only,guad1242,Guadeloupe-Martinique Creole French,Indo-European,59.210,0.370,87,-2.612,0.016
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-igt-only,kips1239,Kipsigis,Nilotic,41.986,0.535,34,-6.032,0.036
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-igt-only,hoch1243,Ho-Chunk,Siouan,46.493,0.547,70,0.041,-0.020
+Qwen3.5-9B,0.25,source,tan,b1,unseen,ablate-igt-only,nort2795,nort2795,nort,55.856,0.350,34,-3.503,0.022

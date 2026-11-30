@@ -1,0 +1,6153 @@
+{
+  "n": 84105,
+  "overall": {
+    "word_acc": 8.1001,
+    "morpheme_acc": 8.0768,
+    "stem_f1": 11.0374,
+    "gram_f1": 28.4863,
+    "morpheme_er": 0.8539,
+    "chrf++": 11.745
+  },
+  "per_lang": {
+    "abaz1241": {
+      "scores": {
+        "word_acc": 6.3492,
+        "morpheme_acc": 13.7767,
+        "stem_f1": 17.7305,
+        "gram_f1": 15.1515,
+        "morpheme_er": 0.8125,
+        "chrf++": 16.3749
+      },
+      "n": 51,
+      "lang_name": "Abaza",
+      "family": "Abkhaz-Adyge"
+    },
+    "abkh1244": {
+      "scores": {
+        "word_acc": 9.8361,
+        "morpheme_acc": 12.3457,
+        "stem_f1": 13.6986,
+        "gram_f1": 17.1946,
+        "morpheme_er": 0.8452,
+        "chrf++": 12.8626
+      },
+      "n": 24,
+      "lang_name": "Abkhaz",
+      "family": "Abkhaz-Adyge"
+    },
+    "abui1241": {
+      "scores": {
+        "word_acc": 6.2176,
+        "morpheme_acc": 9.5057,
+        "stem_f1": 11.245,
+        "gram_f1": 30.3393,
+        "morpheme_er": 0.8807,
+        "chrf++": 6.8537
+      },
+      "n": 42,
+      "lang_name": "Abui",
+      "family": "Timor-Alor-Pantar"
+    },
+    "achi1257": {
+      "scores": {
+        "word_acc": 12.2449,
+        "morpheme_acc": 14.2857,
+        "stem_f1": 12.1739,
+        "gram_f1": 45.977,
+        "morpheme_er": 0.6917,
+        "chrf++": 6.6842
+      },
+      "n": 10,
+      "lang_name": "Acehnese",
+      "family": "Austronesian"
+    },
+    "afri1274": {
+      "scores": {
+        "word_acc": 26.2933,
+        "morpheme_acc": 23.537,
+        "stem_f1": 28.1578,
+        "gram_f1": 68.8092,
+        "morpheme_er": 0.648,
+        "chrf++": 36.186
+      },
+      "n": 325,
+      "lang_name": "Afrikaans",
+      "family": "Indo-European"
+    },
+    "agut1237": {
+      "scores": {
+        "word_acc": 22.0339,
+        "morpheme_acc": 24.2424,
+        "stem_f1": 26.087,
+        "gram_f1": 55.7377,
+        "morpheme_er": 0.727,
+        "chrf++": 34.4101
+      },
+      "n": 12,
+      "lang_name": "Agutaynen",
+      "family": "Austronesian"
+    },
+    "aika1237": {
+      "scores": {
+        "word_acc": 0.9524,
+        "morpheme_acc": 4.7292,
+        "stem_f1": 6.2447,
+        "gram_f1": 7.0297,
+        "morpheme_er": 0.9353,
+        "chrf++": 9.1636
+      },
+      "n": 138,
+      "lang_name": "Aikanã",
+      "family": "aika"
+    },
+    "aime1238": {
+      "scores": {
+        "word_acc": 3.6585,
+        "morpheme_acc": 7.3171,
+        "stem_f1": 11.215,
+        "gram_f1": 23.2143,
+        "morpheme_er": 0.901,
+        "chrf++": 10.4543
+      },
+      "n": 23,
+      "lang_name": "Aimele",
+      "family": "Bosavi"
+    },
+    "ainu1240": {
+      "scores": {
+        "word_acc": 3.3589,
+        "morpheme_acc": 4.0344,
+        "stem_f1": 3.0185,
+        "gram_f1": 27.0842,
+        "morpheme_er": 0.9339,
+        "chrf++": 5.9505
+      },
+      "n": 2000,
+      "lang_name": "Hokkaido Ainu",
+      "family": "Ainu"
+    },
+    "ainu1252": {
+      "scores": {
+        "word_acc": 6.0606,
+        "morpheme_acc": 5.7692,
+        "stem_f1": 8.0,
+        "gram_f1": 19.7531,
+        "morpheme_er": 0.9324,
+        "chrf++": 10.4722
+      },
+      "n": 10,
+      "lang_name": "Ainu",
+      "family": "ainu"
+    },
+    "akan1250": {
+      "scores": {
+        "word_acc": 17.8486,
+        "morpheme_acc": 15.2375,
+        "stem_f1": 22.5548,
+        "gram_f1": 30.9061,
+        "morpheme_er": 0.7186,
+        "chrf++": 21.0747
+      },
+      "n": 227,
+      "lang_name": "Akan",
+      "family": "Atlantic-Congo"
+    },
+    "alam1246": {
+      "scores": {
+        "word_acc": 4.1667,
+        "morpheme_acc": 14.6154,
+        "stem_f1": 14.7368,
+        "gram_f1": 22.9665,
+        "morpheme_er": 0.8021,
+        "chrf++": 13.0534
+      },
+      "n": 18,
+      "lang_name": "Alamblak",
+      "family": "Sepik"
+    },
+    "amar1273": {
+      "scores": {
+        "word_acc": 8.4656,
+        "morpheme_acc": 6.3604,
+        "stem_f1": 6.8966,
+        "gram_f1": 14.664,
+        "morpheme_er": 0.8705,
+        "chrf++": 11.8475
+      },
+      "n": 45,
+      "lang_name": "Amarasi",
+      "family": "Austronesian"
+    },
+    "amel1241": {
+      "scores": {
+        "word_acc": 6.5891,
+        "morpheme_acc": 9.4505,
+        "stem_f1": 10.2964,
+        "gram_f1": 23.2633,
+        "morpheme_er": 0.8693,
+        "chrf++": 6.4679
+      },
+      "n": 54,
+      "lang_name": "Amele",
+      "family": "Nuclear Trans New Guinea"
+    },
+    "amha1245": {
+      "scores": {
+        "word_acc": 6.25,
+        "morpheme_acc": 11.4458,
+        "stem_f1": 14.9068,
+        "gram_f1": 20.9738,
+        "morpheme_er": 0.8236,
+        "chrf++": 18.7181
+      },
+      "n": 28,
+      "lang_name": "Amharic",
+      "family": "Afro-Asiatic"
+    },
+    "anci1242": {
+      "scores": {
+        "word_acc": 9.4891,
+        "morpheme_acc": 9.5238,
+        "stem_f1": 9.4017,
+        "gram_f1": 78.5714,
+        "morpheme_er": 0.8227,
+        "chrf++": 24.4739
+      },
+      "n": 31,
+      "lang_name": "Ionic-Attic Ancient Greek",
+      "family": "Indo-European"
+    },
+    "apah1238": {
+      "scores": {
+        "word_acc": 10.9029,
+        "morpheme_acc": 10.7835,
+        "stem_f1": 15.2047,
+        "gram_f1": 32.6107,
+        "morpheme_er": 0.8162,
+        "chrf++": 18.0169
+      },
+      "n": 487,
+      "lang_name": "Apahapsili",
+      "family": "Nuclear Trans New Guinea"
+    },
+    "arab1395": {
+      "scores": {
+        "word_acc": 1.7931,
+        "morpheme_acc": 4.2553,
+        "stem_f1": 5.5158,
+        "gram_f1": 11.0887,
+        "morpheme_er": 0.9284,
+        "chrf++": 6.3558
+      },
+      "n": 148,
+      "lang_name": "Arabic",
+      "family": "Afro-Asiatic"
+    },
+    "arap1274": {
+      "scores": {
+        "word_acc": 4.2454,
+        "morpheme_acc": 4.7899,
+        "stem_f1": 5.7535,
+        "gram_f1": 16.1235,
+        "morpheme_er": 0.9518,
+        "chrf++": 4.7972
+      },
+      "n": 2000,
+      "lang_name": "Arapaho",
+      "family": "Algic"
+    },
+    "arta1239": {
+      "scores": {
+        "word_acc": 12.0092,
+        "morpheme_acc": 9.761,
+        "stem_f1": 10.084,
+        "gram_f1": 40.0394,
+        "morpheme_er": 0.8167,
+        "chrf++": 6.9997
+      },
+      "n": 106,
+      "lang_name": "Arta",
+      "family": "Austronesian"
+    },
+    "atay1247": {
+      "scores": {
+        "word_acc": 13.4868,
+        "morpheme_acc": 11.6625,
+        "stem_f1": 12.3577,
+        "gram_f1": 39.0057,
+        "morpheme_er": 0.7496,
+        "chrf++": 25.4798
+      },
+      "n": 56,
+      "lang_name": "Atayal",
+      "family": "Austronesian"
+    },
+    "atin1240": {
+      "scores": {
+        "word_acc": 11.2821,
+        "morpheme_acc": 15.0376,
+        "stem_f1": 25.0,
+        "gram_f1": 20.7381,
+        "morpheme_er": 0.6288,
+        "chrf++": 25.0277
+      },
+      "n": 60,
+      "lang_name": "Atina-Pazar",
+      "family": "Kartvelian"
+    },
+    "avar1256": {
+      "scores": {
+        "word_acc": 6.383,
+        "morpheme_acc": 12.0,
+        "stem_f1": 6.1538,
+        "gram_f1": 24.1135,
+        "morpheme_er": 0.8981,
+        "chrf++": 13.8903
+      },
+      "n": 13,
+      "lang_name": "Avar",
+      "family": "Nakh-Daghestanian"
+    },
+    "avat1244": {
+      "scores": {
+        "word_acc": 28.8401,
+        "morpheme_acc": 28.6316,
+        "stem_f1": 34.0528,
+        "gram_f1": 39.6728,
+        "morpheme_er": 0.5576,
+        "chrf++": 46.5341
+      },
+      "n": 53,
+      "lang_name": "Avatime",
+      "family": "Atlantic-Congo"
+    },
+    "bagi1246": {
+      "scores": {
+        "word_acc": 32.3529,
+        "morpheme_acc": 32.9412,
+        "stem_f1": 35.1145,
+        "gram_f1": 55.1181,
+        "morpheme_er": 0.5383,
+        "chrf++": 43.6409
+      },
+      "n": 10,
+      "lang_name": "Bagirmi",
+      "family": "Central Sudanic"
+    },
+    "baha1260": {
+      "scores": {
+        "word_acc": 25.9794,
+        "morpheme_acc": 17.963,
+        "stem_f1": 20.679,
+        "gram_f1": 49.4058,
+        "morpheme_er": 0.6705,
+        "chrf++": 20.3208
+      },
+      "n": 68,
+      "lang_name": "Bahamas Creole English",
+      "family": "Indo-European"
+    },
+    "bali1278": {
+      "scores": {
+        "word_acc": 7.7273,
+        "morpheme_acc": 4.5956,
+        "stem_f1": 5.6497,
+        "gram_f1": 44.4976,
+        "morpheme_er": 0.9079,
+        "chrf++": 5.5283
+      },
+      "n": 84,
+      "lang_name": "Balinese",
+      "family": "Austronesian"
+    },
+    "balk1252": {
+      "scores": {
+        "word_acc": 3.7529,
+        "morpheme_acc": 3.7412,
+        "stem_f1": 5.7276,
+        "gram_f1": 63.2657,
+        "morpheme_er": 0.9226,
+        "chrf++": 8.894
+      },
+      "n": 264,
+      "lang_name": "Balkan Romani",
+      "family": "Indo-European"
+    },
+    "bamb1262": {
+      "scores": {
+        "word_acc": 2.8369,
+        "morpheme_acc": 6.9048,
+        "stem_f1": 11.7647,
+        "gram_f1": 7.3718,
+        "morpheme_er": 0.7315,
+        "chrf++": 19.4063
+      },
+      "n": 65,
+      "lang_name": "Bambassi",
+      "family": "Blue Nile Mao"
+    },
+    "bang1341": {
+      "scores": {
+        "word_acc": 19.2308,
+        "morpheme_acc": 17.4603,
+        "stem_f1": 18.8119,
+        "gram_f1": 38.6905,
+        "morpheme_er": 0.5479,
+        "chrf++": 33.8411
+      },
+      "n": 18,
+      "lang_name": "Bangla",
+      "family": "Atlantic-Congo"
+    },
+    "barg1250": {
+      "scores": {
+        "word_acc": 14.3541,
+        "morpheme_acc": 15.2738,
+        "stem_f1": 16.7488,
+        "gram_f1": 24.6127,
+        "morpheme_er": 0.7265,
+        "chrf++": 25.6939
+      },
+      "n": 55,
+      "lang_name": "Barguzin",
+      "family": "Mongolic-Khitan"
+    },
+    "basq1248": {
+      "scores": {
+        "word_acc": 5.0109,
+        "morpheme_acc": 4.4912,
+        "stem_f1": 6.8878,
+        "gram_f1": 27.6975,
+        "morpheme_er": 0.8843,
+        "chrf++": 16.733
+      },
+      "n": 194,
+      "lang_name": "Basque",
+      "family": "basq"
+    },
+    "bata1298": {
+      "scores": {
+        "word_acc": 34.1176,
+        "morpheme_acc": 32.381,
+        "stem_f1": 33.6842,
+        "gram_f1": 42.0091,
+        "morpheme_er": 0.5847,
+        "chrf++": 33.048
+      },
+      "n": 18,
+      "lang_name": "Batad Ifugao",
+      "family": "Austronesian"
+    },
+    "bava1246": {
+      "scores": {
+        "word_acc": 33.3333,
+        "morpheme_acc": 23.8281,
+        "stem_f1": 26.9231,
+        "gram_f1": 43.8287,
+        "morpheme_er": 0.5443,
+        "chrf++": 48.1113
+      },
+      "n": 36,
+      "lang_name": "Bavarian",
+      "family": "Indo-European"
+    },
+    "beja1238": {
+      "scores": {
+        "word_acc": 9.97,
+        "morpheme_acc": 8.1094,
+        "stem_f1": 10.6435,
+        "gram_f1": 20.6358,
+        "morpheme_er": 0.8743,
+        "chrf++": 12.8025
+      },
+      "n": 1270,
+      "lang_name": "Beja",
+      "family": "Afro-Asiatic"
+    },
+    "belh1239": {
+      "scores": {
+        "word_acc": 5.3191,
+        "morpheme_acc": 6.75,
+        "stem_f1": 9.8039,
+        "gram_f1": 13.1934,
+        "morpheme_er": 0.8663,
+        "chrf++": 18.627
+      },
+      "n": 64,
+      "lang_name": "Belhariya",
+      "family": "Sino-Tibetan"
+    },
+    "beng1280": {
+      "scores": {
+        "word_acc": 12.7796,
+        "morpheme_acc": 12.5,
+        "stem_f1": 15.9468,
+        "gram_f1": 39.6491,
+        "morpheme_er": 0.7599,
+        "chrf++": 27.6723
+      },
+      "n": 71,
+      "lang_name": "Bengali",
+      "family": "Indo-European"
+    },
+    "berb1259": {
+      "scores": {
+        "word_acc": 14.1401,
+        "morpheme_acc": 15.34,
+        "stem_f1": 14.9357,
+        "gram_f1": 40.3581,
+        "morpheme_er": 0.7554,
+        "chrf++": 19.752
+      },
+      "n": 221,
+      "lang_name": "Berbice Creole Dutch",
+      "family": "Indo-European"
+    },
+    "bini1246": {
+      "scores": {
+        "word_acc": 41.0623,
+        "morpheme_acc": 38.9699,
+        "stem_f1": 45.5076,
+        "gram_f1": 78.233,
+        "morpheme_er": 0.4577,
+        "chrf++": 51.9439
+      },
+      "n": 195,
+      "lang_name": "Bini",
+      "family": "Atlantic-Congo"
+    },
+    "bora1263": {
+      "scores": {
+        "word_acc": 1.4446,
+        "morpheme_acc": 3.2371,
+        "stem_f1": 4.0627,
+        "gram_f1": 13.0889,
+        "morpheme_er": 0.9754,
+        "chrf++": 4.4927
+      },
+      "n": 443,
+      "lang_name": "Bora",
+      "family": "Boran"
+    },
+    "bret1244": {
+      "scores": {
+        "word_acc": 25.0,
+        "morpheme_acc": 24.4186,
+        "stem_f1": 27.451,
+        "gram_f1": 88.0,
+        "morpheme_er": 0.6019,
+        "chrf++": 49.7542
+      },
+      "n": 13,
+      "lang_name": "Breton",
+      "family": "Indo-European"
+    },
+    "buku1249": {
+      "scores": {
+        "word_acc": 4.3478,
+        "morpheme_acc": 13.8638,
+        "stem_f1": 14.7803,
+        "gram_f1": 17.5616,
+        "morpheme_er": 0.8396,
+        "chrf++": 11.6336
+      },
+      "n": 114,
+      "lang_name": "Bukusu",
+      "family": "Atlantic-Congo"
+    },
+    "bulg1262": {
+      "scores": {
+        "word_acc": 24.0602,
+        "morpheme_acc": 24.8588,
+        "stem_f1": 31.0204,
+        "gram_f1": 48.7085,
+        "morpheme_er": 0.6108,
+        "chrf++": 32.9082
+      },
+      "n": 27,
+      "lang_name": "Bulgarian",
+      "family": "Indo-European"
+    },
+    "buli1254": {
+      "scores": {
+        "word_acc": 25.6098,
+        "morpheme_acc": 24.735,
+        "stem_f1": 26.9592,
+        "gram_f1": 51.5789,
+        "morpheme_er": 0.6208,
+        "chrf++": 41.1253
+      },
+      "n": 40,
+      "lang_name": "Buli (Ghana)",
+      "family": "Atlantic-Congo"
+    },
+    "capp1239": {
+      "scores": {
+        "word_acc": 12.2222,
+        "morpheme_acc": 15.4839,
+        "stem_f1": 11.9403,
+        "gram_f1": 21.978,
+        "morpheme_er": 0.695,
+        "chrf++": 25.0958
+      },
+      "n": 40,
+      "lang_name": "Cappadocian Greek",
+      "family": "Indo-European"
+    },
+    "cayu1261": {
+      "scores": {
+        "word_acc": 0.6005,
+        "morpheme_acc": 8.2031,
+        "stem_f1": 9.6706,
+        "gram_f1": 9.4942,
+        "morpheme_er": 0.8463,
+        "chrf++": 11.9705
+      },
+      "n": 2000,
+      "lang_name": "Cayuga",
+      "family": "Iroquoian"
+    },
+    "cebu1242": {
+      "scores": {
+        "word_acc": 37.7778,
+        "morpheme_acc": 42.3077,
+        "stem_f1": 54.1667,
+        "gram_f1": 59.6491,
+        "morpheme_er": 0.4894,
+        "chrf++": 46.7707
+      },
+      "n": 11,
+      "lang_name": "Cebuano",
+      "family": "Austronesian"
+    },
+    "cent1812": {
+      "scores": {
+        "word_acc": 16.25,
+        "morpheme_acc": 28.6713,
+        "stem_f1": 42.1875,
+        "gram_f1": 29.1845,
+        "morpheme_er": 0.6096,
+        "chrf++": 24.167
+      },
+      "n": 33,
+      "lang_name": "Central Veps",
+      "family": "Uralic"
+    },
+    "cent2127": {
+      "scores": {
+        "word_acc": 5.814,
+        "morpheme_acc": 13.7363,
+        "stem_f1": 22.5989,
+        "gram_f1": 22.1402,
+        "morpheme_er": 0.8117,
+        "chrf++": 34.6756
+      },
+      "n": 28,
+      "lang_name": "Central Alaskan Yupik",
+      "family": "Eskimo-Aleut"
+    },
+    "chad1249": {
+      "scores": {
+        "word_acc": 10.6122,
+        "morpheme_acc": 13.5922,
+        "stem_f1": 18.0556,
+        "gram_f1": 25.4848,
+        "morpheme_er": 0.4209,
+        "chrf++": 20.4296
+      },
+      "n": 11,
+      "lang_name": "Chadian Arabic",
+      "family": "Afro-Asiatic"
+    },
+    "cham1312": {
+      "scores": {
+        "word_acc": 10.9827,
+        "morpheme_acc": 9.7444,
+        "stem_f1": 13.3891,
+        "gram_f1": 32.7666,
+        "morpheme_er": 0.8033,
+        "chrf++": 17.7631
+      },
+      "n": 88,
+      "lang_name": "Chamorro",
+      "family": "Austronesian"
+    },
+    "chav1241": {
+      "scores": {
+        "word_acc": 9.4891,
+        "morpheme_acc": 11.2224,
+        "stem_f1": 12.4314,
+        "gram_f1": 35.3183,
+        "morpheme_er": 0.7541,
+        "chrf++": 18.7067
+      },
+      "n": 80,
+      "lang_name": "Chavacano",
+      "family": "Indo-European"
+    },
+    "chhi1245": {
+      "scores": {
+        "word_acc": 21.9512,
+        "morpheme_acc": 26.5823,
+        "stem_f1": 33.3333,
+        "gram_f1": 37.9562,
+        "morpheme_er": 0.6812,
+        "chrf++": 39.4686
+      },
+      "n": 10,
+      "lang_name": "Chintang",
+      "family": "Sino-Tibetan"
+    },
+    "chic1270": {
+      "scores": {
+        "word_acc": 15.3846,
+        "morpheme_acc": 31.4815,
+        "stem_f1": 35.1351,
+        "gram_f1": 50.9091,
+        "morpheme_er": 0.6356,
+        "chrf++": 32.0572
+      },
+      "n": 11,
+      "lang_name": "Chickasaw",
+      "family": "Muskogean"
+    },
+    "choc1276": {
+      "scores": {
+        "word_acc": 16.0305,
+        "morpheme_acc": 19.1235,
+        "stem_f1": 26.0586,
+        "gram_f1": 26.7081,
+        "morpheme_er": 0.7573,
+        "chrf++": 18.3626
+      },
+      "n": 39,
+      "lang_name": "Choctaw",
+      "family": "Muskogean"
+    },
+    "chol1282": {
+      "scores": {
+        "word_acc": 37.5,
+        "morpheme_acc": 39.576,
+        "stem_f1": 43.9216,
+        "gram_f1": 50.0,
+        "morpheme_er": 0.5464,
+        "chrf++": 32.1408
+      },
+      "n": 56,
+      "lang_name": "Chol",
+      "family": "Mayan"
+    },
+    "chuk1273": {
+      "scores": {
+        "word_acc": 4.4444,
+        "morpheme_acc": 11.1922,
+        "stem_f1": 18.4615,
+        "gram_f1": 14.5867,
+        "morpheme_er": 0.8494,
+        "chrf++": 10.5763
+      },
+      "n": 69,
+      "lang_name": "Chukchi",
+      "family": "Chukotko-Kamchatkan"
+    },
+    "copt1239": {
+      "scores": {
+        "word_acc": 0.0,
+        "morpheme_acc": 10.0467,
+        "stem_f1": 11.5854,
+        "gram_f1": 11.236,
+        "morpheme_er": 0.8201,
+        "chrf++": 16.1646
+      },
+      "n": 53,
+      "lang_name": "Coptic",
+      "family": "Afro-Asiatic"
+    },
+    "crow1244": {
+      "scores": {
+        "word_acc": 0.0,
+        "morpheme_acc": 0.0,
+        "stem_f1": 0,
+        "gram_f1": 2.439,
+        "morpheme_er": 0.9726,
+        "chrf++": 3.2503
+      },
+      "n": 11,
+      "lang_name": "Crow",
+      "family": "Siouan"
+    },
+    "cupe1243": {
+      "scores": {},
+      "n": 11,
+      "lang_name": "Cupeño",
+      "family": "Uto-Aztecan"
+    },
+    "cusc1236": {
+      "scores": {
+        "word_acc": 6.4083,
+        "morpheme_acc": 13.2231,
+        "stem_f1": 14.2232,
+        "gram_f1": 27.7445,
+        "morpheme_er": 0.7867,
+        "chrf++": 15.7628
+      },
+      "n": 180,
+      "lang_name": "Cusco Quechua",
+      "family": "Quechuan"
+    },
+    "czec1258": {
+      "scores": {
+        "word_acc": 10.5381,
+        "morpheme_acc": 8.7912,
+        "stem_f1": 10.3929,
+        "gram_f1": 51.5837,
+        "morpheme_er": 0.8619,
+        "chrf++": 18.4476
+      },
+      "n": 92,
+      "lang_name": "Czech",
+      "family": "Indo-European"
+    },
+    "daka1243": {
+      "scores": {
+        "word_acc": 13.75,
+        "morpheme_acc": 16.9279,
+        "stem_f1": 18.8482,
+        "gram_f1": 54.7297,
+        "morpheme_er": 0.7735,
+        "chrf++": 32.9268
+      },
+      "n": 70,
+      "lang_name": "Dakaka",
+      "family": "Austronesian"
+    },
+    "dama1278": {
+      "scores": {
+        "word_acc": 12.1849,
+        "morpheme_acc": 11.3636,
+        "stem_f1": 10.9489,
+        "gram_f1": 41.5435,
+        "morpheme_er": 0.7542,
+        "chrf++": 18.4097
+      },
+      "n": 77,
+      "lang_name": "Daman-Diu Portuguese",
+      "family": "Indo-European"
+    },
+    "dani1285": {
+      "scores": {
+        "word_acc": 45.1288,
+        "morpheme_acc": 44.5664,
+        "stem_f1": 48.2581,
+        "gram_f1": 85.0433,
+        "morpheme_er": 0.5213,
+        "chrf++": 48.0197
+      },
+      "n": 150,
+      "lang_name": "Danish",
+      "family": "Indo-European"
+    },
+    "dann1241": {
+      "scores": {
+        "word_acc": 7.8125,
+        "morpheme_acc": 5.9603,
+        "stem_f1": 9.396,
+        "gram_f1": 26.3666,
+        "morpheme_er": 0.8567,
+        "chrf++": 12.0554
+      },
+      "n": 20,
+      "lang_name": "Dan",
+      "family": "Mande"
+    },
+    "darg1241": {
+      "scores": {
+        "word_acc": 2.5169,
+        "morpheme_acc": 5.4972,
+        "stem_f1": 6.8778,
+        "gram_f1": 14.4177,
+        "morpheme_er": 0.9318,
+        "chrf++": 14.6454
+      },
+      "n": 531,
+      "lang_name": "North-Central Dargwa",
+      "family": "Nakh-Daghestanian"
+    },
+    "dido1241": {
+      "scores": {
+        "word_acc": 1.1419,
+        "morpheme_acc": 2.4482,
+        "stem_f1": 3.9762,
+        "gram_f1": 12.7348,
+        "morpheme_er": 0.9303,
+        "chrf++": 11.5434
+      },
+      "n": 2000,
+      "lang_name": "Tsez",
+      "family": "Nakh-Daghestanian"
+    },
+    "dier1241": {
+      "scores": {
+        "word_acc": 14.4144,
+        "morpheme_acc": 18.3784,
+        "stem_f1": 25.4902,
+        "gram_f1": 35.4167,
+        "morpheme_er": 0.7558,
+        "chrf++": 18.5061
+      },
+      "n": 29,
+      "lang_name": "Dieri",
+      "family": "Pama-Nyungan"
+    },
+    "dink1262": {
+      "scores": {
+        "word_acc": 40.0,
+        "morpheme_acc": 44.586,
+        "stem_f1": 41.7722,
+        "gram_f1": 67.1642,
+        "morpheme_er": 0.5621,
+        "chrf++": 52.3187
+      },
+      "n": 44,
+      "lang_name": "Dinka",
+      "family": "Nilotic"
+    },
+    "djin1251": {
+      "scores": {
+        "word_acc": 1.0724,
+        "morpheme_acc": 3.9216,
+        "stem_f1": 4.1257,
+        "gram_f1": 13.1301,
+        "morpheme_er": 0.9435,
+        "chrf++": 4.4627
+      },
+      "n": 100,
+      "lang_name": "Jingulu",
+      "family": "Mirndi"
+    },
+    "dogr1252": {
+      "scores": {
+        "word_acc": 11.828,
+        "morpheme_acc": 12.9252,
+        "stem_f1": 13.986,
+        "gram_f1": 28.3333,
+        "morpheme_er": 0.8638,
+        "chrf++": 19.0663
+      },
+      "n": 29,
+      "lang_name": "Dogrib",
+      "family": "Athabaskan-Eyak-Tlingit"
+    },
+    "dolg1241": {
+      "scores": {
+        "word_acc": 0.8326,
+        "morpheme_acc": 2.9045,
+        "stem_f1": 4.0299,
+        "gram_f1": 13.6771,
+        "morpheme_er": 0.9586,
+        "chrf++": 13.1972
+      },
+      "n": 2000,
+      "lang_name": "Dolgan",
+      "family": "Turkic"
+    },
+    "drun1238": {
+      "scores": {
+        "word_acc": 37.0166,
+        "morpheme_acc": 39.2308,
+        "stem_f1": 49.3827,
+        "gram_f1": 48.2574,
+        "morpheme_er": 0.5191,
+        "chrf++": 41.0107
+      },
+      "n": 53,
+      "lang_name": "Drung",
+      "family": "Sino-Tibetan"
+    },
+    "dutc1256": {
+      "scores": {
+        "word_acc": 30.9808,
+        "morpheme_acc": 29.9063,
+        "stem_f1": 30.6747,
+        "gram_f1": 88.0593,
+        "morpheme_er": 0.6078,
+        "chrf++": 50.2828
+      },
+      "n": 664,
+      "lang_name": "Dutch",
+      "family": "Indo-European"
+    },
+    "east1436": {
+      "scores": {
+        "word_acc": 18.0328,
+        "morpheme_acc": 13.0,
+        "stem_f1": 14.2857,
+        "gram_f1": 25.3012,
+        "morpheme_er": 0.727,
+        "chrf++": 21.9628
+      },
+      "n": 13,
+      "lang_name": "Eastern Pahari",
+      "family": "Indo-European"
+    },
+    "east2295": {
+      "scores": {
+        "word_acc": 29.7101,
+        "morpheme_acc": 28.777,
+        "stem_f1": 27.2374,
+        "gram_f1": 86.0465,
+        "morpheme_er": 0.513,
+        "chrf++": 52.4433
+      },
+      "n": 15,
+      "lang_name": "Eastern Yiddish",
+      "family": "Indo-European"
+    },
+    "east2379": {
+      "scores": {
+        "word_acc": 23.6842,
+        "morpheme_acc": 33.3333,
+        "stem_f1": 38.806,
+        "gram_f1": 50.9091,
+        "morpheme_er": 0.6387,
+        "chrf++": 19.2211
+      },
+      "n": 10,
+      "lang_name": "Eastern Arrernte",
+      "family": "Pama-Nyungan"
+    },
+    "east2534": {
+      "scores": {
+        "word_acc": 4.9281,
+        "morpheme_acc": 8.5759,
+        "stem_f1": 9.2003,
+        "gram_f1": 18.0723,
+        "morpheme_er": 0.8733,
+        "chrf++": 9.2879
+      },
+      "n": 178,
+      "lang_name": "Eastern Canadian Inuktitut",
+      "family": "Eskimo-Aleut"
+    },
+    "east2542": {
+      "scores": {
+        "word_acc": 5.1282,
+        "morpheme_acc": 8.0,
+        "stem_f1": 6.25,
+        "gram_f1": 10.3448,
+        "morpheme_er": 0.8516,
+        "chrf++": 10.4098
+      },
+      "n": 13,
+      "lang_name": "Eastern Ojibwa",
+      "family": "Algic"
+    },
+    "east2652": {
+      "scores": {
+        "word_acc": 5.7971,
+        "morpheme_acc": 14.9533,
+        "stem_f1": 16.6667,
+        "gram_f1": 25.3165,
+        "morpheme_er": 0.8321,
+        "chrf++": 24.8541
+      },
+      "n": 17,
+      "lang_name": "Eastern Oromo",
+      "family": "Afro-Asiatic"
+    },
+    "east2879": {
+      "scores": {
+        "word_acc": 2.2727,
+        "morpheme_acc": 13.1579,
+        "stem_f1": 25.0,
+        "gram_f1": 5.7692,
+        "morpheme_er": 0.7187,
+        "chrf++": 24.1045
+      },
+      "n": 16,
+      "lang_name": "East Mansi",
+      "family": "Uralic"
+    },
+    "egyp1253": {
+      "scores": {
+        "word_acc": 9.2593,
+        "morpheme_acc": 22.3684,
+        "stem_f1": 25.6881,
+        "gram_f1": 29.703,
+        "morpheme_er": 0.7136,
+        "chrf++": 21.6552
+      },
+      "n": 13,
+      "lang_name": "Egyptian Arabic",
+      "family": "Afro-Asiatic"
+    },
+    "erzy1239": {
+      "scores": {
+        "word_acc": 12.9693,
+        "morpheme_acc": 25.1309,
+        "stem_f1": 39.5303,
+        "gram_f1": 33.9912,
+        "morpheme_er": 0.7204,
+        "chrf++": 38.3503
+      },
+      "n": 107,
+      "lang_name": "Erzya",
+      "family": "Uralic"
+    },
+    "esto1258": {
+      "scores": {
+        "word_acc": 10.0402,
+        "morpheme_acc": 18.8776,
+        "stem_f1": 25.3886,
+        "gram_f1": 19.9678,
+        "morpheme_er": 0.7159,
+        "chrf++": 21.0789
+      },
+      "n": 76,
+      "lang_name": "Estonian",
+      "family": "Uralic"
+    },
+    "even1259": {
+      "scores": {
+        "word_acc": 2.5303,
+        "morpheme_acc": 5.1108,
+        "stem_f1": 6.5001,
+        "gram_f1": 12.9426,
+        "morpheme_er": 0.9135,
+        "chrf++": 20.3442
+      },
+      "n": 2000,
+      "lang_name": "Evenki",
+      "family": "Tungusic"
+    },
+    "ewee1241": {
+      "scores": {
+        "word_acc": 25.1724,
+        "morpheme_acc": 20.4918,
+        "stem_f1": 26.8398,
+        "gram_f1": 49.9205,
+        "morpheme_er": 0.6712,
+        "chrf++": 23.0758
+      },
+      "n": 61,
+      "lang_name": "Ewe",
+      "family": "Atlantic-Congo"
+    },
+    "fada1250": {
+      "scores": {
+        "word_acc": 8.0627,
+        "morpheme_acc": 13.2365,
+        "stem_f1": 14.9533,
+        "gram_f1": 20.6978,
+        "morpheme_er": 0.8183,
+        "chrf++": 13.3966
+      },
+      "n": 183,
+      "lang_name": "Annobonese",
+      "family": "Indo-European"
+    },
+    "fana1235": {
+      "scores": {
+        "word_acc": 28.86,
+        "morpheme_acc": 31.7647,
+        "stem_f1": 36.488,
+        "gram_f1": 50.3704,
+        "morpheme_er": 0.5253,
+        "chrf++": 36.475
+      },
+      "n": 126,
+      "lang_name": "Fanagalo",
+      "family": "Pidgin"
+    },
+    "faro1244": {
+      "scores": {
+        "word_acc": 16.8831,
+        "morpheme_acc": 16.8831,
+        "stem_f1": 18.705,
+        "gram_f1": 87.8049,
+        "morpheme_er": 0.6868,
+        "chrf++": 39.1718
+      },
+      "n": 11,
+      "lang_name": "Faroese",
+      "family": "Indo-European"
+    },
+    "fern1234": {
+      "scores": {
+        "word_acc": 11.2026,
+        "morpheme_acc": 9.564,
+        "stem_f1": 13.1772,
+        "gram_f1": 39.0398,
+        "morpheme_er": 0.8665,
+        "chrf++": 9.5571
+      },
+      "n": 90,
+      "lang_name": "Pichi",
+      "family": "Indo-European"
+    },
+    "fiji1243": {
+      "scores": {
+        "word_acc": 18.8406,
+        "morpheme_acc": 16.3424,
+        "stem_f1": 20.4255,
+        "gram_f1": 39.1225,
+        "morpheme_er": 0.64,
+        "chrf++": 26.6843
+      },
+      "n": 38,
+      "lang_name": "Fijian",
+      "family": "Austronesian"
+    },
+    "finn1318": {
+      "scores": {
+        "word_acc": 3.6409,
+        "morpheme_acc": 8.6454,
+        "stem_f1": 13.5517,
+        "gram_f1": 16.3212,
+        "morpheme_er": 0.8797,
+        "chrf++": 11.9969
+      },
+      "n": 833,
+      "lang_name": "Finnish",
+      "family": "Uralic"
+    },
+    "fonn1241": {
+      "scores": {
+        "word_acc": 44.2857,
+        "morpheme_acc": 45.3333,
+        "stem_f1": 50.0,
+        "gram_f1": 75.6098,
+        "morpheme_er": 0.5583,
+        "chrf++": 54.7888
+      },
+      "n": 12,
+      "lang_name": "Fon",
+      "family": "Atlantic-Congo"
+    },
+    "fore1265": {
+      "scores": {
+        "word_acc": 0.0,
+        "morpheme_acc": 4.661,
+        "stem_f1": 8.9286,
+        "gram_f1": 11.8694,
+        "morpheme_er": 0.9208,
+        "chrf++": 12.1171
+      },
+      "n": 39,
+      "lang_name": "Forest Enets",
+      "family": "Uralic"
+    },
+    "fwee1238": {
+      "scores": {
+        "word_acc": 0.6069,
+        "morpheme_acc": 5.0133,
+        "stem_f1": 6.3546,
+        "gram_f1": 6.4998,
+        "morpheme_er": 0.8778,
+        "chrf++": 6.0722
+      },
+      "n": 1127,
+      "lang_name": "Fwe",
+      "family": "Atlantic-Congo"
+    },
+    "gand1255": {
+      "scores": {
+        "word_acc": 12.1212,
+        "morpheme_acc": 13.5397,
+        "stem_f1": 14.8289,
+        "gram_f1": 22.3377,
+        "morpheme_er": 0.8223,
+        "chrf++": 21.2673
+      },
+      "n": 66,
+      "lang_name": "Ganda",
+      "family": "Atlantic-Congo"
+    },
+    "gitx1241": {
+      "scores": {
+        "word_acc": 2.8169,
+        "morpheme_acc": 5.3044,
+        "stem_f1": 4.2269,
+        "gram_f1": 13.8882,
+        "morpheme_er": 0.898,
+        "chrf++": 6.1717
+      },
+      "n": 113,
+      "lang_name": "Gitxsan",
+      "family": "Tsimshian"
+    },
+    "goro1270": {
+      "scores": {
+        "word_acc": 2.3966,
+        "morpheme_acc": 2.9636,
+        "stem_f1": 3.9472,
+        "gram_f1": 34.802,
+        "morpheme_er": 0.9462,
+        "chrf++": 8.0412
+      },
+      "n": 846,
+      "lang_name": "Gorowa",
+      "family": "Afro-Asiatic"
+    },
+    "gras1239": {
+      "scores": {
+        "word_acc": 1.5267,
+        "morpheme_acc": 7.9498,
+        "stem_f1": 13.2159,
+        "gram_f1": 15.5496,
+        "morpheme_er": 0.8968,
+        "chrf++": 14.9267
+      },
+      "n": 38,
+      "lang_name": "Grassland Mari",
+      "family": "Uralic"
+    },
+    "gree1276": {
+      "scores": {
+        "word_acc": 7.722,
+        "morpheme_acc": 10.2302,
+        "stem_f1": 11.9469,
+        "gram_f1": 29.4017,
+        "morpheme_er": 0.8178,
+        "chrf++": 20.9355
+      },
+      "n": 76,
+      "lang_name": "Greek",
+      "family": "Indo-European"
+    },
+    "guad1242": {
+      "scores": {
+        "word_acc": 39.5745,
+        "morpheme_acc": 41.1277,
+        "stem_f1": 46.3333,
+        "gram_f1": 57.6577,
+        "morpheme_er": 0.4768,
+        "chrf++": 51.8904
+      },
+      "n": 112,
+      "lang_name": "Guadeloupe-Martinique Creole French",
+      "family": "Indo-European"
+    },
+    "guan1269": {
+      "scores": {
+        "word_acc": 0.0,
+        "morpheme_acc": 2.7178,
+        "stem_f1": 2.5591,
+        "gram_f1": 4.8853,
+        "morpheme_er": 0.9533,
+        "chrf++": 2.9374
+      },
+      "n": 130,
+      "lang_name": "Kotiria",
+      "family": "Tucanoan"
+    },
+    "guia1246": {
+      "scores": {
+        "word_acc": 29.4671,
+        "morpheme_acc": 32.7366,
+        "stem_f1": 36.4017,
+        "gram_f1": 55.6522,
+        "morpheme_er": 0.556,
+        "chrf++": 31.1512
+      },
+      "n": 50,
+      "lang_name": "Guianese Creole French",
+      "family": "Indo-European"
+    },
+    "guil1236": {
+      "scores": {
+        "word_acc": 32.2034,
+        "morpheme_acc": 28.3784,
+        "stem_f1": 31.1881,
+        "gram_f1": 61.4786,
+        "morpheme_er": 0.4948,
+        "chrf++": 57.5763
+      },
+      "n": 38,
+      "lang_name": "Güilá Zapotec",
+      "family": "Otomanguean"
+    },
+    "gunw1252": {
+      "scores": {
+        "word_acc": 0.0,
+        "morpheme_acc": 3.4483,
+        "stem_f1": 5.1282,
+        "gram_f1": 3.8462,
+        "morpheme_er": 0.8299,
+        "chrf++": 13.6364
+      },
+      "n": 12,
+      "lang_name": "Bininj Kun-Wok",
+      "family": "Gunwinyguan"
+    },
+    "guri1247": {
+      "scores": {
+        "word_acc": 5.0633,
+        "morpheme_acc": 7.0796,
+        "stem_f1": 8.0645,
+        "gram_f1": 27.8607,
+        "morpheme_er": 0.8237,
+        "chrf++": 11.7066
+      },
+      "n": 19,
+      "lang_name": "Gurindji",
+      "family": "Pama-Nyungan"
+    },
+    "guri1249": {
+      "scores": {
+        "word_acc": 15.0367,
+        "morpheme_acc": 17.0193,
+        "stem_f1": 20.4567,
+        "gram_f1": 34.3724,
+        "morpheme_er": 0.803,
+        "chrf++": 22.3697
+      },
+      "n": 256,
+      "lang_name": "Gurindji Kriol",
+      "family": "Mixed Language"
+    },
+    "gyel1242": {
+      "scores": {
+        "word_acc": 3.6544,
+        "morpheme_acc": 4.0265,
+        "stem_f1": 5.1594,
+        "gram_f1": 26.4798,
+        "morpheme_er": 0.9152,
+        "chrf++": 8.9016
+      },
+      "n": 1016,
+      "lang_name": "Gyele",
+      "family": "Atlantic-Congo"
+    },
+    "hait1244": {
+      "scores": {
+        "word_acc": 24.5211,
+        "morpheme_acc": 24.2958,
+        "stem_f1": 30.3483,
+        "gram_f1": 63.4051,
+        "morpheme_er": 0.6133,
+        "chrf++": 18.5161
+      },
+      "n": 46,
+      "lang_name": "Haitian",
+      "family": "Indo-European"
+    },
+    "haka1240": {
+      "scores": {
+        "word_acc": 17.6471,
+        "morpheme_acc": 14.8148,
+        "stem_f1": 14.6789,
+        "gram_f1": 47.8261,
+        "morpheme_er": 0.8463,
+        "chrf++": 7.8501
+      },
+      "n": 20,
+      "lang_name": "Haka Chin",
+      "family": "Sino-Tibetan"
+    },
+    "halh1238": {
+      "scores": {
+        "word_acc": 13.7004,
+        "morpheme_acc": 11.0368,
+        "stem_f1": 14.6259,
+        "gram_f1": 29.7713,
+        "morpheme_er": 0.6932,
+        "chrf++": 31.3439
+      },
+      "n": 116,
+      "lang_name": "Halh Mongolian",
+      "family": "Mongolic-Khitan"
+    },
+    "halk1245": {
+      "scores": {
+        "word_acc": 31.068,
+        "morpheme_acc": 26.5823,
+        "stem_f1": 30.4878,
+        "gram_f1": 43.1655,
+        "morpheme_er": 0.6543,
+        "chrf++": 41.809
+      },
+      "n": 22,
+      "lang_name": "Halkomelem",
+      "family": "Salishan"
+    },
+    "haus1257": {
+      "scores": {
+        "word_acc": 18.8475,
+        "morpheme_acc": 18.5748,
+        "stem_f1": 25.4355,
+        "gram_f1": 63.806,
+        "morpheme_er": 0.7415,
+        "chrf++": 29.6556
+      },
+      "n": 182,
+      "lang_name": "Hausa",
+      "family": "Afro-Asiatic"
+    },
+    "hawa1247": {
+      "scores": {
+        "word_acc": 5.1471,
+        "morpheme_acc": 1.9231,
+        "stem_f1": 1.0256,
+        "gram_f1": 29.4618,
+        "morpheme_er": 0.786,
+        "chrf++": 19.4265
+      },
+      "n": 13,
+      "lang_name": "Hawai'i Creole English",
+      "family": "Indo-European"
+    },
+    "hebr1245": {
+      "scores": {
+        "word_acc": 9.9747,
+        "morpheme_acc": 8.3975,
+        "stem_f1": 10.3799,
+        "gram_f1": 44.7985,
+        "morpheme_er": 0.7439,
+        "chrf++": 30.4916
+      },
+      "n": 403,
+      "lang_name": "Modern Hebrew",
+      "family": "Afro-Asiatic"
+    },
+    "hehe1240": {
+      "scores": {
+        "word_acc": 17.8862,
+        "morpheme_acc": 23.6923,
+        "stem_f1": 26.4822,
+        "gram_f1": 37.9182,
+        "morpheme_er": 0.7313,
+        "chrf++": 17.1976
+      },
+      "n": 34,
+      "lang_name": "Hehe",
+      "family": "Atlantic-Congo"
+    },
+    "hida1246": {
+      "scores": {
+        "word_acc": 7.8947,
+        "morpheme_acc": 11.236,
+        "stem_f1": 23.1884,
+        "gram_f1": 14.0845,
+        "morpheme_er": 0.7327,
+        "chrf++": 23.5184
+      },
+      "n": 10,
+      "lang_name": "Hidatsa",
+      "family": "Siouan"
+    },
+    "hind1269": {
+      "scores": {
+        "word_acc": 9.2977,
+        "morpheme_acc": 14.3059,
+        "stem_f1": 16.2372,
+        "gram_f1": 28.1647,
+        "morpheme_er": 0.78,
+        "chrf++": 22.1499
+      },
+      "n": 191,
+      "lang_name": "Hindi",
+      "family": "Indo-European"
+    },
+    "hoch1243": {
+      "scores": {
+        "word_acc": 31.8091,
+        "morpheme_acc": 33.853,
+        "stem_f1": 38.4533,
+        "gram_f1": 45.512,
+        "morpheme_er": 0.504,
+        "chrf++": 41.4093
+      },
+      "n": 95,
+      "lang_name": "Ho-Chunk",
+      "family": "Siouan"
+    },
+    "hual1241": {
+      "scores": {
+        "word_acc": 30.2326,
+        "morpheme_acc": 34.5794,
+        "stem_f1": 38.1818,
+        "gram_f1": 41.1348,
+        "morpheme_er": 0.4822,
+        "chrf++": 50.094
+      },
+      "n": 13,
+      "lang_name": "Huallaga Huánuco Quechua",
+      "family": "Quechuan"
+    },
+    "hung1274": {
+      "scores": {
+        "word_acc": 7.8308,
+        "morpheme_acc": 8.773,
+        "stem_f1": 12.3049,
+        "gram_f1": 21.7798,
+        "morpheme_er": 0.8783,
+        "chrf++": 13.5009
+      },
+      "n": 489,
+      "lang_name": "Hungarian",
+      "family": "Uralic"
+    },
+    "hunz1247": {
+      "scores": {
+        "word_acc": 1.2987,
+        "morpheme_acc": 8.871,
+        "stem_f1": 15.748,
+        "gram_f1": 18.8119,
+        "morpheme_er": 0.8069,
+        "chrf++": 17.6701
+      },
+      "n": 16,
+      "lang_name": "Hunzib",
+      "family": "Nakh-Daghestanian"
+    },
+    "ibib1240": {
+      "scores": {
+        "word_acc": 19.4215,
+        "morpheme_acc": 24.173,
+        "stem_f1": 25.641,
+        "gram_f1": 36.8664,
+        "morpheme_er": 0.654,
+        "chrf++": 22.4805
+      },
+      "n": 44,
+      "lang_name": "Ibibio",
+      "family": "Atlantic-Congo"
+    },
+    "icel1247": {
+      "scores": {
+        "word_acc": 17.7966,
+        "morpheme_acc": 20.8054,
+        "stem_f1": 22.3325,
+        "gram_f1": 46.5438,
+        "morpheme_er": 0.7565,
+        "chrf++": 31.7306
+      },
+      "n": 53,
+      "lang_name": "Icelandic",
+      "family": "Indo-European"
+    },
+    "ikal1242": {
+      "scores": {
+        "word_acc": 27.0677,
+        "morpheme_acc": 19.637,
+        "stem_f1": 20.1485,
+        "gram_f1": 32.0951,
+        "morpheme_er": 0.6267,
+        "chrf++": 28.3713
+      },
+      "n": 48,
+      "lang_name": "Ikalanga",
+      "family": "Atlantic-Congo"
+    },
+    "ikkk1242": {
+      "scores": {
+        "word_acc": 12.7273,
+        "morpheme_acc": 16.8831,
+        "stem_f1": 22.2222,
+        "gram_f1": 45.3608,
+        "morpheme_er": 0.8143,
+        "chrf++": 33.0172
+      },
+      "n": 21,
+      "lang_name": "Ik",
+      "family": "Kuliak"
+    },
+    "imba1240": {
+      "scores": {
+        "word_acc": 17.4603,
+        "morpheme_acc": 18.677,
+        "stem_f1": 22.4719,
+        "gram_f1": 28.2178,
+        "morpheme_er": 0.7336,
+        "chrf++": 25.597
+      },
+      "n": 32,
+      "lang_name": "Imbabura Highland Quichua",
+      "family": "Quechuan"
+    },
+    "indo1316": {
+      "scores": {
+        "word_acc": 19.7452,
+        "morpheme_acc": 17.0537,
+        "stem_f1": 19.4183,
+        "gram_f1": 70.1429,
+        "morpheme_er": 0.7432,
+        "chrf++": 25.8322
+      },
+      "n": 525,
+      "lang_name": "Standard Indonesian",
+      "family": "Austronesian"
+    },
+    "ingu1240": {
+      "scores": {
+        "word_acc": 3.0769,
+        "morpheme_acc": 24.0741,
+        "stem_f1": 11.3475,
+        "gram_f1": 45.2381,
+        "morpheme_er": 0.7234,
+        "chrf++": 25.0261
+      },
+      "n": 47,
+      "lang_name": "Ingush",
+      "family": "Nakh-Daghestanian"
+    },
+    "iris1253": {
+      "scores": {
+        "word_acc": 10.5691,
+        "morpheme_acc": 11.56,
+        "stem_f1": 12.6984,
+        "gram_f1": 58.5436,
+        "morpheme_er": 0.737,
+        "chrf++": 23.3614
+      },
+      "n": 168,
+      "lang_name": "Irish",
+      "family": "Indo-European"
+    },
+    "ital1282": {
+      "scores": {
+        "word_acc": 15.7226,
+        "morpheme_acc": 15.2518,
+        "stem_f1": 17.4483,
+        "gram_f1": 80.9447,
+        "morpheme_er": 0.7155,
+        "chrf++": 35.8125
+      },
+      "n": 492,
+      "lang_name": "Italian",
+      "family": "Indo-European"
+    },
+    "iton1250": {
+      "scores": {
+        "word_acc": 12.5984,
+        "morpheme_acc": 9.9206,
+        "stem_f1": 17.3077,
+        "gram_f1": 10.9015,
+        "morpheme_er": 0.8922,
+        "chrf++": 11.9029
+      },
+      "n": 35,
+      "lang_name": "Itonama",
+      "family": "iton"
+    },
+    "izon1238": {
+      "scores": {
+        "word_acc": 24.2857,
+        "morpheme_acc": 23.9234,
+        "stem_f1": 30.4965,
+        "gram_f1": 43.4783,
+        "morpheme_er": 0.5981,
+        "chrf++": 42.2686
+      },
+      "n": 36,
+      "lang_name": "Izon",
+      "family": "Ijoid"
+    },
+    "jaka1246": {
+      "scores": {
+        "word_acc": 28.125,
+        "morpheme_acc": 27.027,
+        "stem_f1": 32.7869,
+        "gram_f1": 66.6667,
+        "morpheme_er": 0.6998,
+        "chrf++": 27.8475
+      },
+      "n": 10,
+      "lang_name": "Jakalteko, Western",
+      "family": "Bookkeeping"
+    },
+    "jama1262": {
+      "scores": {
+        "word_acc": 30.7252,
+        "morpheme_acc": 30.6688,
+        "stem_f1": 29.8507,
+        "gram_f1": 52.7076,
+        "morpheme_er": 0.5839,
+        "chrf++": 26.474
+      },
+      "n": 79,
+      "lang_name": "Jamaican Creole English",
+      "family": "Indo-European"
+    },
+    "jeju1234": {
+      "scores": {
+        "word_acc": 0.8449,
+        "morpheme_acc": 2.7546,
+        "stem_f1": 3.4875,
+        "gram_f1": 11.1936,
+        "morpheme_er": 0.9512,
+        "chrf++": 4.0693
+      },
+      "n": 1300,
+      "lang_name": "Jejueo",
+      "family": "Koreanic"
+    },
+    "jiar1240": {
+      "scores": {
+        "word_acc": 1.4583,
+        "morpheme_acc": 1.4722,
+        "stem_f1": 0.5571,
+        "gram_f1": 9.0314,
+        "morpheme_er": 0.9881,
+        "chrf++": 3.0007
+      },
+      "n": 2000,
+      "lang_name": "Northern Gyalrong",
+      "family": "Sino-Tibetan"
+    },
+    "kaba1278": {
+      "scores": {
+        "word_acc": 10.1911,
+        "morpheme_acc": 19.0367,
+        "stem_f1": 33.0882,
+        "gram_f1": 22.409,
+        "morpheme_er": 0.747,
+        "chrf++": 21.6585
+      },
+      "n": 50,
+      "lang_name": "Kabardian",
+      "family": "Abkhaz-Adyge"
+    },
+    "kabu1256": {
+      "scores": {
+        "word_acc": 11.8971,
+        "morpheme_acc": 10.5114,
+        "stem_f1": 13.0952,
+        "gram_f1": 38.75,
+        "morpheme_er": 0.7052,
+        "chrf++": 30.8104
+      },
+      "n": 40,
+      "lang_name": "Kabuverdianu",
+      "family": "Indo-European"
+    },
+    "kach1280": {
+      "scores": {
+        "word_acc": 5.1893,
+        "morpheme_acc": 4.8312,
+        "stem_f1": 6.197,
+        "gram_f1": 45.7573,
+        "morpheme_er": 0.8943,
+        "chrf++": 8.7569
+      },
+      "n": 645,
+      "lang_name": "Southern Jinghpaw",
+      "family": "Sino-Tibetan"
+    },
+    "kaga1256": {
+      "scores": {
+        "word_acc": 4.7934,
+        "morpheme_acc": 2.9326,
+        "stem_f1": 4.2954,
+        "gram_f1": 27.6153,
+        "morpheme_er": 0.9514,
+        "chrf++": 9.7653
+      },
+      "n": 1282,
+      "lang_name": "Kagayanen",
+      "family": "Austronesian"
+    },
+    "kajt1238": {
+      "scores": {
+        "word_acc": 1.556,
+        "morpheme_acc": 3.0354,
+        "stem_f1": 4.0392,
+        "gram_f1": 7.3651,
+        "morpheme_er": 0.9564,
+        "chrf++": 4.1958
+      },
+      "n": 996,
+      "lang_name": "kajt1238",
+      "family": "kajt"
+    },
+    "kaka1265": {
+      "scores": {
+        "word_acc": 6.8804,
+        "morpheme_acc": 5.2172,
+        "stem_f1": 4.5511,
+        "gram_f1": 38.3604,
+        "morpheme_er": 0.928,
+        "chrf++": 3.5153
+      },
+      "n": 899,
+      "lang_name": "Kakabe",
+      "family": "Mande"
+    },
+    "kala1399": {
+      "scores": {
+        "word_acc": 0.0,
+        "morpheme_acc": 8.0,
+        "stem_f1": 17.2414,
+        "gram_f1": 7.0588,
+        "morpheme_er": 0.7424,
+        "chrf++": 23.0636
+      },
+      "n": 14,
+      "lang_name": "Kalaallisut",
+      "family": "Eskimo-Aleut"
+    },
+    "kama1365": {
+      "scores": {
+        "word_acc": 5.3571,
+        "morpheme_acc": 8.5366,
+        "stem_f1": 5.7143,
+        "gram_f1": 18.7919,
+        "morpheme_er": 0.8578,
+        "chrf++": 14.6266
+      },
+      "n": 15,
+      "lang_name": "Kamang",
+      "family": "Timor-Alor-Pantar"
+    },
+    "kama1378": {
+      "scores": {
+        "word_acc": 6.6733,
+        "morpheme_acc": 7.159,
+        "stem_f1": 11.2038,
+        "gram_f1": 20.7965,
+        "morpheme_er": 0.8777,
+        "chrf++": 25.6085
+      },
+      "n": 2000,
+      "lang_name": "Kamas (Uralic)",
+      "family": "Uralic"
+    },
+    "kaqc1270": {
+      "scores": {
+        "word_acc": 8.2759,
+        "morpheme_acc": 9.5556,
+        "stem_f1": 11.2108,
+        "gram_f1": 21.7114,
+        "morpheme_er": 0.7604,
+        "chrf++": 20.8452
+      },
+      "n": 58,
+      "lang_name": "Kaqchikel",
+      "family": "Mayan"
+    },
+    "kara1499": {
+      "scores": {
+        "word_acc": 4.6966,
+        "morpheme_acc": 5.5094,
+        "stem_f1": 7.9444,
+        "gram_f1": 30.691,
+        "morpheme_er": 0.8909,
+        "chrf++": 8.0825
+      },
+      "n": 472,
+      "lang_name": "Kalamang",
+      "family": "West Bomberai"
+    },
+    "kash1277": {
+      "scores": {
+        "word_acc": 23.7288,
+        "morpheme_acc": 18.8889,
+        "stem_f1": 23.0248,
+        "gram_f1": 63.0807,
+        "morpheme_er": 0.7443,
+        "chrf++": 37.7563
+      },
+      "n": 45,
+      "lang_name": "Kashmiri",
+      "family": "Indo-European"
+    },
+    "kava1241": {
+      "scores": {
+        "word_acc": 23.8372,
+        "morpheme_acc": 21.9512,
+        "stem_f1": 23.25,
+        "gram_f1": 36.6387,
+        "morpheme_er": 0.6924,
+        "chrf++": 38.442
+      },
+      "n": 72,
+      "lang_name": "Kavalan",
+      "family": "Austronesian"
+    },
+    "kaya1319": {
+      "scores": {
+        "word_acc": 2.381,
+        "morpheme_acc": 5.7803,
+        "stem_f1": 9.6154,
+        "gram_f1": 14.7766,
+        "morpheme_er": 0.8924,
+        "chrf++": 8.4097
+      },
+      "n": 39,
+      "lang_name": "Kayardild",
+      "family": "Tangkic"
+    },
+    "keni1249": {
+      "scores": {
+        "word_acc": 9.4358,
+        "morpheme_acc": 15.128,
+        "stem_f1": 16.1826,
+        "gram_f1": 60.8525,
+        "morpheme_er": 0.8005,
+        "chrf++": 23.5956
+      },
+      "n": 208,
+      "lang_name": "Keningau Murut",
+      "family": "Austronesian"
+    },
+    "kett1243": {
+      "scores": {
+        "word_acc": 7.5342,
+        "morpheme_acc": 7.6923,
+        "stem_f1": 9.5238,
+        "gram_f1": 13.0217,
+        "morpheme_er": 0.8601,
+        "chrf++": 11.1721
+      },
+      "n": 31,
+      "lang_name": "Ket",
+      "family": "Yeniseian"
+    },
+    "khan1273": {
+      "scores": {
+        "word_acc": 6.1404,
+        "morpheme_acc": 7.013,
+        "stem_f1": 9.5455,
+        "gram_f1": 24.0602,
+        "morpheme_er": 0.82,
+        "chrf++": 28.0592
+      },
+      "n": 50,
+      "lang_name": "Kazym-Berezover-Suryskarer Khanty",
+      "family": "Uralic"
+    },
+    "khva1239": {
+      "scores": {
+        "word_acc": 13.5922,
+        "morpheme_acc": 16.9154,
+        "stem_f1": 14.2857,
+        "gram_f1": 30.3725,
+        "morpheme_er": 0.7367,
+        "chrf++": 28.3743
+      },
+      "n": 21,
+      "lang_name": "Khwarshi-Inkhoqwari",
+      "family": "Nakh-Daghestanian"
+    },
+    "kiny1244": {
+      "scores": {
+        "word_acc": 24.9027,
+        "morpheme_acc": 18.2556,
+        "stem_f1": 23.1047,
+        "gram_f1": 33.5684,
+        "morpheme_er": 0.679,
+        "chrf++": 30.14
+      },
+      "n": 62,
+      "lang_name": "Kinyarwanda",
+      "family": "Atlantic-Congo"
+    },
+    "kips1239": {
+      "scores": {
+        "word_acc": 20.4167,
+        "morpheme_acc": 22.9268,
+        "stem_f1": 20.8817,
+        "gram_f1": 41.9162,
+        "morpheme_er": 0.6194,
+        "chrf++": 37.3456
+      },
+      "n": 59,
+      "lang_name": "Kipsigis",
+      "family": "Nilotic"
+    },
+    "kitu1246": {
+      "scores": {
+        "word_acc": 27.0073,
+        "morpheme_acc": 25.1397,
+        "stem_f1": 35.2941,
+        "gram_f1": 39.4464,
+        "morpheme_er": 0.6869,
+        "chrf++": 25.5708
+      },
+      "n": 29,
+      "lang_name": "Kituba (Democratic Republic of Congo)",
+      "family": "Atlantic-Congo"
+    },
+    "kjac1234": {
+      "scores": {
+        "word_acc": 20.3762,
+        "morpheme_acc": 20.5805,
+        "stem_f1": 20.7317,
+        "gram_f1": 55.3134,
+        "morpheme_er": 0.7248,
+        "chrf++": 34.1318
+      },
+      "n": 55,
+      "lang_name": "Chinese Pidgin Russian",
+      "family": "Pidgin"
+    },
+    "koas1236": {
+      "scores": {
+        "word_acc": 11.1111,
+        "morpheme_acc": 18.75,
+        "stem_f1": 33.8983,
+        "gram_f1": 18.75,
+        "morpheme_er": 0.7423,
+        "chrf++": 11.4105
+      },
+      "n": 13,
+      "lang_name": "Koasati",
+      "family": "Muskogean"
+    },
+    "komi1268": {
+      "scores": {
+        "word_acc": 7.8014,
+        "morpheme_acc": 15.0215,
+        "stem_f1": 21.0526,
+        "gram_f1": 24.4792,
+        "morpheme_er": 0.8097,
+        "chrf++": 26.2238
+      },
+      "n": 49,
+      "lang_name": "Komi-Zyrian",
+      "family": "Uralic"
+    },
+    "komn1238": {
+      "scores": {
+        "word_acc": 4.066,
+        "morpheme_acc": 4.0586,
+        "stem_f1": 5.8581,
+        "gram_f1": 44.6292,
+        "morpheme_er": 0.9569,
+        "chrf++": 12.5211
+      },
+      "n": 2000,
+      "lang_name": "Kómnjo",
+      "family": "Yam"
+    },
+    "konk1269": {
+      "scores": {
+        "word_acc": 14.1176,
+        "morpheme_acc": 15.7258,
+        "stem_f1": 14.218,
+        "gram_f1": 35.3175,
+        "morpheme_er": 0.7255,
+        "chrf++": 35.0752
+      },
+      "n": 41,
+      "lang_name": "Konkomba",
+      "family": "Atlantic-Congo"
+    },
+    "kore1280": {
+      "scores": {
+        "word_acc": 2.3961,
+        "morpheme_acc": 7.5746,
+        "stem_f1": 11.0069,
+        "gram_f1": 21.6121,
+        "morpheme_er": 0.8613,
+        "chrf++": 17.0141
+      },
+      "n": 2000,
+      "lang_name": "Korean",
+      "family": "Koreanic"
+    },
+    "korl1238": {
+      "scores": {
+        "word_acc": 5.1796,
+        "morpheme_acc": 5.5696,
+        "stem_f1": 7.1749,
+        "gram_f1": 23.9609,
+        "morpheme_er": 0.9122,
+        "chrf++": 5.9504
+      },
+      "n": 178,
+      "lang_name": "Korlai Portuguese",
+      "family": "Indo-European"
+    },
+    "koyr1242": {
+      "scores": {
+        "word_acc": 25.0,
+        "morpheme_acc": 22.9358,
+        "stem_f1": 23.2558,
+        "gram_f1": 50.5747,
+        "morpheme_er": 0.7018,
+        "chrf++": 35.9285
+      },
+      "n": 17,
+      "lang_name": "Koyraboro Senni Songhai",
+      "family": "Songhay"
+    },
+    "kozy1238": {
+      "scores": {
+        "word_acc": 2.0202,
+        "morpheme_acc": 8.7719,
+        "stem_f1": 15.2866,
+        "gram_f1": 13.2296,
+        "morpheme_er": 0.8163,
+        "chrf++": 24.0004
+      },
+      "n": 29,
+      "lang_name": "Kozymodemyan",
+      "family": "Uralic"
+    },
+    "krio1252": {
+      "scores": {
+        "word_acc": 12.4464,
+        "morpheme_acc": 14.1408,
+        "stem_f1": 14.13,
+        "gram_f1": 34.4133,
+        "morpheme_er": 0.7648,
+        "chrf++": 15.1855
+      },
+      "n": 363,
+      "lang_name": "Kriol",
+      "family": "Indo-European"
+    },
+    "kron1241": {
+      "scores": {
+        "word_acc": 14.2857,
+        "morpheme_acc": 43.3333,
+        "stem_f1": 48.1481,
+        "gram_f1": 0,
+        "morpheme_er": 0.5303,
+        "chrf++": 60.1908
+      },
+      "n": 11,
+      "lang_name": "Krongo",
+      "family": "Kadugli-Krongo"
+    },
+    "kumi1248": {
+      "scores": {
+        "word_acc": 8.1081,
+        "morpheme_acc": 8.871,
+        "stem_f1": 9.5238,
+        "gram_f1": 25.4335,
+        "morpheme_er": 0.8773,
+        "chrf++": 12.1937
+      },
+      "n": 22,
+      "lang_name": "Tipai-Kumeyaay-Huerteno",
+      "family": "Cochimi-Yuman"
+    },
+    "kute1249": {
+      "scores": {
+        "word_acc": 6.8063,
+        "morpheme_acc": 12.2563,
+        "stem_f1": 16.0772,
+        "gram_f1": 17.8151,
+        "morpheme_er": 0.8116,
+        "chrf++": 14.2979
+      },
+      "n": 60,
+      "lang_name": "Kutenai",
+      "family": "kute"
+    },
+    "kwaz1243": {
+      "scores": {
+        "word_acc": 1.5544,
+        "morpheme_acc": 3.9535,
+        "stem_f1": 6.4935,
+        "gram_f1": 5.2434,
+        "morpheme_er": 0.9474,
+        "chrf++": 4.2169
+      },
+      "n": 43,
+      "lang_name": "Kwaza",
+      "family": "kwaz"
+    },
+    "lako1247": {
+      "scores": {
+        "word_acc": 6.4516,
+        "morpheme_acc": 8.6957,
+        "stem_f1": 11.4943,
+        "gram_f1": 16.3043,
+        "morpheme_er": 0.8296,
+        "chrf++": 11.314
+      },
+      "n": 16,
+      "lang_name": "Lakota",
+      "family": "Siouan"
+    },
+    "lati1261": {
+      "scores": {
+        "word_acc": 2.9412,
+        "morpheme_acc": 3.7037,
+        "stem_f1": 7.4766,
+        "gram_f1": 18.4211,
+        "morpheme_er": 0.9379,
+        "chrf++": 11.6782
+      },
+      "n": 12,
+      "lang_name": "Latin",
+      "family": "Indo-European"
+    },
+    "latv1249": {
+      "scores": {
+        "word_acc": 10.0,
+        "morpheme_acc": 12.8,
+        "stem_f1": 22.6087,
+        "gram_f1": 25.6983,
+        "morpheme_er": 0.7819,
+        "chrf++": 28.6436
+      },
+      "n": 26,
+      "lang_name": "Latvian",
+      "family": "Indo-European"
+    },
+    "lezg1247": {
+      "scores": {
+        "word_acc": 1.0622,
+        "morpheme_acc": 2.3815,
+        "stem_f1": 2.6292,
+        "gram_f1": 10.2892,
+        "morpheme_er": 0.9596,
+        "chrf++": 4.8345
+      },
+      "n": 715,
+      "lang_name": "Lezgian",
+      "family": "Nakh-Daghestanian"
+    },
+    "ling1263": {
+      "scores": {
+        "word_acc": 22.1093,
+        "morpheme_acc": 30.1941,
+        "stem_f1": 32.7054,
+        "gram_f1": 43.9363,
+        "morpheme_er": 0.6263,
+        "chrf++": 22.2688
+      },
+      "n": 201,
+      "lang_name": "Kinshasa Lingala",
+      "family": "Atlantic-Congo"
+    },
+    "lith1251": {
+      "scores": {
+        "word_acc": 15.7233,
+        "morpheme_acc": 19.802,
+        "stem_f1": 21.5873,
+        "gram_f1": 54.9521,
+        "morpheme_er": 0.6282,
+        "chrf++": 48.3883
+      },
+      "n": 26,
+      "lang_name": "Lithuanian",
+      "family": "Indo-European"
+    },
+    "livv1243": {
+      "scores": {
+        "word_acc": 5.3191,
+        "morpheme_acc": 14.2045,
+        "stem_f1": 23.3918,
+        "gram_f1": 18.3746,
+        "morpheme_er": 0.817,
+        "chrf++": 19.2724
+      },
+      "n": 33,
+      "lang_name": "Livvi",
+      "family": "Uralic"
+    },
+    "logo1258": {
+      "scores": {
+        "word_acc": 6.5268,
+        "morpheme_acc": 11.2774,
+        "stem_f1": 10.7309,
+        "gram_f1": 20.3062,
+        "morpheme_er": 0.8077,
+        "chrf++": 6.91
+      },
+      "n": 119,
+      "lang_name": "Logooli",
+      "family": "Atlantic-Congo"
+    },
+    "logu1236": {
+      "scores": {
+        "word_acc": 45.8333,
+        "morpheme_acc": 45.8333,
+        "stem_f1": 47.8261,
+        "gram_f1": 94.5946,
+        "morpheme_er": 0.6312,
+        "chrf++": 48.2166
+      },
+      "n": 10,
+      "lang_name": "Logudorese Sardinian",
+      "family": "Indo-European"
+    },
+    "loka1252": {
+      "scores": {
+        "word_acc": 20.7692,
+        "morpheme_acc": 19.7561,
+        "stem_f1": 20.0942,
+        "gram_f1": 42.8571,
+        "morpheme_er": 0.7332,
+        "chrf++": 30.9281
+      },
+      "n": 53,
+      "lang_name": "Lokaa",
+      "family": "Atlantic-Congo"
+    },
+    "loui1240": {
+      "scores": {
+        "word_acc": 16.6259,
+        "morpheme_acc": 16.263,
+        "stem_f1": 21.4519,
+        "gram_f1": 40.0993,
+        "morpheme_er": 0.7106,
+        "chrf++": 17.0836
+      },
+      "n": 179,
+      "lang_name": "Louisiana Creole French",
+      "family": "Indo-European"
+    },
+    "ludi1246": {
+      "scores": {
+        "word_acc": 18.0556,
+        "morpheme_acc": 24.4505,
+        "stem_f1": 32.9949,
+        "gram_f1": 29.1667,
+        "morpheme_er": 0.6748,
+        "chrf++": 25.2802
+      },
+      "n": 68,
+      "lang_name": "Ludian",
+      "family": "Uralic"
+    },
+    "mafe1237": {
+      "scores": {
+        "word_acc": 7.3394,
+        "morpheme_acc": 13.9896,
+        "stem_f1": 9.3567,
+        "gram_f1": 22.6629,
+        "morpheme_er": 0.7972,
+        "chrf++": 9.8117
+      },
+      "n": 25,
+      "lang_name": "Mafea",
+      "family": "Austronesian"
+    },
+    "mala1479": {
+      "scores": {
+        "word_acc": 3.2028,
+        "morpheme_acc": 2.1807,
+        "stem_f1": 1.99,
+        "gram_f1": 28.6957,
+        "morpheme_er": 0.9046,
+        "chrf++": 7.6072
+      },
+      "n": 14,
+      "lang_name": "Central Malay",
+      "family": "Austronesian"
+    },
+    "malt1254": {
+      "scores": {
+        "word_acc": 3.3408,
+        "morpheme_acc": 4.7215,
+        "stem_f1": 4.8368,
+        "gram_f1": 20.1074,
+        "morpheme_er": 0.8972,
+        "chrf++": 13.632
+      },
+      "n": 94,
+      "lang_name": "Maltese",
+      "family": "Afro-Asiatic"
+    },
+    "mand1415": {
+      "scores": {
+        "word_acc": 11.6728,
+        "morpheme_acc": 10.7362,
+        "stem_f1": 12.8496,
+        "gram_f1": 51.5451,
+        "morpheme_er": 0.7913,
+        "chrf++": 17.4462
+      },
+      "n": 2000,
+      "lang_name": "Mandarin Chinese",
+      "family": "Sino-Tibetan"
+    },
+    "mans1258": {
+      "scores": {
+        "word_acc": 4.0816,
+        "morpheme_acc": 6.9767,
+        "stem_f1": 15.0,
+        "gram_f1": 13.2231,
+        "morpheme_er": 0.8338,
+        "chrf++": 19.6002
+      },
+      "n": 14,
+      "lang_name": "Northern Mansi",
+      "family": "Uralic"
+    },
+    "mapu1245": {
+      "scores": {
+        "word_acc": 7.6923,
+        "morpheme_acc": 8.5561,
+        "stem_f1": 12.2896,
+        "gram_f1": 16.4408,
+        "morpheme_er": 0.8185,
+        "chrf++": 22.2385
+      },
+      "n": 133,
+      "lang_name": "Mapudungun",
+      "family": "Araucanian"
+    },
+    "mara1378": {
+      "scores": {
+        "word_acc": 18.75,
+        "morpheme_acc": 21.6216,
+        "stem_f1": 28.5714,
+        "gram_f1": 44.0945,
+        "morpheme_er": 0.7496,
+        "chrf++": 41.6411
+      },
+      "n": 11,
+      "lang_name": "Marathi",
+      "family": "Indo-European"
+    },
+    "mari1440": {
+      "scores": {
+        "word_acc": 22.2222,
+        "morpheme_acc": 26.1682,
+        "stem_f1": 26.2069,
+        "gram_f1": 36.0902,
+        "morpheme_er": 0.6648,
+        "chrf++": 11.0449
+      },
+      "n": 15,
+      "lang_name": "Maricopa",
+      "family": "Cochimi-Yuman"
+    },
+    "mart1255": {
+      "scores": {
+        "word_acc": 10.4762,
+        "morpheme_acc": 10.8374,
+        "stem_f1": 13.913,
+        "gram_f1": 28.8401,
+        "morpheme_er": 0.8296,
+        "chrf++": 30.5468
+      },
+      "n": 21,
+      "lang_name": "Martuthunira",
+      "family": "Pama-Nyungan"
+    },
+    "maru1252": {
+      "scores": {
+        "word_acc": 2.8571,
+        "morpheme_acc": 5.7971,
+        "stem_f1": 6.1224,
+        "gram_f1": 16.4742,
+        "morpheme_er": 0.935,
+        "chrf++": 5.0749
+      },
+      "n": 85,
+      "lang_name": "Marúbo",
+      "family": "Pano-Tacanan"
+    },
+    "mati1253": {
+      "scores": {
+        "word_acc": 0.7719,
+        "morpheme_acc": 3.9119,
+        "stem_f1": 3.4672,
+        "gram_f1": 10.5467,
+        "morpheme_er": 0.9407,
+        "chrf++": 2.5611
+      },
+      "n": 344,
+      "lang_name": "Matipuhy",
+      "family": "Cariban"
+    },
+    "mauw1238": {
+      "scores": {
+        "word_acc": 2.8271,
+        "morpheme_acc": 4.1883,
+        "stem_f1": 4.6525,
+        "gram_f1": 20.4113,
+        "morpheme_er": 0.8588,
+        "chrf++": 16.8434
+      },
+      "n": 1144,
+      "lang_name": "Mauwake",
+      "family": "Nuclear Trans New Guinea"
+    },
+    "mbug1240": {
+      "scores": {
+        "word_acc": 6.4516,
+        "morpheme_acc": 9.0909,
+        "stem_f1": 11.7895,
+        "gram_f1": 17.6796,
+        "morpheme_er": 0.9049,
+        "chrf++": 4.5115
+      },
+      "n": 62,
+      "lang_name": "Mbugu",
+      "family": "Atlantic-Congo"
+    },
+    "medi1245": {
+      "scores": {
+        "word_acc": 10.5611,
+        "morpheme_acc": 14.8885,
+        "stem_f1": 13.8678,
+        "gram_f1": 22.512,
+        "morpheme_er": 0.8287,
+        "chrf++": 14.9523
+      },
+      "n": 164,
+      "lang_name": "Media Lengua",
+      "family": "Mixed Language"
+    },
+    "mege1234": {
+      "scores": {
+        "word_acc": 7.6279,
+        "morpheme_acc": 9.1562,
+        "stem_f1": 10.5774,
+        "gram_f1": 20.2291,
+        "morpheme_er": 0.8718,
+        "chrf++": 24.903
+      },
+      "n": 196,
+      "lang_name": "Megeb",
+      "family": "Nakh-Daghestanian"
+    },
+    "mesk1242": {
+      "scores": {
+        "word_acc": 2.7778,
+        "morpheme_acc": 9.4595,
+        "stem_f1": 17.7215,
+        "gram_f1": 15.9091,
+        "morpheme_er": 0.8244,
+        "chrf++": 22.501
+      },
+      "n": 12,
+      "lang_name": "Meskwaki",
+      "family": "Algic"
+    },
+    "mich1243": {
+      "scores": {
+        "word_acc": 4.1509,
+        "morpheme_acc": 4.4961,
+        "stem_f1": 6.1267,
+        "gram_f1": 19.9227,
+        "morpheme_er": 0.9295,
+        "chrf++": 7.1001
+      },
+      "n": 437,
+      "lang_name": "Heritage Michif",
+      "family": "Algic"
+    },
+    "minn1241": {
+      "scores": {
+        "word_acc": 24.3323,
+        "morpheme_acc": 22.7979,
+        "stem_f1": 24.525,
+        "gram_f1": 59.2262,
+        "morpheme_er": 0.6914,
+        "chrf++": 40.5733
+      },
+      "n": 62,
+      "lang_name": "Min Nan Chinese",
+      "family": "Sino-Tibetan"
+    },
+    "moha1256": {
+      "scores": {
+        "word_acc": 19.5122,
+        "morpheme_acc": 23.8636,
+        "stem_f1": 27.5862,
+        "gram_f1": 29.8507,
+        "morpheme_er": 0.7564,
+        "chrf++": 12.7003
+      },
+      "n": 13,
+      "lang_name": "Mohave",
+      "family": "Cochimi-Yuman"
+    },
+    "moks1248": {
+      "scores": {
+        "word_acc": 16.1972,
+        "morpheme_acc": 25.5859,
+        "stem_f1": 37.0861,
+        "gram_f1": 32.445,
+        "morpheme_er": 0.7726,
+        "chrf++": 29.4497
+      },
+      "n": 95,
+      "lang_name": "Moksha",
+      "family": "Uralic"
+    },
+    "molo1266": {
+      "scores": {
+        "word_acc": 10.1235,
+        "morpheme_acc": 10.3211,
+        "stem_f1": 17.1038,
+        "gram_f1": 24.9072,
+        "morpheme_er": 0.8122,
+        "chrf++": 11.8522
+      },
+      "n": 291,
+      "lang_name": "Moloko",
+      "family": "Afro-Asiatic"
+    },
+    "mong1331": {
+      "scores": {
+        "word_acc": 20.9877,
+        "morpheme_acc": 24.3243,
+        "stem_f1": 27.5362,
+        "gram_f1": 46.6321,
+        "morpheme_er": 0.5873,
+        "chrf++": 51.8574
+      },
+      "n": 13,
+      "lang_name": "Mongolian",
+      "family": "Mongolic-Khitan"
+    },
+    "mose1249": {
+      "scores": {
+        "word_acc": 5.6604,
+        "morpheme_acc": 7.1429,
+        "stem_f1": 15.625,
+        "gram_f1": 15.0,
+        "morpheme_er": 0.8112,
+        "chrf++": 20.8332
+      },
+      "n": 11,
+      "lang_name": "Mosetén-Chimané",
+      "family": "mose"
+    },
+    "moss1236": {
+      "scores": {
+        "word_acc": 27.9661,
+        "morpheme_acc": 29.7872,
+        "stem_f1": 33.0935,
+        "gram_f1": 41.9437,
+        "morpheme_er": 0.6417,
+        "chrf++": 33.3015
+      },
+      "n": 26,
+      "lang_name": "Mossi",
+      "family": "Atlantic-Congo"
+    },
+    "nafa1256": {
+      "scores": {
+        "word_acc": 28.2051,
+        "morpheme_acc": 41.5094,
+        "stem_f1": 44.1176,
+        "gram_f1": 69.2308,
+        "morpheme_er": 0.4452,
+        "chrf++": 56.144
+      },
+      "n": 14,
+      "lang_name": "Nafara",
+      "family": "Atlantic-Congo"
+    },
+    "nama1264": {
+      "scores": {
+        "word_acc": 15.0376,
+        "morpheme_acc": 23.7569,
+        "stem_f1": 29.1391,
+        "gram_f1": 39.2045,
+        "morpheme_er": 0.7496,
+        "chrf++": 27.8558
+      },
+      "n": 31,
+      "lang_name": "Nama (Namibia)",
+      "family": "Khoe-Kwadi"
+    },
+    "nand1264": {
+      "scores": {
+        "word_acc": 9.9291,
+        "morpheme_acc": 10.2349,
+        "stem_f1": 11.4286,
+        "gram_f1": 18.1237,
+        "morpheme_er": 0.8636,
+        "chrf++": 6.061
+      },
+      "n": 78,
+      "lang_name": "Nande",
+      "family": "Atlantic-Congo"
+    },
+    "natu1246": {
+      "scores": {
+        "word_acc": 2.1381,
+        "morpheme_acc": 2.1541,
+        "stem_f1": 3.3553,
+        "gram_f1": 13.7101,
+        "morpheme_er": 0.942,
+        "chrf++": 9.1655
+      },
+      "n": 974,
+      "lang_name": "Natügu",
+      "family": "Austronesian"
+    },
+    "nava1243": {
+      "scores": {
+        "word_acc": 21.0084,
+        "morpheme_acc": 19.6347,
+        "stem_f1": 24.6334,
+        "gram_f1": 37.6238,
+        "morpheme_er": 0.7817,
+        "chrf++": 17.0957
+      },
+      "n": 50,
+      "lang_name": "Navajo",
+      "family": "Athabaskan-Eyak-Tlingit"
+    },
+    "neap1235": {
+      "scores": {
+        "word_acc": 8.6207,
+        "morpheme_acc": 17.3145,
+        "stem_f1": 23.5294,
+        "gram_f1": 34.5263,
+        "morpheme_er": 0.768,
+        "chrf++": 33.7407
+      },
+      "n": 38,
+      "lang_name": "Continental Southern Italian",
+      "family": "Indo-European"
+    },
+    "nege1244": {
+      "scores": {
+        "word_acc": 36.1111,
+        "morpheme_acc": 37.1981,
+        "stem_f1": 42.3237,
+        "gram_f1": 52.4272,
+        "morpheme_er": 0.4932,
+        "chrf++": 33.2481
+      },
+      "n": 24,
+      "lang_name": "Virgin Islands Dutch Creole",
+      "family": "Indo-European"
+    },
+    "nene1249": {
+      "scores": {
+        "word_acc": 3.252,
+        "morpheme_acc": 6.8182,
+        "stem_f1": 9.3541,
+        "gram_f1": 22.1252,
+        "morpheme_er": 0.8648,
+        "chrf++": 24.1634
+      },
+      "n": 67,
+      "lang_name": "Tundra Nenets",
+      "family": "Uralic"
+    },
+    "nezp1238": {
+      "scores": {
+        "word_acc": 4.9645,
+        "morpheme_acc": 9.854,
+        "stem_f1": 15.2672,
+        "gram_f1": 11.7381,
+        "morpheme_er": 0.8682,
+        "chrf++": 12.6986
+      },
+      "n": 42,
+      "lang_name": "Nez Perce",
+      "family": "Sahaptian"
+    },
+    "ngal1293": {
+      "scores": {
+        "word_acc": 6.4935,
+        "morpheme_acc": 8.0925,
+        "stem_f1": 7.2917,
+        "gram_f1": 20.4878,
+        "morpheme_er": 0.8692,
+        "chrf++": 9.5192
+      },
+      "n": 27,
+      "lang_name": "Ngalakgan",
+      "family": "Gunwinyguan"
+    },
+    "ngan1291": {
+      "scores": {
+        "word_acc": 14.0777,
+        "morpheme_acc": 13.0952,
+        "stem_f1": 18.239,
+        "gram_f1": 16.5394,
+        "morpheme_er": 0.8582,
+        "chrf++": 17.8076
+      },
+      "n": 54,
+      "lang_name": "Nganasan",
+      "family": "Uralic"
+    },
+    "nias1242": {
+      "scores": {
+        "word_acc": 7.5949,
+        "morpheme_acc": 16.129,
+        "stem_f1": 18.9655,
+        "gram_f1": 20.8145,
+        "morpheme_er": 0.769,
+        "chrf++": 18.14
+      },
+      "n": 24,
+      "lang_name": "Nias",
+      "family": "Austronesian"
+    },
+    "nica1252": {
+      "scores": {
+        "word_acc": 15.9262,
+        "morpheme_acc": 15.6181,
+        "stem_f1": 16.5344,
+        "gram_f1": 40.6494,
+        "morpheme_er": 0.7493,
+        "chrf++": 27.3246
+      },
+      "n": 142,
+      "lang_name": "Nicaragua Creole English",
+      "family": "Indo-European"
+    },
+    "nige1253": {
+      "scores": {
+        "word_acc": 23.7288,
+        "morpheme_acc": 34.188,
+        "stem_f1": 36.2573,
+        "gram_f1": 41.6,
+        "morpheme_er": 0.6835,
+        "chrf++": 30.1164
+      },
+      "n": 19,
+      "lang_name": "Hausa States Fulfulde",
+      "family": "Atlantic-Congo"
+    },
+    "nige1257": {
+      "scores": {
+        "word_acc": 37.6238,
+        "morpheme_acc": 31.3559,
+        "stem_f1": 29.1262,
+        "gram_f1": 49.8246,
+        "morpheme_er": 0.5944,
+        "chrf++": 59.0695
+      },
+      "n": 15,
+      "lang_name": "Nigerian Pidgin",
+      "family": "Indo-European"
+    },
+    "niue1239": {
+      "scores": {
+        "word_acc": 13.0435,
+        "morpheme_acc": 12.9114,
+        "stem_f1": 15.0495,
+        "gram_f1": 67.3008,
+        "morpheme_er": 0.7909,
+        "chrf++": 11.5515
+      },
+      "n": 49,
+      "lang_name": "Niuean",
+      "family": "Austronesian"
+    },
+    "nngg1234": {
+      "scores": {
+        "word_acc": 10.5932,
+        "morpheme_acc": 9.4222,
+        "stem_f1": 11.3385,
+        "gram_f1": 43.4946,
+        "morpheme_er": 0.8353,
+        "chrf++": 10.7889
+      },
+      "n": 1804,
+      "lang_name": "N||ng",
+      "family": "Tuu"
+    },
+    "nort2641": {
+      "scores": {
+        "word_acc": 3.9054,
+        "morpheme_acc": 3.0623,
+        "stem_f1": 3.6098,
+        "gram_f1": 27.4376,
+        "morpheme_er": 0.931,
+        "chrf++": 8.6989
+      },
+      "n": 358,
+      "lang_name": "Northern Kurdish",
+      "family": "Indo-European"
+    },
+    "nort2671": {
+      "scores": {
+        "word_acc": 5.0,
+        "morpheme_acc": 10.1695,
+        "stem_f1": 13.5338,
+        "gram_f1": 17.284,
+        "morpheme_er": 0.7579,
+        "chrf++": 19.2846
+      },
+      "n": 20,
+      "lang_name": "North Saami",
+      "family": "Uralic"
+    },
+    "nort2673": {
+      "scores": {
+        "word_acc": 6.8966,
+        "morpheme_acc": 14.094,
+        "stem_f1": 22.5352,
+        "gram_f1": 18.8841,
+        "morpheme_er": 0.7381,
+        "chrf++": 19.596
+      },
+      "n": 29,
+      "lang_name": "Northern Karelian",
+      "family": "Uralic"
+    },
+    "nort2690": {
+      "scores": {
+        "word_acc": 14.9798,
+        "morpheme_acc": 24.0838,
+        "stem_f1": 35.426,
+        "gram_f1": 27.9412,
+        "morpheme_er": 0.5656,
+        "chrf++": 36.494
+      },
+      "n": 73,
+      "lang_name": "Northern Uzbek",
+      "family": "Turkic"
+    },
+    "nort2722": {
+      "scores": {
+        "word_acc": 4.8265,
+        "morpheme_acc": 8.1522,
+        "stem_f1": 9.7321,
+        "gram_f1": 18.8538,
+        "morpheme_er": 0.9033,
+        "chrf++": 6.3794
+      },
+      "n": 478,
+      "lang_name": "Northern Qiang",
+      "family": "Sino-Tibetan"
+    },
+    "nort2795": {
+      "scores": {
+        "word_acc": 36.5591,
+        "morpheme_acc": 57.6998,
+        "stem_f1": 57.847,
+        "gram_f1": 72.3577,
+        "morpheme_er": 0.4701,
+        "chrf++": 40.7152
+      },
+      "n": 59,
+      "lang_name": "nort2795",
+      "family": "nort"
+    },
+    "nort2980": {
+      "scores": {
+        "word_acc": 0.0,
+        "morpheme_acc": 8.9552,
+        "stem_f1": 12.766,
+        "gram_f1": 6.3158,
+        "morpheme_er": 0.8361,
+        "chrf++": 5.4226
+      },
+      "n": 12,
+      "lang_name": "North Junín Quechua",
+      "family": "Quechuan"
+    },
+    "nort3139": {
+      "scores": {
+        "word_acc": 14.4068,
+        "morpheme_acc": 12.2093,
+        "stem_f1": 18.1034,
+        "gram_f1": 27.7154,
+        "morpheme_er": 0.7807,
+        "chrf++": 17.7131
+      },
+      "n": 26,
+      "lang_name": "Levantine Arabic",
+      "family": "Afro-Asiatic"
+    },
+    "norw1258": {
+      "scores": {
+        "word_acc": 27.8107,
+        "morpheme_acc": 22.2749,
+        "stem_f1": 28.1437,
+        "gram_f1": 50.0,
+        "morpheme_er": 0.6664,
+        "chrf++": 38.3019
+      },
+      "n": 30,
+      "lang_name": "Norwegian",
+      "family": "Indo-European"
+    },
+    "norw1259": {
+      "scores": {
+        "word_acc": 42.2438,
+        "morpheme_acc": 42.1233,
+        "stem_f1": 43.2334,
+        "gram_f1": 92.8439,
+        "morpheme_er": 0.5051,
+        "chrf++": 60.9221
+      },
+      "n": 522,
+      "lang_name": "Norwegian Bokmål",
+      "family": "Indo-European"
+    },
+    "nubi1253": {
+      "scores": {
+        "word_acc": 16.5992,
+        "morpheme_acc": 15.1613,
+        "stem_f1": 15.9021,
+        "gram_f1": 39.4089,
+        "morpheme_er": 0.7196,
+        "chrf++": 25.906
+      },
+      "n": 51,
+      "lang_name": "Nubi",
+      "family": "Afro-Asiatic"
+    },
+    "nucl1235": {
+      "scores": {
+        "word_acc": 10.0645,
+        "morpheme_acc": 16.7205,
+        "stem_f1": 21.0902,
+        "gram_f1": 26.7692,
+        "morpheme_er": 0.7209,
+        "chrf++": 24.7408
+      },
+      "n": 230,
+      "lang_name": "Eastern Armenian",
+      "family": "Indo-European"
+    },
+    "nucl1301": {
+      "scores": {
+        "word_acc": 5.7692,
+        "morpheme_acc": 9.3123,
+        "stem_f1": 11.1111,
+        "gram_f1": 20.8257,
+        "morpheme_er": 0.8656,
+        "chrf++": 17.2421
+      },
+      "n": 729,
+      "lang_name": "Turkish",
+      "family": "Turkic"
+    },
+    "nucl1302": {
+      "scores": {
+        "word_acc": 7.1161,
+        "morpheme_acc": 9.4304,
+        "stem_f1": 10.6769,
+        "gram_f1": 21.4831,
+        "morpheme_er": 0.9028,
+        "chrf++": 8.1531
+      },
+      "n": 249,
+      "lang_name": "Georgian",
+      "family": "Kartvelian"
+    },
+    "nucl1305": {
+      "scores": {
+        "word_acc": 22.3849,
+        "morpheme_acc": 23.583,
+        "stem_f1": 33.2627,
+        "gram_f1": 29.7582,
+        "morpheme_er": 0.7026,
+        "chrf++": 27.4714
+      },
+      "n": 135,
+      "lang_name": "Kannada",
+      "family": "Dravidian"
+    },
+    "nucl1347": {
+      "scores": {
+        "word_acc": 18.4685,
+        "morpheme_acc": 16.2338,
+        "stem_f1": 16.3934,
+        "gram_f1": 44.0191,
+        "morpheme_er": 0.7654,
+        "chrf++": 33.6028
+      },
+      "n": 39,
+      "lang_name": "Wolof",
+      "family": "Atlantic-Congo"
+    },
+    "nucl1417": {
+      "scores": {
+        "word_acc": 24.1758,
+        "morpheme_acc": 20.0883,
+        "stem_f1": 23.9852,
+        "gram_f1": 44.9819,
+        "morpheme_er": 0.604,
+        "chrf++": 35.9147
+      },
+      "n": 63,
+      "lang_name": "Igbo",
+      "family": "Atlantic-Congo"
+    },
+    "nucl1634": {
+      "scores": {
+        "word_acc": 6.6667,
+        "morpheme_acc": 10.1449,
+        "stem_f1": 8.5714,
+        "gram_f1": 37.8378,
+        "morpheme_er": 0.7524,
+        "chrf++": 20.0548
+      },
+      "n": 12,
+      "lang_name": "Skou",
+      "family": "Sko"
+    },
+    "nucl1643": {
+      "scores": {
+        "word_acc": 1.9186,
+        "morpheme_acc": 9.9388,
+        "stem_f1": 12.0876,
+        "gram_f1": 33.2071,
+        "morpheme_er": 0.878,
+        "chrf++": 12.8229
+      },
+      "n": 1925,
+      "lang_name": "Japanese",
+      "family": "Japonic"
+    },
+    "nupe1254": {
+      "scores": {
+        "word_acc": 38.6059,
+        "morpheme_acc": 38.6059,
+        "stem_f1": 47.0383,
+        "gram_f1": 76.161,
+        "morpheme_er": 0.4618,
+        "chrf++": 52.5569
+      },
+      "n": 64,
+      "lang_name": "Nupe-Nupe-Tako",
+      "family": "Atlantic-Congo"
+    },
+    "nyan1308": {
+      "scores": {
+        "word_acc": 11.4855,
+        "morpheme_acc": 11.5696,
+        "stem_f1": 10.6667,
+        "gram_f1": 24.8876,
+        "morpheme_er": 0.8654,
+        "chrf++": 8.6664
+      },
+      "n": 153,
+      "lang_name": "Nyanja",
+      "family": "Atlantic-Congo"
+    },
+    "olde1238": {
+      "scores": {
+        "word_acc": 22.8512,
+        "morpheme_acc": 22.3849,
+        "stem_f1": 22.367,
+        "gram_f1": 96.3855,
+        "morpheme_er": 0.7129,
+        "chrf++": 41.3569
+      },
+      "n": 70,
+      "lang_name": "Old English (ca. 450-1100)",
+      "family": "Indo-European"
+    },
+    "oldf1239": {
+      "scores": {
+        "word_acc": 11.7949,
+        "morpheme_acc": 11.2745,
+        "stem_f1": 12.3989,
+        "gram_f1": 87.7612,
+        "morpheme_er": 0.7632,
+        "chrf++": 42.112
+      },
+      "n": 28,
+      "lang_name": "Old French (842-ca. 1400)",
+      "family": "Indo-European"
+    },
+    "oldj1239": {
+      "scores": {
+        "word_acc": 2.0604,
+        "morpheme_acc": 5.8537,
+        "stem_f1": 8.852,
+        "gram_f1": 13.2584,
+        "morpheme_er": 0.8681,
+        "chrf++": 10.0679
+      },
+      "n": 106,
+      "lang_name": "Old Japanese",
+      "family": "Japonic"
+    },
+    "oldn1244": {
+      "scores": {
+        "word_acc": 13.75,
+        "morpheme_acc": 13.6646,
+        "stem_f1": 15.942,
+        "gram_f1": 82.4903,
+        "morpheme_er": 0.8101,
+        "chrf++": 34.0742
+      },
+      "n": 23,
+      "lang_name": "Old Norse",
+      "family": "Indo-European"
+    },
+    "olds1249": {
+      "scores": {
+        "word_acc": 20.8447,
+        "morpheme_acc": 19.7832,
+        "stem_f1": 21.0375,
+        "gram_f1": 90.1186,
+        "morpheme_er": 0.6744,
+        "chrf++": 49.3692
+      },
+      "n": 77,
+      "lang_name": "Old Spanish",
+      "family": "Indo-European"
+    },
+    "omah1247": {
+      "scores": {
+        "word_acc": 12.5,
+        "morpheme_acc": 15.3846,
+        "stem_f1": 17.2043,
+        "gram_f1": 60.4651,
+        "morpheme_er": 0.7981,
+        "chrf++": 12.354
+      },
+      "n": 13,
+      "lang_name": "Omaha-Ponca",
+      "family": "Siouan"
+    },
+    "orok1265": {
+      "scores": {
+        "word_acc": 0.6173,
+        "morpheme_acc": 5.1903,
+        "stem_f1": 7.3394,
+        "gram_f1": 11.8616,
+        "morpheme_er": 0.9365,
+        "chrf++": 7.2078
+      },
+      "n": 28,
+      "lang_name": "Orok",
+      "family": "Tungusic"
+    },
+    "paiw1248": {
+      "scores": {
+        "word_acc": 13.2203,
+        "morpheme_acc": 13.7441,
+        "stem_f1": 18.6916,
+        "gram_f1": 31.7032,
+        "morpheme_er": 0.8081,
+        "chrf++": 24.2519
+      },
+      "n": 81,
+      "lang_name": "Paiwan",
+      "family": "Austronesian"
+    },
+    "pale1260": {
+      "scores": {
+        "word_acc": 24.2131,
+        "morpheme_acc": 23.5294,
+        "stem_f1": 24.1135,
+        "gram_f1": 51.2,
+        "morpheme_er": 0.6145,
+        "chrf++": 34.3185
+      },
+      "n": 73,
+      "lang_name": "Palenquero",
+      "family": "Indo-European"
+    },
+    "panj1256": {
+      "scores": {
+        "word_acc": 11.3402,
+        "morpheme_acc": 15.6425,
+        "stem_f1": 14.6067,
+        "gram_f1": 27.9863,
+        "morpheme_er": 0.8277,
+        "chrf++": 30.3261
+      },
+      "n": 23,
+      "lang_name": "Eastern Panjabi",
+      "family": "Indo-European"
+    },
+    "papi1253": {
+      "scores": {
+        "word_acc": 22.4839,
+        "morpheme_acc": 20.9393,
+        "stem_f1": 27.6867,
+        "gram_f1": 42.4837,
+        "morpheme_er": 0.7399,
+        "chrf++": 19.7589
+      },
+      "n": 40,
+      "lang_name": "Papiamento",
+      "family": "Indo-European"
+    },
+    "penn1240": {
+      "scores": {
+        "word_acc": 30.9392,
+        "morpheme_acc": 30.9392,
+        "stem_f1": 31.0345,
+        "gram_f1": 96.9136,
+        "morpheme_er": 0.4905,
+        "chrf++": 58.8885
+      },
+      "n": 18,
+      "lang_name": "Pennsylvania German",
+      "family": "Indo-European"
+    },
+    "phal1254": {
+      "scores": {
+        "word_acc": 2.0417,
+        "morpheme_acc": 2.5517,
+        "stem_f1": 3.8124,
+        "gram_f1": 23.0406,
+        "morpheme_er": 0.9348,
+        "chrf++": 8.468
+      },
+      "n": 631,
+      "lang_name": "Palula",
+      "family": "Indo-European"
+    },
+    "pidg1251": {
+      "scores": {
+        "word_acc": 32.8947,
+        "morpheme_acc": 34.4444,
+        "stem_f1": 35.1852,
+        "gram_f1": 55.814,
+        "morpheme_er": 0.5467,
+        "chrf++": 39.359
+      },
+      "n": 12,
+      "lang_name": "Pidgin Hindustani",
+      "family": "Pidgin"
+    },
+    "pite1240": {
+      "scores": {
+        "word_acc": 12.1495,
+        "morpheme_acc": 11.1163,
+        "stem_f1": 15.6127,
+        "gram_f1": 27.4923,
+        "morpheme_er": 0.8574,
+        "chrf++": 24.9542
+      },
+      "n": 261,
+      "lang_name": "Pite Saami",
+      "family": "Uralic"
+    },
+    "piti1243": {
+      "scores": {
+        "word_acc": 14.4366,
+        "morpheme_acc": 14.6006,
+        "stem_f1": 12.6263,
+        "gram_f1": 40.4834,
+        "morpheme_er": 0.6989,
+        "chrf++": 27.9293
+      },
+      "n": 64,
+      "lang_name": "Piti",
+      "family": "Atlantic-Congo"
+    },
+    "plai1258": {
+      "scores": {
+        "word_acc": 26.9504,
+        "morpheme_acc": 35.7595,
+        "stem_f1": 39.1209,
+        "gram_f1": 44.8276,
+        "morpheme_er": 0.6382,
+        "chrf++": 20.3368
+      },
+      "n": 44,
+      "lang_name": "Plains Cree",
+      "family": "Algic"
+    },
+    "plat1254": {
+      "scores": {
+        "word_acc": 12.509,
+        "morpheme_acc": 11.1481,
+        "stem_f1": 13.0808,
+        "gram_f1": 66.7056,
+        "morpheme_er": 0.7698,
+        "chrf++": 29.5073
+      },
+      "n": 505,
+      "lang_name": "Plateau Malagasy",
+      "family": "Austronesian"
+    },
+    "pnar1238": {
+      "scores": {
+        "word_acc": 5.0761,
+        "morpheme_acc": 3.6199,
+        "stem_f1": 4.5326,
+        "gram_f1": 43.5835,
+        "morpheme_er": 0.9197,
+        "chrf++": 4.3221
+      },
+      "n": 22,
+      "lang_name": "Pnar",
+      "family": "Austroasiatic"
+    },
+    "poli1260": {
+      "scores": {
+        "word_acc": 6.1224,
+        "morpheme_acc": 5.0725,
+        "stem_f1": 6.1224,
+        "gram_f1": 23.5955,
+        "morpheme_er": 0.8819,
+        "chrf++": 15.9008
+      },
+      "n": 31,
+      "lang_name": "Polish",
+      "family": "Indo-European"
+    },
+    "popt1235": {
+      "scores": {
+        "word_acc": 1.1111,
+        "morpheme_acc": 10.7383,
+        "stem_f1": 3.6036,
+        "gram_f1": 23.4114,
+        "morpheme_er": 0.8216,
+        "chrf++": 30.0106
+      },
+      "n": 20,
+      "lang_name": "Popti'",
+      "family": "Mayan"
+    },
+    "port1283": {
+      "scores": {
+        "word_acc": 21.8618,
+        "morpheme_acc": 21.0174,
+        "stem_f1": 22.6757,
+        "gram_f1": 76.4331,
+        "morpheme_er": 0.7134,
+        "chrf++": 41.1589
+      },
+      "n": 125,
+      "lang_name": "Portuguese",
+      "family": "Indo-European"
+    },
+    "port1286": {
+      "scores": {
+        "word_acc": 9.9164,
+        "morpheme_acc": 8.1675,
+        "stem_f1": 8.4663,
+        "gram_f1": 49.334,
+        "morpheme_er": 0.876,
+        "chrf++": 9.9437
+      },
+      "n": 1052,
+      "lang_name": "Daakie",
+      "family": "Austronesian"
+    },
+    "pula1263": {
+      "scores": {
+        "word_acc": 16.8224,
+        "morpheme_acc": 14.1509,
+        "stem_f1": 15.1852,
+        "gram_f1": 39.4406,
+        "morpheme_er": 0.6897,
+        "chrf++": 34.9454
+      },
+      "n": 67,
+      "lang_name": "Pulaar",
+      "family": "Atlantic-Congo"
+    },
+    "puyu1239": {
+      "scores": {
+        "word_acc": 5.0505,
+        "morpheme_acc": 6.9767,
+        "stem_f1": 7.8125,
+        "gram_f1": 20.9677,
+        "morpheme_er": 0.8904,
+        "chrf++": 12.5755
+      },
+      "n": 17,
+      "lang_name": "Puyuma",
+      "family": "Austronesian"
+    },
+    "pwoe1235": {
+      "scores": {
+        "word_acc": 53.2609,
+        "morpheme_acc": 53.2609,
+        "stem_f1": 54.6667,
+        "gram_f1": 89.4118,
+        "morpheme_er": 0.4583,
+        "chrf++": 47.3903
+      },
+      "n": 20,
+      "lang_name": "Pwo Eastern Karen",
+      "family": "Sino-Tibetan"
+    },
+    "roma1326": {
+      "scores": {
+        "word_acc": 32.5,
+        "morpheme_acc": 32.3077,
+        "stem_f1": 33.79,
+        "gram_f1": 70.5882,
+        "morpheme_er": 0.6079,
+        "chrf++": 56.7944
+      },
+      "n": 19,
+      "lang_name": "Romansh",
+      "family": "Indo-European"
+    },
+    "roma1327": {
+      "scores": {
+        "word_acc": 16.7818,
+        "morpheme_acc": 15.6627,
+        "stem_f1": 18.3014,
+        "gram_f1": 70.6444,
+        "morpheme_er": 0.7356,
+        "chrf++": 35.3386
+      },
+      "n": 179,
+      "lang_name": "Romanian",
+      "family": "Indo-European"
+    },
+    "russ1263": {
+      "scores": {
+        "word_acc": 14.3874,
+        "morpheme_acc": 12.9771,
+        "stem_f1": 15.2868,
+        "gram_f1": 55.598,
+        "morpheme_er": 0.8061,
+        "chrf++": 22.2704
+      },
+      "n": 743,
+      "lang_name": "Russian",
+      "family": "Indo-European"
+    },
+    "russ1264": {
+      "scores": {
+        "word_acc": 40.9091,
+        "morpheme_acc": 34.6154,
+        "stem_f1": 40.9091,
+        "gram_f1": 39.6104,
+        "morpheme_er": 0.535,
+        "chrf++": 44.014
+      },
+      "n": 36,
+      "lang_name": "Russia Buriat",
+      "family": "Mongolic-Khitan"
+    },
+    "ruul1235": {
+      "scores": {
+        "word_acc": 0.6393,
+        "morpheme_acc": 3.0482,
+        "stem_f1": 2.3646,
+        "gram_f1": 8.2062,
+        "morpheme_er": 0.9436,
+        "chrf++": 3.4829
+      },
+      "n": 1866,
+      "lang_name": "Ruuli",
+      "family": "Atlantic-Congo"
+    },
+    "saku1239": {
+      "scores": {
+        "word_acc": 0.0,
+        "morpheme_acc": 1.2658,
+        "stem_f1": 0,
+        "gram_f1": 5.2356,
+        "morpheme_er": 0.99,
+        "chrf++": 0.9143
+      },
+      "n": 10,
+      "lang_name": "Sakurabiat",
+      "family": "Tupian"
+    },
+    "samo1305": {
+      "scores": {
+        "word_acc": 8.4838,
+        "morpheme_acc": 8.5088,
+        "stem_f1": 9.7199,
+        "gram_f1": 52.0569,
+        "morpheme_er": 0.898,
+        "chrf++": 11.5888
+      },
+      "n": 152,
+      "lang_name": "Samoan",
+      "family": "Austronesian"
+    },
+    "sana1297": {
+      "scores": {
+        "word_acc": 33.5689,
+        "morpheme_acc": 32.1101,
+        "stem_f1": 34.2391,
+        "gram_f1": 54.2857,
+        "morpheme_er": 0.5329,
+        "chrf++": 42.4163
+      },
+      "n": 42,
+      "lang_name": "San Andres Creole English",
+      "family": "Indo-European"
+    },
+    "sang1328": {
+      "scores": {
+        "word_acc": 9.6515,
+        "morpheme_acc": 7.4876,
+        "stem_f1": 8.1002,
+        "gram_f1": 32.7944,
+        "morpheme_er": 0.8455,
+        "chrf++": 7.1279
+      },
+      "n": 281,
+      "lang_name": "Sango",
+      "family": "Atlantic-Congo"
+    },
+    "savo1255": {
+      "scores": {
+        "word_acc": 2.3593,
+        "morpheme_acc": 2.974,
+        "stem_f1": 2.7931,
+        "gram_f1": 30.5676,
+        "morpheme_er": 0.9541,
+        "chrf++": 5.6174
+      },
+      "n": 373,
+      "lang_name": "Savosavo",
+      "family": "savo"
+    },
+    "scot1245": {
+      "scores": {
+        "word_acc": 40.625,
+        "morpheme_acc": 40.625,
+        "stem_f1": 39.2523,
+        "gram_f1": 90.5983,
+        "morpheme_er": 0.5099,
+        "chrf++": 69.2941
+      },
+      "n": 12,
+      "lang_name": "Scottish Gaelic",
+      "family": "Indo-European"
+    },
+    "selk1253": {
+      "scores": {
+        "word_acc": 2.6366,
+        "morpheme_acc": 3.2642,
+        "stem_f1": 5.2856,
+        "gram_f1": 16.5406,
+        "morpheme_er": 0.9398,
+        "chrf++": 14.6092
+      },
+      "n": 2000,
+      "lang_name": "Selkup",
+      "family": "Uralic"
+    },
+    "serb1264": {
+      "scores": {
+        "word_acc": 22.6882,
+        "morpheme_acc": 22.8903,
+        "stem_f1": 24.8473,
+        "gram_f1": 85.5832,
+        "morpheme_er": 0.7119,
+        "chrf++": 38.5275
+      },
+      "n": 353,
+      "lang_name": "Serbian Standard",
+      "family": "Indo-European"
+    },
+    "sere1260": {
+      "scores": {
+        "word_acc": 28.8462,
+        "morpheme_acc": 34.8259,
+        "stem_f1": 56.1404,
+        "gram_f1": 49.5413,
+        "morpheme_er": 0.581,
+        "chrf++": 38.7162
+      },
+      "n": 29,
+      "lang_name": "Sereer",
+      "family": "Atlantic-Congo"
+    },
+    "ship1254": {
+      "scores": {
+        "word_acc": 5.8824,
+        "morpheme_acc": 13.9241,
+        "stem_f1": 17.9104,
+        "gram_f1": 18.4615,
+        "morpheme_er": 0.6977,
+        "chrf++": 29.6888
+      },
+      "n": 11,
+      "lang_name": "Shipibo-Conibo",
+      "family": "Pano-Tacanan"
+    },
+    "shon1251": {
+      "scores": {
+        "word_acc": 6.6667,
+        "morpheme_acc": 4.3956,
+        "stem_f1": 4.4944,
+        "gram_f1": 11.4286,
+        "morpheme_er": 0.9241,
+        "chrf++": 6.6586
+      },
+      "n": 12,
+      "lang_name": "Shona",
+      "family": "Atlantic-Congo"
+    },
+    "siar1238": {
+      "scores": {
+        "word_acc": 8.8865,
+        "morpheme_acc": 8.1366,
+        "stem_f1": 8.7261,
+        "gram_f1": 54.243,
+        "morpheme_er": 0.8664,
+        "chrf++": 10.7839
+      },
+      "n": 382,
+      "lang_name": "Siar-Lak",
+      "family": "Austronesian"
+    },
+    "sida1246": {
+      "scores": {
+        "word_acc": 7.1277,
+        "morpheme_acc": 7.056,
+        "stem_f1": 9.3621,
+        "gram_f1": 51.7547,
+        "morpheme_er": 0.8726,
+        "chrf++": 16.1739
+      },
+      "n": 944,
+      "lang_name": "Sidamo",
+      "family": "Afro-Asiatic"
+    },
+    "sing1272": {
+      "scores": {
+        "word_acc": 34.8889,
+        "morpheme_acc": 32.5234,
+        "stem_f1": 36.5891,
+        "gram_f1": 53.3095,
+        "morpheme_er": 0.5824,
+        "chrf++": 41.1924
+      },
+      "n": 71,
+      "lang_name": "Singlish",
+      "family": "Indo-European"
+    },
+    "siwi1239": {
+      "scores": {
+        "word_acc": 0.0,
+        "morpheme_acc": 4.2254,
+        "stem_f1": 1.2422,
+        "gram_f1": 16.309,
+        "morpheme_er": 0.9522,
+        "chrf++": 13.4144
+      },
+      "n": 29,
+      "lang_name": "Siwi",
+      "family": "Afro-Asiatic"
+    },
+    "slav1254": {
+      "scores": {
+        "word_acc": 8.1208,
+        "morpheme_acc": 7.0576,
+        "stem_f1": 10.3388,
+        "gram_f1": 27.7411,
+        "morpheme_er": 0.9072,
+        "chrf++": 17.6401
+      },
+      "n": 501,
+      "lang_name": "Slavomolisano",
+      "family": "Indo-European"
+    },
+    "slov1268": {
+      "scores": {
+        "word_acc": 39.7727,
+        "morpheme_acc": 39.4872,
+        "stem_f1": 43.5714,
+        "gram_f1": 76.7372,
+        "morpheme_er": 0.5758,
+        "chrf++": 47.5015
+      },
+      "n": 47,
+      "lang_name": "Slovenian",
+      "family": "Indo-European"
+    },
+    "soma1255": {
+      "scores": {
+        "word_acc": 40.5405,
+        "morpheme_acc": 37.6543,
+        "stem_f1": 40.5797,
+        "gram_f1": 48.7805,
+        "morpheme_er": 0.4991,
+        "chrf++": 52.4755
+      },
+      "n": 28,
+      "lang_name": "Somali",
+      "family": "Afro-Asiatic"
+    },
+    "sout1528": {
+      "scores": {
+        "word_acc": 1.2121,
+        "morpheme_acc": 4.6296,
+        "stem_f1": 4.6512,
+        "gram_f1": 26.9504,
+        "morpheme_er": 0.9167,
+        "chrf++": 9.4311
+      },
+      "n": 32,
+      "lang_name": "Serbian-Croatian-Bosnian",
+      "family": "Indo-European"
+    },
+    "sout2649": {
+      "scores": {
+        "word_acc": 10.6557,
+        "morpheme_acc": 11.8329,
+        "stem_f1": 15.2893,
+        "gram_f1": 54.6729,
+        "morpheme_er": 0.8376,
+        "chrf++": 24.9994
+      },
+      "n": 78,
+      "lang_name": "Southern Pashto",
+      "family": "Indo-European"
+    },
+    "sout2750": {
+      "scores": {
+        "word_acc": 6.8966,
+        "morpheme_acc": 10.4762,
+        "stem_f1": 13.8889,
+        "gram_f1": 16.5049,
+        "morpheme_er": 0.8811,
+        "chrf++": 17.9723
+      },
+      "n": 12,
+      "lang_name": "Southern Yukaghir",
+      "family": "Yukaghir"
+    },
+    "sout2789": {
+      "scores": {
+        "word_acc": 14.5228,
+        "morpheme_acc": 12.9252,
+        "stem_f1": 13.9194,
+        "gram_f1": 39.0728,
+        "morpheme_er": 0.6937,
+        "chrf++": 22.084
+      },
+      "n": 42,
+      "lang_name": "Central Dagaare",
+      "family": "Atlantic-Congo"
+    },
+    "sout2807": {
+      "scores": {
+        "word_acc": 26.1905,
+        "morpheme_acc": 37.1795,
+        "stem_f1": 39.6396,
+        "gram_f1": 46.6667,
+        "morpheme_er": 0.5963,
+        "chrf++": 44.5765
+      },
+      "n": 13,
+      "lang_name": "Southern Sotho",
+      "family": "Atlantic-Congo"
+    },
+    "sout2972": {
+      "scores": {
+        "word_acc": 3.4737,
+        "morpheme_acc": 5.6463,
+        "stem_f1": 6.8882,
+        "gram_f1": 21.6734,
+        "morpheme_er": 0.8957,
+        "chrf++": 10.2496
+      },
+      "n": 420,
+      "lang_name": "Southeastern Tarahumara",
+      "family": "Uto-Aztecan"
+    },
+    "sout2978": {
+      "scores": {
+        "word_acc": 0.0,
+        "morpheme_acc": 16.3934,
+        "stem_f1": 17.8571,
+        "gram_f1": 28.5714,
+        "morpheme_er": 0.8411,
+        "chrf++": 11.4336
+      },
+      "n": 14,
+      "lang_name": "Southern East Cree",
+      "family": "Algic"
+    },
+    "sout3123": {
+      "scores": {
+        "word_acc": 9.1429,
+        "morpheme_acc": 12.6394,
+        "stem_f1": 13.2678,
+        "gram_f1": 30.7263,
+        "morpheme_er": 0.6995,
+        "chrf++": 32.37
+      },
+      "n": 37,
+      "lang_name": "South Levantine Arabic",
+      "family": "Afro-Asiatic"
+    },
+    "soyk1238": {
+      "scores": {
+        "word_acc": 9.0909,
+        "morpheme_acc": 12.2951,
+        "stem_f1": 15.2672,
+        "gram_f1": 26.601,
+        "morpheme_er": 0.7956,
+        "chrf++": 24.8415
+      },
+      "n": 20,
+      "lang_name": "Soikkola",
+      "family": "Uralic"
+    },
+    "sran1240": {
+      "scores": {
+        "word_acc": 25.1101,
+        "morpheme_acc": 24.3513,
+        "stem_f1": 29.2199,
+        "gram_f1": 54.251,
+        "morpheme_er": 0.733,
+        "chrf++": 20.8496
+      },
+      "n": 59,
+      "lang_name": "Sranan Tongo",
+      "family": "Indo-European"
+    },
+    "sril1245": {
+      "scores": {
+        "word_acc": 9.541,
+        "morpheme_acc": 10.6706,
+        "stem_f1": 14.0525,
+        "gram_f1": 18.3513,
+        "morpheme_er": 0.8435,
+        "chrf++": 11.6827
+      },
+      "n": 207,
+      "lang_name": "Sri Lanka Malay",
+      "family": "Austronesian"
+    },
+    "stan1288": {
+      "scores": {
+        "word_acc": 13.0109,
+        "morpheme_acc": 10.6957,
+        "stem_f1": 13.4878,
+        "gram_f1": 59.9349,
+        "morpheme_er": 0.7732,
+        "chrf++": 21.821
+      },
+      "n": 619,
+      "lang_name": "Spanish",
+      "family": "Indo-European"
+    },
+    "stan1289": {
+      "scores": {
+        "word_acc": 28.4041,
+        "morpheme_acc": 28.4257,
+        "stem_f1": 30.0857,
+        "gram_f1": 92.0145,
+        "morpheme_er": 0.6183,
+        "chrf++": 47.5529
+      },
+      "n": 109,
+      "lang_name": "Catalan",
+      "family": "Indo-European"
+    },
+    "stan1290": {
+      "scores": {
+        "word_acc": 20.8206,
+        "morpheme_acc": 19.9454,
+        "stem_f1": 21.6908,
+        "gram_f1": 78.9223,
+        "morpheme_er": 0.6546,
+        "chrf++": 40.5727
+      },
+      "n": 753,
+      "lang_name": "French",
+      "family": "Indo-European"
+    },
+    "stan1295": {
+      "scores": {
+        "word_acc": 24.3876,
+        "morpheme_acc": 23.9727,
+        "stem_f1": 25.2778,
+        "gram_f1": 86.9651,
+        "morpheme_er": 0.7018,
+        "chrf++": 37.8008
+      },
+      "n": 2000,
+      "lang_name": "German",
+      "family": "Indo-European"
+    },
+    "stan1318": {
+      "scores": {
+        "word_acc": 4.5455,
+        "morpheme_acc": 8.0844,
+        "stem_f1": 12.5561,
+        "gram_f1": 12.8936,
+        "morpheme_er": 0.8607,
+        "chrf++": 19.2671
+      },
+      "n": 94,
+      "lang_name": "Standard Arabic",
+      "family": "Afro-Asiatic"
+    },
+    "subt1250": {
+      "scores": {
+        "word_acc": 2.6316,
+        "morpheme_acc": 17.3333,
+        "stem_f1": 20.339,
+        "gram_f1": 19.8347,
+        "morpheme_er": 0.7156,
+        "chrf++": 16.6471
+      },
+      "n": 13,
+      "lang_name": "Subtiaba",
+      "family": "Otomanguean"
+    },
+    "suda1237": {
+      "scores": {
+        "word_acc": 50.0,
+        "morpheme_acc": 47.8261,
+        "stem_f1": 51.2397,
+        "gram_f1": 61.1111,
+        "morpheme_er": 0.4756,
+        "chrf++": 25.9699
+      },
+      "n": 13,
+      "lang_name": "South Sudanese Creole Arabic",
+      "family": "Afro-Asiatic"
+    },
+    "sumb1241": {
+      "scores": {
+        "word_acc": 6.9836,
+        "morpheme_acc": 5.5721,
+        "stem_f1": 7.913,
+        "gram_f1": 34.1767,
+        "morpheme_er": 0.8353,
+        "chrf++": 15.9858
+      },
+      "n": 358,
+      "lang_name": "Sumbawa",
+      "family": "Austronesian"
+    },
+    "sumi1235": {
+      "scores": {
+        "word_acc": 1.3562,
+        "morpheme_acc": 3.5379,
+        "stem_f1": 3.7125,
+        "gram_f1": 13.5084,
+        "morpheme_er": 0.9182,
+        "chrf++": 3.9962
+      },
+      "n": 582,
+      "lang_name": "Sumi Naga",
+      "family": "Sino-Tibetan"
+    },
+    "surg1248": {
+      "scores": {
+        "word_acc": 6.8182,
+        "morpheme_acc": 8.867,
+        "stem_f1": 15.2381,
+        "gram_f1": 20.6897,
+        "morpheme_er": 0.8767,
+        "chrf++": 25.2039
+      },
+      "n": 35,
+      "lang_name": "Surgut Khanty",
+      "family": "Uralic"
+    },
+    "surs1245": {
+      "scores": {
+        "word_acc": 8.3333,
+        "morpheme_acc": 7.5145,
+        "stem_f1": 7.6271,
+        "gram_f1": 59.9837,
+        "morpheme_er": 0.8832,
+        "chrf++": 15.0651
+      },
+      "n": 26,
+      "lang_name": "Sursilvan-Oberland",
+      "family": "Indo-European"
+    },
+    "suru1262": {
+      "scores": {
+        "word_acc": 1.7857,
+        "morpheme_acc": 5.8402,
+        "stem_f1": 2.0779,
+        "gram_f1": 14.2176,
+        "morpheme_er": 0.9607,
+        "chrf++": 7.2618
+      },
+      "n": 54,
+      "lang_name": "Suruí",
+      "family": "Tupian"
+    },
+    "swah1253": {
+      "scores": {
+        "word_acc": 4.8059,
+        "morpheme_acc": 4.3519,
+        "stem_f1": 5.9205,
+        "gram_f1": 10.7466,
+        "morpheme_er": 0.9378,
+        "chrf++": 4.1712
+      },
+      "n": 277,
+      "lang_name": "Swahili",
+      "family": "Atlantic-Congo"
+    },
+    "swed1254": {
+      "scores": {
+        "word_acc": 16.3474,
+        "morpheme_acc": 14.9602,
+        "stem_f1": 16.3862,
+        "gram_f1": 52.8505,
+        "morpheme_er": 0.7358,
+        "chrf++": 26.7173
+      },
+      "n": 273,
+      "lang_name": "Swedish",
+      "family": "Indo-European"
+    },
+    "swis1247": {
+      "scores": {
+        "word_acc": 41.2429,
+        "morpheme_acc": 41.8994,
+        "stem_f1": 41.4474,
+        "gram_f1": 91.2281,
+        "morpheme_er": 0.5348,
+        "chrf++": 57.4367
+      },
+      "n": 24,
+      "lang_name": "Central Alemannic",
+      "family": "Indo-European"
+    },
+    "taba1259": {
+      "scores": {
+        "word_acc": 2.6316,
+        "morpheme_acc": 2.7273,
+        "stem_f1": 3.8604,
+        "gram_f1": 20.5699,
+        "morpheme_er": 0.9128,
+        "chrf++": 16.8036
+      },
+      "n": 156,
+      "lang_name": "Tabasaran",
+      "family": "Nakh-Daghestanian"
+    },
+    "taba1266": {
+      "scores": {
+        "word_acc": 4.8193,
+        "morpheme_acc": 4.5455,
+        "stem_f1": 6.5934,
+        "gram_f1": 17.4242,
+        "morpheme_er": 0.8953,
+        "chrf++": 32.0856
+      },
+      "n": 12,
+      "lang_name": "Tabasco Chontal",
+      "family": "Mayan"
+    },
+    "taga1270": {
+      "scores": {
+        "word_acc": 10.8247,
+        "morpheme_acc": 8.9744,
+        "stem_f1": 9.6447,
+        "gram_f1": 33.0935,
+        "morpheme_er": 0.8528,
+        "chrf++": 12.2955
+      },
+      "n": 56,
+      "lang_name": "Tagalog",
+      "family": "Austronesian"
+    },
+    "tami1289": {
+      "scores": {
+        "word_acc": 12.6246,
+        "morpheme_acc": 18.7611,
+        "stem_f1": 25.9843,
+        "gram_f1": 28.1996,
+        "morpheme_er": 0.7667,
+        "chrf++": 23.7134
+      },
+      "n": 81,
+      "lang_name": "Tamil",
+      "family": "Dravidian"
+    },
+    "tari1263": {
+      "scores": {
+        "word_acc": 23.1707,
+        "morpheme_acc": 29.2453,
+        "stem_f1": 33.871,
+        "gram_f1": 44.6701,
+        "morpheme_er": 0.6243,
+        "chrf++": 48.7955
+      },
+      "n": 13,
+      "lang_name": "Tarifiyt-Beni-Iznasen-Eastern Middle Atlas Berber",
+      "family": "Afro-Asiatic"
+    },
+    "taro1264": {
+      "scores": {
+        "word_acc": 4.9689,
+        "morpheme_acc": 8.0685,
+        "stem_f1": 8.5672,
+        "gram_f1": 32.342,
+        "morpheme_er": 0.8374,
+        "chrf++": 8.3709
+      },
+      "n": 57,
+      "lang_name": "Seediq",
+      "family": "Austronesian"
+    },
+    "tata1255": {
+      "scores": {
+        "word_acc": 25.641,
+        "morpheme_acc": 25.8065,
+        "stem_f1": 33.7662,
+        "gram_f1": 34.4828,
+        "morpheme_er": 0.6146,
+        "chrf++": 31.466
+      },
+      "n": 10,
+      "lang_name": "Tatar",
+      "family": "Turkic"
+    },
+    "taul1251": {
+      "scores": {
+        "word_acc": 7.8014,
+        "morpheme_acc": 9.1429,
+        "stem_f1": 13.4146,
+        "gram_f1": 24.4648,
+        "morpheme_er": 0.8127,
+        "chrf++": 15.1969
+      },
+      "n": 32,
+      "lang_name": "Taulil",
+      "family": "Taulil-Butam"
+    },
+    "tayo1238": {
+      "scores": {
+        "word_acc": 29.108,
+        "morpheme_acc": 29.7189,
+        "stem_f1": 29.4372,
+        "gram_f1": 56.0137,
+        "morpheme_er": 0.6593,
+        "chrf++": 36.9257
+      },
+      "n": 34,
+      "lang_name": "Tayo",
+      "family": "Indo-European"
+    },
+    "tehr1242": {
+      "scores": {
+        "word_acc": 7.4008,
+        "morpheme_acc": 7.3703,
+        "stem_f1": 8.8792,
+        "gram_f1": 74.9136,
+        "morpheme_er": 0.8697,
+        "chrf++": 23.0376
+      },
+      "n": 177,
+      "lang_name": "Tehrani",
+      "family": "Indo-European"
+    },
+    "teiw1235": {
+      "scores": {
+        "word_acc": 9.0909,
+        "morpheme_acc": 10.4895,
+        "stem_f1": 7.5099,
+        "gram_f1": 36.8214,
+        "morpheme_er": 0.8159,
+        "chrf++": 5.9729
+      },
+      "n": 77,
+      "lang_name": "Teiwa",
+      "family": "Timor-Alor-Pantar"
+    },
+    "teop1238": {
+      "scores": {
+        "word_acc": 7.0924,
+        "morpheme_acc": 5.8353,
+        "stem_f1": 8.7677,
+        "gram_f1": 31.9476,
+        "morpheme_er": 0.8796,
+        "chrf++": 10.122
+      },
+      "n": 774,
+      "lang_name": "Teop",
+      "family": "Austronesian"
+    },
+    "tete1251": {
+      "scores": {
+        "word_acc": 6.7797,
+        "morpheme_acc": 6.8966,
+        "stem_f1": 11.7647,
+        "gram_f1": 14.4737,
+        "morpheme_er": 0.8667,
+        "chrf++": 9.2958
+      },
+      "n": 14,
+      "lang_name": "Tetelcingo Nahuatl",
+      "family": "Uto-Aztecan"
+    },
+    "tewa1260": {
+      "scores": {
+        "word_acc": 32.2034,
+        "morpheme_acc": 27.6596,
+        "stem_f1": 33.3333,
+        "gram_f1": 55.6701,
+        "morpheme_er": 0.6436,
+        "chrf++": 38.9106
+      },
+      "n": 17,
+      "lang_name": "Rio Grande Tewa",
+      "family": "Kiowa-Tanoan"
+    },
+    "texi1237": {
+      "scores": {
+        "word_acc": 20.9677,
+        "morpheme_acc": 18.6916,
+        "stem_f1": 17.094,
+        "gram_f1": 39.1608,
+        "morpheme_er": 0.7402,
+        "chrf++": 27.9735
+      },
+      "n": 26,
+      "lang_name": "Texistepec Popoluca",
+      "family": "Mixe-Zoque"
+    },
+    "thai1261": {
+      "scores": {
+        "word_acc": 32.0072,
+        "morpheme_acc": 31.9495,
+        "stem_f1": 37.1179,
+        "gram_f1": 79.8176,
+        "morpheme_er": 0.5827,
+        "chrf++": 47.6155
+      },
+      "n": 105,
+      "lang_name": "Thai",
+      "family": "Tai-Kadai"
+    },
+    "toho1245": {
+      "scores": {
+        "word_acc": 16.8067,
+        "morpheme_acc": 15.0376,
+        "stem_f1": 15.5844,
+        "gram_f1": 53.9326,
+        "morpheme_er": 0.7925,
+        "chrf++": 31.1642
+      },
+      "n": 24,
+      "lang_name": "Tohono O'odham",
+      "family": "Uto-Aztecan"
+    },
+    "tokp1240": {
+      "scores": {
+        "word_acc": 14.1692,
+        "morpheme_acc": 13.609,
+        "stem_f1": 15.3082,
+        "gram_f1": 37.5601,
+        "morpheme_er": 0.7634,
+        "chrf++": 13.8405
+      },
+      "n": 140,
+      "lang_name": "Tok Pisin",
+      "family": "Indo-European"
+    },
+    "tond1251": {
+      "scores": {
+        "word_acc": 9.4421,
+        "morpheme_acc": 6.9767,
+        "stem_f1": 12.1842,
+        "gram_f1": 34.6524,
+        "morpheme_er": 0.8715,
+        "chrf++": 15.3399
+      },
+      "n": 331,
+      "lang_name": "Tondano",
+      "family": "Austronesian"
+    },
+    "tong1325": {
+      "scores": {
+        "word_acc": 19.4958,
+        "morpheme_acc": 18.6795,
+        "stem_f1": 22.5738,
+        "gram_f1": 70.3671,
+        "morpheme_er": 0.755,
+        "chrf++": 26.713
+      },
+      "n": 91,
+      "lang_name": "Tonga (Tonga Islands)",
+      "family": "Austronesian"
+    },
+    "tosk1239": {
+      "scores": {
+        "word_acc": 14.6341,
+        "morpheme_acc": 16.2791,
+        "stem_f1": 18.1818,
+        "gram_f1": 76.4228,
+        "morpheme_er": 0.8797,
+        "chrf++": 29.6286
+      },
+      "n": 23,
+      "lang_name": "Northern Tosk Albanian",
+      "family": "Indo-European"
+    },
+    "toto1304": {
+      "scores": {
+        "word_acc": 9.2105,
+        "morpheme_acc": 13.6364,
+        "stem_f1": 19.9052,
+        "gram_f1": 28.3505,
+        "morpheme_er": 0.7487,
+        "chrf++": 12.4707
+      },
+      "n": 35,
+      "lang_name": "Totoli",
+      "family": "Austronesian"
+    },
+    "toto1306": {
+      "scores": {
+        "word_acc": 6.0241,
+        "morpheme_acc": 11.4943,
+        "stem_f1": 17.7419,
+        "gram_f1": 9.4488,
+        "morpheme_er": 0.7584,
+        "chrf++": 13.4591
+      },
+      "n": 32,
+      "lang_name": "Totoro",
+      "family": "Barbacoan"
+    },
+    "trin1278": {
+      "scores": {
+        "word_acc": 1.476,
+        "morpheme_acc": 3.89,
+        "stem_f1": 1.2397,
+        "gram_f1": 13.3773,
+        "morpheme_er": 0.9807,
+        "chrf++": 2.3456
+      },
+      "n": 127,
+      "lang_name": "Trinitario",
+      "family": "Arawakan"
+    },
+    "trio1238": {
+      "scores": {
+        "word_acc": 0.0,
+        "morpheme_acc": 3.8462,
+        "stem_f1": 4.0,
+        "gram_f1": 20.0,
+        "morpheme_er": 0.9667,
+        "chrf++": 5.1305
+      },
+      "n": 10,
+      "lang_name": "Trió",
+      "family": "Cariban"
+    },
+    "tsak1249": {
+      "scores": {
+        "word_acc": 19.6721,
+        "morpheme_acc": 22.2222,
+        "stem_f1": 20.0,
+        "gram_f1": 38.8571,
+        "morpheme_er": 0.7196,
+        "chrf++": 34.8518
+      },
+      "n": 14,
+      "lang_name": "Tsakhur",
+      "family": "Nakh-Daghestanian"
+    },
+    "tsou1248": {
+      "scores": {
+        "word_acc": 11.8022,
+        "morpheme_acc": 15.8416,
+        "stem_f1": 14.6667,
+        "gram_f1": 29.661,
+        "morpheme_er": 0.7771,
+        "chrf++": 18.1275
+      },
+      "n": 103,
+      "lang_name": "Tsou",
+      "family": "Austronesian"
+    },
+    "tuka1247": {
+      "scores": {
+        "word_acc": 17.4419,
+        "morpheme_acc": 25.7576,
+        "stem_f1": 34.0909,
+        "gram_f1": 32.1168,
+        "morpheme_er": 0.7109,
+        "chrf++": 31.6184
+      },
+      "n": 20,
+      "lang_name": "Tukang Besi",
+      "family": "Austronesian"
+    },
+    "tuka1249": {
+      "scores": {
+        "word_acc": 16.7832,
+        "morpheme_acc": 20.4301,
+        "stem_f1": 26.5896,
+        "gram_f1": 32.7957,
+        "morpheme_er": 0.7446,
+        "chrf++": 9.9534
+      },
+      "n": 32,
+      "lang_name": "Tukang Besi South",
+      "family": "Austronesian"
+    },
+    "turo1239": {
+      "scores": {
+        "word_acc": 5.3191,
+        "morpheme_acc": 10.687,
+        "stem_f1": 11.4286,
+        "gram_f1": 35.4331,
+        "morpheme_er": 0.7865,
+        "chrf++": 15.6227
+      },
+      "n": 16,
+      "lang_name": "Turoyo",
+      "family": "Afro-Asiatic"
+    },
+    "tver1240": {
+      "scores": {
+        "word_acc": 11.1111,
+        "morpheme_acc": 18.2796,
+        "stem_f1": 26.8293,
+        "gram_f1": 27.5,
+        "morpheme_er": 0.7524,
+        "chrf++": 21.4939
+      },
+      "n": 16,
+      "lang_name": "Tver",
+      "family": "Uralic"
+    },
+    "tzel1255": {
+      "scores": {
+        "word_acc": 4.5204,
+        "morpheme_acc": 5.9711,
+        "stem_f1": 6.8455,
+        "gram_f1": 15.6977,
+        "morpheme_er": 0.8996,
+        "chrf++": 9.2263
+      },
+      "n": 229,
+      "lang_name": "Tzeltal, Bachajón",
+      "family": "Bookkeeping"
+    },
+    "tzot1259": {
+      "scores": {
+        "word_acc": 0.0,
+        "morpheme_acc": 3.7037,
+        "stem_f1": 3.3898,
+        "gram_f1": 7.3171,
+        "morpheme_er": 0.9611,
+        "chrf++": 6.3142
+      },
+      "n": 10,
+      "lang_name": "Tzotzil",
+      "family": "Mayan"
+    },
+    "tzot1262": {
+      "scores": {
+        "word_acc": 2.7778,
+        "morpheme_acc": 7.9365,
+        "stem_f1": 4.5455,
+        "gram_f1": 14.9254,
+        "morpheme_er": 0.85,
+        "chrf++": 4.7484
+      },
+      "n": 10,
+      "lang_name": "Tzotzil, Chamula",
+      "family": "Bookkeeping"
+    },
+    "tzot1264": {
+      "scores": {
+        "word_acc": 0.0,
+        "morpheme_acc": 2.2727,
+        "stem_f1": 2.0,
+        "gram_f1": 9.2105,
+        "morpheme_er": 0.97,
+        "chrf++": 4.624
+      },
+      "n": 10,
+      "lang_name": "Tzotzil, Zinacantán",
+      "family": "Bookkeeping"
+    },
+    "udih1248": {
+      "scores": {
+        "word_acc": 1.0101,
+        "morpheme_acc": 3.5354,
+        "stem_f1": 5.5556,
+        "gram_f1": 7.2022,
+        "morpheme_er": 0.9142,
+        "chrf++": 7.2176
+      },
+      "n": 26,
+      "lang_name": "Udihe",
+      "family": "Tungusic"
+    },
+    "udii1243": {
+      "scores": {
+        "word_acc": 1.8789,
+        "morpheme_acc": 5.4211,
+        "stem_f1": 7.7419,
+        "gram_f1": 8.3516,
+        "morpheme_er": 0.9123,
+        "chrf++": 8.2983
+      },
+      "n": 119,
+      "lang_name": "Udi",
+      "family": "Nakh-Daghestanian"
+    },
+    "udmu1245": {
+      "scores": {
+        "word_acc": 5.9055,
+        "morpheme_acc": 10.2679,
+        "stem_f1": 18.8172,
+        "gram_f1": 12.9199,
+        "morpheme_er": 0.8144,
+        "chrf++": 9.6568
+      },
+      "n": 82,
+      "lang_name": "Udmurt",
+      "family": "Uralic"
+    },
+    "uigh1240": {
+      "scores": {
+        "word_acc": 22.7273,
+        "morpheme_acc": 9.8901,
+        "stem_f1": 15.0,
+        "gram_f1": 11.1801,
+        "morpheme_er": 0.7652,
+        "chrf++": 40.4887
+      },
+      "n": 11,
+      "lang_name": "Uighur",
+      "family": "Turkic"
+    },
+    "ukra1253": {
+      "scores": {
+        "word_acc": 4.2857,
+        "morpheme_acc": 8.0,
+        "stem_f1": 6.2992,
+        "gram_f1": 81.4815,
+        "morpheme_er": 0.8361,
+        "chrf++": 25.9235
+      },
+      "n": 17,
+      "lang_name": "Ukrainian",
+      "family": "Indo-European"
+    },
+    "uppe1455": {
+      "scores": {
+        "word_acc": 4.9505,
+        "morpheme_acc": 6.7606,
+        "stem_f1": 8.8757,
+        "gram_f1": 32.0924,
+        "morpheme_er": 0.8506,
+        "chrf++": 9.5487
+      },
+      "n": 47,
+      "lang_name": "Upper Guinea Crioulo",
+      "family": "Indo-European"
+    },
+    "urdu1245": {
+      "scores": {
+        "word_acc": 10.4839,
+        "morpheme_acc": 16.2921,
+        "stem_f1": 16.9492,
+        "gram_f1": 38.0,
+        "morpheme_er": 0.8215,
+        "chrf++": 26.373
+      },
+      "n": 34,
+      "lang_name": "Urdu",
+      "family": "Indo-European"
+    },
+    "urub1250": {
+      "scores": {
+        "word_acc": 4.065,
+        "morpheme_acc": 5.919,
+        "stem_f1": 6.0759,
+        "gram_f1": 25.2912,
+        "morpheme_er": 0.8774,
+        "chrf++": 6.6435
+      },
+      "n": 30,
+      "lang_name": "Urubú-Kaapor",
+      "family": "Tupian"
+    },
+    "usan1239": {
+      "scores": {
+        "word_acc": 5.7971,
+        "morpheme_acc": 21.374,
+        "stem_f1": 29.7143,
+        "gram_f1": 14.7059,
+        "morpheme_er": 0.6222,
+        "chrf++": 16.9048
+      },
+      "n": 30,
+      "lang_name": "Usan",
+      "family": "Nuclear Trans New Guinea"
+    },
+    "valm1241": {
+      "scores": {
+        "word_acc": 5.3957,
+        "morpheme_acc": 7.7108,
+        "stem_f1": 9.4708,
+        "gram_f1": 31.0502,
+        "morpheme_er": 0.9012,
+        "chrf++": 5.2753
+      },
+      "n": 62,
+      "lang_name": "Walman",
+      "family": "Nuclear Torricelli"
+    },
+    "vend1245": {
+      "scores": {
+        "word_acc": 39.0244,
+        "morpheme_acc": 44.2857,
+        "stem_f1": 55.1724,
+        "gram_f1": 54.0541,
+        "morpheme_er": 0.5669,
+        "chrf++": 50.7312
+      },
+      "n": 10,
+      "lang_name": "Venda",
+      "family": "Atlantic-Congo"
+    },
+    "vene1258": {
+      "scores": {
+        "word_acc": 29.0541,
+        "morpheme_acc": 32.9341,
+        "stem_f1": 38.1679,
+        "gram_f1": 62.6335,
+        "morpheme_er": 0.5476,
+        "chrf++": 49.8999
+      },
+      "n": 29,
+      "lang_name": "Venetian",
+      "family": "Indo-European"
+    },
+    "vera1241": {
+      "scores": {
+        "word_acc": 4.6473,
+        "morpheme_acc": 4.6176,
+        "stem_f1": 4.2388,
+        "gram_f1": 33.5224,
+        "morpheme_er": 0.9133,
+        "chrf++": 6.2935
+      },
+      "n": 455,
+      "lang_name": "Vera'a",
+      "family": "Austronesian"
+    },
+    "viet1252": {
+      "scores": {
+        "word_acc": 25.0712,
+        "morpheme_acc": 25.2841,
+        "stem_f1": 28.8026,
+        "gram_f1": 82.8729,
+        "morpheme_er": 0.6255,
+        "chrf++": 24.5857
+      },
+      "n": 63,
+      "lang_name": "Vietnamese",
+      "family": "Austroasiatic"
+    },
+    "vinc1243": {
+      "scores": {
+        "word_acc": 16.3763,
+        "morpheme_acc": 12.2159,
+        "stem_f1": 16.5,
+        "gram_f1": 30.8661,
+        "morpheme_er": 0.7373,
+        "chrf++": 21.4246
+      },
+      "n": 46,
+      "lang_name": "Vincentian Creole English",
+      "family": "Indo-European"
+    },
+    "vlaa1240": {
+      "scores": {
+        "word_acc": 23.2558,
+        "morpheme_acc": 20.9251,
+        "stem_f1": 22.2766,
+        "gram_f1": 72.4902,
+        "morpheme_er": 0.6405,
+        "chrf++": 50.0239
+      },
+      "n": 57,
+      "lang_name": "Western Flemish",
+      "family": "Indo-European"
+    },
+    "voro1241": {
+      "scores": {
+        "word_acc": 3.2258,
+        "morpheme_acc": 8.6022,
+        "stem_f1": 14.433,
+        "gram_f1": 16.0,
+        "morpheme_er": 0.9179,
+        "chrf++": 10.0994
+      },
+      "n": 19,
+      "lang_name": "Võro-Mulgi-Tartu",
+      "family": "Uralic"
+    },
+    "wamb1258": {
+      "scores": {
+        "word_acc": 18.1818,
+        "morpheme_acc": 21.7949,
+        "stem_f1": 27.3684,
+        "gram_f1": 38.0952,
+        "morpheme_er": 0.7755,
+        "chrf++": 26.9565
+      },
+      "n": 14,
+      "lang_name": "Wambayan",
+      "family": "Mirndi"
+    },
+    "wapp1239": {
+      "scores": {
+        "word_acc": 12.0482,
+        "morpheme_acc": 16.5354,
+        "stem_f1": 14.1414,
+        "gram_f1": 33.0645,
+        "morpheme_er": 0.6877,
+        "chrf++": 20.117
+      },
+      "n": 17,
+      "lang_name": "Wappo",
+      "family": "Yuki-Wappo"
+    },
+    "wara1294": {
+      "scores": {
+        "word_acc": 3.4156,
+        "morpheme_acc": 6.1503,
+        "stem_f1": 4.8507,
+        "gram_f1": 18.2452,
+        "morpheme_er": 0.9092,
+        "chrf++": 7.1587
+      },
+      "n": 130,
+      "lang_name": "Anta-Komnzo-Wára-Wérè-Kémä",
+      "family": "Yam"
+    },
+    "warl1254": {
+      "scores": {
+        "word_acc": 2.192,
+        "morpheme_acc": 7.6982,
+        "stem_f1": 8.3801,
+        "gram_f1": 15.5033,
+        "morpheme_er": 0.884,
+        "chrf++": 9.2537
+      },
+      "n": 304,
+      "lang_name": "Warlpiri",
+      "family": "Pama-Nyungan"
+    },
+    "west1760": {
+      "scores": {
+        "word_acc": 9.7561,
+        "morpheme_acc": 11.4504,
+        "stem_f1": 18.1818,
+        "gram_f1": 28.2723,
+        "morpheme_er": 0.8399,
+        "chrf++": 19.9478
+      },
+      "n": 26,
+      "lang_name": "Courland Livonian",
+      "family": "Uralic"
+    },
+    "west2369": {
+      "scores": {
+        "word_acc": 6.7898,
+        "morpheme_acc": 10.0262,
+        "stem_f1": 12.538,
+        "gram_f1": 22.7474,
+        "morpheme_er": 0.788,
+        "chrf++": 25.3904
+      },
+      "n": 382,
+      "lang_name": "Western Farsi",
+      "family": "Indo-European"
+    },
+    "west2391": {
+      "scores": {
+        "word_acc": 10.9756,
+        "morpheme_acc": 14.1732,
+        "stem_f1": 17.7778,
+        "gram_f1": 24.3655,
+        "morpheme_er": 0.8095,
+        "chrf++": 23.0032
+      },
+      "n": 24,
+      "lang_name": "West Vod",
+      "family": "Uralic"
+    },
+    "west2635": {
+      "scores": {
+        "word_acc": 28.9474,
+        "morpheme_acc": 27.6018,
+        "stem_f1": 26.087,
+        "gram_f1": 35.3211,
+        "morpheme_er": 0.6965,
+        "chrf++": 46.818
+      },
+      "n": 27,
+      "lang_name": "Akateko",
+      "family": "Mayan"
+    },
+    "west2863": {
+      "scores": {
+        "word_acc": 21.0,
+        "morpheme_acc": 21.0,
+        "stem_f1": 22.3464,
+        "gram_f1": 88.6228,
+        "morpheme_er": 0.5652,
+        "chrf++": 44.7549
+      },
+      "n": 13,
+      "lang_name": "Western Frisian (Retired)",
+      "family": "Bookkeeping"
+    },
+    "yaku1245": {
+      "scores": {
+        "word_acc": 17.3575,
+        "morpheme_acc": 15.7754,
+        "stem_f1": 17.2195,
+        "gram_f1": 47.1772,
+        "morpheme_er": 0.7869,
+        "chrf++": 19.3711
+      },
+      "n": 314,
+      "lang_name": "Sakha",
+      "family": "Turkic"
+    },
+    "yami1254": {
+      "scores": {
+        "word_acc": 24.0838,
+        "morpheme_acc": 24.3802,
+        "stem_f1": 25.8953,
+        "gram_f1": 49.5987,
+        "morpheme_er": 0.7726,
+        "chrf++": 13.0394
+      },
+      "n": 52,
+      "lang_name": "Yami",
+      "family": "Austronesian"
+    },
+    "yaqu1251": {
+      "scores": {
+        "word_acc": 8.2972,
+        "morpheme_acc": 10.2024,
+        "stem_f1": 12.0464,
+        "gram_f1": 23.6305,
+        "morpheme_er": 0.8059,
+        "chrf++": 31.6424
+      },
+      "n": 306,
+      "lang_name": "Yaqui",
+      "family": "Uto-Aztecan"
+    },
+    "yaul1241": {
+      "scores": {
+        "word_acc": 8.3665,
+        "morpheme_acc": 8.8009,
+        "stem_f1": 7.5967,
+        "gram_f1": 29.531,
+        "morpheme_er": 0.8024,
+        "chrf++": 8.6939
+      },
+      "n": 303,
+      "lang_name": "Ulwa (Papua New Guinea)",
+      "family": "Keram"
+    },
+    "yecu1235": {
+      "scores": {
+        "word_acc": 0.0,
+        "morpheme_acc": 10.9375,
+        "stem_f1": 0,
+        "gram_f1": 31.0345,
+        "morpheme_er": 0.9113,
+        "chrf++": 8.4068
+      },
+      "n": 11,
+      "lang_name": "Yecuatla Totonac",
+      "family": "Totonacan"
+    },
+    "yima1244": {
+      "scores": {
+        "word_acc": 21.0863,
+        "morpheme_acc": 22.2749,
+        "stem_f1": 18.6047,
+        "gram_f1": 43.508,
+        "morpheme_er": 0.671,
+        "chrf++": 37.5159
+      },
+      "n": 75,
+      "lang_name": "Yimas-Arafundi-Pidgin",
+      "family": "Pidgin"
+    },
+    "yong1288": {
+      "scores": {
+        "word_acc": 6.9982,
+        "morpheme_acc": 6.9149,
+        "stem_f1": 7.6642,
+        "gram_f1": 45.3167,
+        "morpheme_er": 0.8824,
+        "chrf++": 10.4654
+      },
+      "n": 109,
+      "lang_name": "Yongning Na",
+      "family": "Sino-Tibetan"
+    },
+    "yoru1245": {
+      "scores": {
+        "word_acc": 40.327,
+        "morpheme_acc": 40.0,
+        "stem_f1": 44.4444,
+        "gram_f1": 78.0269,
+        "morpheme_er": 0.5184,
+        "chrf++": 44.9058
+      },
+      "n": 73,
+      "lang_name": "Yoruba",
+      "family": "Atlantic-Congo"
+    },
+    "yuca1254": {
+      "scores": {
+        "word_acc": 2.1532,
+        "morpheme_acc": 2.7133,
+        "stem_f1": 2.3379,
+        "gram_f1": 17.9098,
+        "morpheme_er": 0.9322,
+        "chrf++": 4.3236
+      },
+      "n": 349,
+      "lang_name": "Yucatec Maya",
+      "family": "Mayan"
+    },
+    "yuec1235": {
+      "scores": {
+        "word_acc": 10.5572,
+        "morpheme_acc": 11.9896,
+        "stem_f1": 13.806,
+        "gram_f1": 58.4178,
+        "morpheme_er": 0.7418,
+        "chrf++": 29.8738
+      },
+      "n": 173,
+      "lang_name": "Yue Chinese",
+      "family": "Sino-Tibetan"
+    },
+    "zoro1242": {
+      "scores": {
+        "word_acc": 47.5,
+        "morpheme_acc": 40.3509,
+        "stem_f1": 36.9565,
+        "gram_f1": 78.8732,
+        "morpheme_er": 0.4469,
+        "chrf++": 57.0884
+      },
+      "n": 11,
+      "lang_name": "Zoroastrian Yazdi",
+      "family": "Indo-European"
+    },
+    "zulu1248": {
+      "scores": {
+        "word_acc": 6.4639,
+        "morpheme_acc": 7.554,
+        "stem_f1": 7.6923,
+        "gram_f1": 19.9513,
+        "morpheme_er": 0.8893,
+        "chrf++": 7.6179
+      },
+      "n": 78,
+      "lang_name": "Zulu",
+      "family": "Atlantic-Congo"
+    }
+  },
+  "per_family": {
+    "Abkhaz-Adyge": {
+      "scores": {
+        "word_acc": 8.7209,
+        "morpheme_acc": 15.7998,
+        "stem_f1": 22.8571,
+        "gram_f1": 18.6834,
+        "morpheme_er": 0.7926,
+        "chrf++": 15.5435
+      },
+      "n": 125,
+      "n_langs": 3
+    },
+    "Timor-Alor-Pantar": {
+      "scores": {
+        "word_acc": 8.0,
+        "morpheme_acc": 10.0327,
+        "stem_f1": 8.4848,
+        "gram_f1": 33.7324,
+        "morpheme_er": 0.8409,
+        "chrf++": 6.6962
+      },
+      "n": 134,
+      "n_langs": 3
+    },
+    "Austronesian": {
+      "scores": {
+        "word_acc": 7.777,
+        "morpheme_acc": 6.5308,
+        "stem_f1": 8.9362,
+        "gram_f1": 32.3185,
+        "morpheme_er": 0.8646,
+        "chrf++": 11.0722
+      },
+      "n": 8471,
+      "n_langs": 39
+    },
+    "Indo-European": {
+      "scores": {
+        "word_acc": 17.6701,
+        "morpheme_acc": 16.5622,
+        "stem_f1": 20.1251,
+        "gram_f1": 55.1766,
+        "morpheme_er": 0.7362,
+        "chrf++": 23.8584
+      },
+      "n": 14076,
+      "n_langs": 90
+    },
+    "aika": {
+      "scores": {
+        "word_acc": 0.9524,
+        "morpheme_acc": 4.7292,
+        "stem_f1": 6.2447,
+        "gram_f1": 7.0297,
+        "morpheme_er": 0.9353,
+        "chrf++": 9.1636
+      },
+      "n": 138,
+      "n_langs": 1
+    },
+    "Bosavi": {
+      "scores": {
+        "word_acc": 3.6585,
+        "morpheme_acc": 7.3171,
+        "stem_f1": 11.215,
+        "gram_f1": 23.2143,
+        "morpheme_er": 0.901,
+        "chrf++": 10.4543
+      },
+      "n": 23,
+      "n_langs": 1
+    },
+    "Ainu": {
+      "scores": {
+        "word_acc": 3.3589,
+        "morpheme_acc": 4.0344,
+        "stem_f1": 3.0185,
+        "gram_f1": 27.0842,
+        "morpheme_er": 0.9339,
+        "chrf++": 5.9505
+      },
+      "n": 2000,
+      "n_langs": 1
+    },
+    "ainu": {
+      "scores": {
+        "word_acc": 6.0606,
+        "morpheme_acc": 5.7692,
+        "stem_f1": 8.0,
+        "gram_f1": 19.7531,
+        "morpheme_er": 0.9324,
+        "chrf++": 10.4722
+      },
+      "n": 10,
+      "n_langs": 1
+    },
+    "Atlantic-Congo": {
+      "scores": {
+        "word_acc": 9.7219,
+        "morpheme_acc": 9.3709,
+        "stem_f1": 11.8357,
+        "gram_f1": 22.532,
+        "morpheme_er": 0.8397,
+        "chrf++": 9.0527
+      },
+      "n": 6890,
+      "n_langs": 41
+    },
+    "Sepik": {
+      "scores": {
+        "word_acc": 4.1667,
+        "morpheme_acc": 14.6154,
+        "stem_f1": 14.7368,
+        "gram_f1": 22.9665,
+        "morpheme_er": 0.8021,
+        "chrf++": 13.0534
+      },
+      "n": 18,
+      "n_langs": 1
+    },
+    "Nuclear Trans New Guinea": {
+      "scores": {
+        "word_acc": 4.6256,
+        "morpheme_acc": 5.6468,
+        "stem_f1": 6.7064,
+        "gram_f1": 22.8248,
+        "morpheme_er": 0.8429,
+        "chrf++": 16.2615
+      },
+      "n": 1715,
+      "n_langs": 4
+    },
+    "Afro-Asiatic": {
+      "scores": {
+        "word_acc": 7.8496,
+        "morpheme_acc": 7.944,
+        "stem_f1": 10.2505,
+        "gram_f1": 39.0446,
+        "morpheme_er": 0.8583,
+        "chrf++": 14.5554
+      },
+      "n": 4607,
+      "n_langs": 22
+    },
+    "Algic": {
+      "scores": {
+        "word_acc": 4.5324,
+        "morpheme_acc": 5.3619,
+        "stem_f1": 6.6599,
+        "gram_f1": 17.2678,
+        "morpheme_er": 0.9407,
+        "chrf++": 5.466
+      },
+      "n": 2520,
+      "n_langs": 6
+    },
+    "Kartvelian": {
+      "scores": {
+        "word_acc": 7.9317,
+        "morpheme_acc": 10.5609,
+        "stem_f1": 13.0014,
+        "gram_f1": 21.3314,
+        "morpheme_er": 0.8496,
+        "chrf++": 9.4253
+      },
+      "n": 309,
+      "n_langs": 2
+    },
+    "Nakh-Daghestanian": {
+      "scores": {
+        "word_acc": 1.5868,
+        "morpheme_acc": 3.1149,
+        "stem_f1": 4.397,
+        "gram_f1": 12.9763,
+        "morpheme_er": 0.9267,
+        "chrf++": 10.6395
+      },
+      "n": 3828,
+      "n_langs": 11
+    },
+    "Central Sudanic": {
+      "scores": {
+        "word_acc": 32.3529,
+        "morpheme_acc": 32.9412,
+        "stem_f1": 35.1145,
+        "gram_f1": 55.1181,
+        "morpheme_er": 0.5383,
+        "chrf++": 43.6409
+      },
+      "n": 10,
+      "n_langs": 1
+    },
+    "Blue Nile Mao": {
+      "scores": {
+        "word_acc": 2.8369,
+        "morpheme_acc": 6.9048,
+        "stem_f1": 11.7647,
+        "gram_f1": 7.3718,
+        "morpheme_er": 0.7315,
+        "chrf++": 19.4063
+      },
+      "n": 65,
+      "n_langs": 1
+    },
+    "Mongolic-Khitan": {
+      "scores": {
+        "word_acc": 16.4748,
+        "morpheme_acc": 15.0252,
+        "stem_f1": 18.1581,
+        "gram_f1": 29.8476,
+        "morpheme_er": 0.6694,
+        "chrf++": 29.9597
+      },
+      "n": 220,
+      "n_langs": 4
+    },
+    "basq": {
+      "scores": {
+        "word_acc": 5.0109,
+        "morpheme_acc": 4.4912,
+        "stem_f1": 6.8878,
+        "gram_f1": 27.6975,
+        "morpheme_er": 0.8843,
+        "chrf++": 16.733
+      },
+      "n": 194,
+      "n_langs": 1
+    },
+    "Sino-Tibetan": {
+      "scores": {
+        "word_acc": 6.1493,
+        "morpheme_acc": 5.5644,
+        "stem_f1": 8.5636,
+        "gram_f1": 24.7522,
+        "morpheme_er": 0.8824,
+        "chrf++": 7.032
+      },
+      "n": 6216,
+      "n_langs": 13
+    },
+    "Boran": {
+      "scores": {
+        "word_acc": 1.4446,
+        "morpheme_acc": 3.2371,
+        "stem_f1": 4.0627,
+        "gram_f1": 13.0889,
+        "morpheme_er": 0.9754,
+        "chrf++": 4.4927
+      },
+      "n": 443,
+      "n_langs": 1
+    },
+    "Iroquoian": {
+      "scores": {
+        "word_acc": 0.6005,
+        "morpheme_acc": 8.2031,
+        "stem_f1": 9.6706,
+        "gram_f1": 9.4942,
+        "morpheme_er": 0.8463,
+        "chrf++": 11.9705
+      },
+      "n": 2000,
+      "n_langs": 1
+    },
+    "Uralic": {
+      "scores": {
+        "word_acc": 5.3214,
+        "morpheme_acc": 6.8649,
+        "stem_f1": 10.5562,
+        "gram_f1": 19.0266,
+        "morpheme_er": 0.8821,
+        "chrf++": 17.3976
+      },
+      "n": 6622,
+      "n_langs": 29
+    },
+    "Eskimo-Aleut": {
+      "scores": {
+        "word_acc": 4.8093,
+        "morpheme_acc": 9.1623,
+        "stem_f1": 10.9223,
+        "gram_f1": 18.1622,
+        "morpheme_er": 0.8571,
+        "chrf++": 11.6133
+      },
+      "n": 220,
+      "n_langs": 3
+    },
+    "Muskogean": {
+      "scores": {
+        "word_acc": 15.2174,
+        "morpheme_acc": 20.8672,
+        "stem_f1": 28.6364,
+        "gram_f1": 28.5714,
+        "morpheme_er": 0.7329,
+        "chrf++": 16.6264
+      },
+      "n": 63,
+      "n_langs": 3
+    },
+    "Mayan": {
+      "scores": {
+        "word_acc": 6.0215,
+        "morpheme_acc": 7.4057,
+        "stem_f1": 6.3613,
+        "gram_f1": 21.4334,
+        "morpheme_er": 0.8565,
+        "chrf++": 7.9802
+      },
+      "n": 532,
+      "n_langs": 7
+    },
+    "Chukotko-Kamchatkan": {
+      "scores": {
+        "word_acc": 4.4444,
+        "morpheme_acc": 11.1922,
+        "stem_f1": 18.4615,
+        "gram_f1": 14.5867,
+        "morpheme_er": 0.8494,
+        "chrf++": 10.5763
+      },
+      "n": 69,
+      "n_langs": 1
+    },
+    "Siouan": {
+      "scores": {
+        "word_acc": 25.3333,
+        "morpheme_acc": 26.8511,
+        "stem_f1": 31.9234,
+        "gram_f1": 37.8251,
+        "morpheme_er": 0.6176,
+        "chrf++": 28.8623
+      },
+      "n": 145,
+      "n_langs": 5
+    },
+    "Uto-Aztecan": {
+      "scores": {
+        "word_acc": 6.0199,
+        "morpheme_acc": 7.9254,
+        "stem_f1": 9.8612,
+        "gram_f1": 22.848,
+        "morpheme_er": 0.8561,
+        "chrf++": 17.2968
+      },
+      "n": 775,
+      "n_langs": 5
+    },
+    "Quechuan": {
+      "scores": {
+        "word_acc": 9.0698,
+        "morpheme_acc": 14.9202,
+        "stem_f1": 15.7296,
+        "gram_f1": 27.771,
+        "morpheme_er": 0.7653,
+        "chrf++": 17.8407
+      },
+      "n": 237,
+      "n_langs": 4
+    },
+    "Mande": {
+      "scores": {
+        "word_acc": 6.8935,
+        "morpheme_acc": 5.2281,
+        "stem_f1": 4.6493,
+        "gram_f1": 38.2289,
+        "morpheme_er": 0.9265,
+        "chrf++": 3.5831
+      },
+      "n": 919,
+      "n_langs": 2
+    },
+    "Pama-Nyungan": {
+      "scores": {
+        "word_acc": 4.1667,
+        "morpheme_acc": 9.0025,
+        "stem_f1": 9.7611,
+        "gram_f1": 20.1652,
+        "morpheme_er": 0.8619,
+        "chrf++": 10.3949
+      },
+      "n": 383,
+      "n_langs": 5
+    },
+    "Nilotic": {
+      "scores": {
+        "word_acc": 26.5714,
+        "morpheme_acc": 28.9242,
+        "stem_f1": 26.4856,
+        "gram_f1": 49.1453,
+        "morpheme_er": 0.5949,
+        "chrf++": 40.6017
+      },
+      "n": 103,
+      "n_langs": 2
+    },
+    "Mirndi": {
+      "scores": {
+        "word_acc": 3.271,
+        "morpheme_acc": 5.6818,
+        "stem_f1": 6.1096,
+        "gram_f1": 16.3432,
+        "morpheme_er": 0.9228,
+        "chrf++": 5.9602
+      },
+      "n": 114,
+      "n_langs": 2
+    },
+    "Athabaskan-Eyak-Tlingit": {
+      "scores": {
+        "word_acc": 16.9811,
+        "morpheme_acc": 16.9399,
+        "stem_f1": 21.4876,
+        "gram_f1": 32.5792,
+        "morpheme_er": 0.8118,
+        "chrf++": 17.3282
+      },
+      "n": 79,
+      "n_langs": 2
+    },
+    "Turkic": {
+      "scores": {
+        "word_acc": 2.9644,
+        "morpheme_acc": 5.1337,
+        "stem_f1": 7.4444,
+        "gram_f1": 15.764,
+        "morpheme_er": 0.9089,
+        "chrf++": 14.1812
+      },
+      "n": 3137,
+      "n_langs": 6
+    },
+    "Tungusic": {
+      "scores": {
+        "word_acc": 2.4838,
+        "morpheme_acc": 5.0981,
+        "stem_f1": 6.5028,
+        "gram_f1": 12.8741,
+        "morpheme_er": 0.9139,
+        "chrf++": 19.7483
+      },
+      "n": 2054,
+      "n_langs": 3
+    },
+    "Pidgin": {
+      "scores": {
+        "word_acc": 25.4104,
+        "morpheme_acc": 27.1683,
+        "stem_f1": 28.7754,
+        "gram_f1": 49.9576,
+        "morpheme_er": 0.608,
+        "chrf++": 35.7255
+      },
+      "n": 268,
+      "n_langs": 4
+    },
+    "Tsimshian": {
+      "scores": {
+        "word_acc": 2.8169,
+        "morpheme_acc": 5.3044,
+        "stem_f1": 4.2269,
+        "gram_f1": 13.8882,
+        "morpheme_er": 0.898,
+        "chrf++": 6.1717
+      },
+      "n": 113,
+      "n_langs": 1
+    },
+    "Tucanoan": {
+      "scores": {
+        "word_acc": 0.0,
+        "morpheme_acc": 2.7178,
+        "stem_f1": 2.5591,
+        "gram_f1": 4.8853,
+        "morpheme_er": 0.9533,
+        "chrf++": 2.9374
+      },
+      "n": 130,
+      "n_langs": 1
+    },
+    "Otomanguean": {
+      "scores": {
+        "word_acc": 26.9767,
+        "morpheme_acc": 25.5892,
+        "stem_f1": 29.8056,
+        "gram_f1": 48.1481,
+        "morpheme_er": 0.5511,
+        "chrf++": 38.7762
+      },
+      "n": 51,
+      "n_langs": 2
+    },
+    "Gunwinyguan": {
+      "scores": {
+        "word_acc": 4.6296,
+        "morpheme_acc": 6.9264,
+        "stem_f1": 6.6667,
+        "gram_f1": 17.1206,
+        "morpheme_er": 0.8571,
+        "chrf++": 10.3002
+      },
+      "n": 39,
+      "n_langs": 2
+    },
+    "Mixed Language": {
+      "scores": {
+        "word_acc": 13.8269,
+        "morpheme_acc": 16.2391,
+        "stem_f1": 18.4463,
+        "gram_f1": 30.5356,
+        "morpheme_er": 0.813,
+        "chrf++": 18.9141
+      },
+      "n": 420,
+      "n_langs": 2
+    },
+    "Salishan": {
+      "scores": {
+        "word_acc": 31.068,
+        "morpheme_acc": 26.5823,
+        "stem_f1": 30.4878,
+        "gram_f1": 43.1655,
+        "morpheme_er": 0.6543,
+        "chrf++": 41.809
+      },
+      "n": 22,
+      "n_langs": 1
+    },
+    "Kuliak": {
+      "scores": {
+        "word_acc": 12.7273,
+        "morpheme_acc": 16.8831,
+        "stem_f1": 22.2222,
+        "gram_f1": 45.3608,
+        "morpheme_er": 0.8143,
+        "chrf++": 33.0172
+      },
+      "n": 21,
+      "n_langs": 1
+    },
+    "iton": {
+      "scores": {
+        "word_acc": 12.5984,
+        "morpheme_acc": 9.9206,
+        "stem_f1": 17.3077,
+        "gram_f1": 10.9015,
+        "morpheme_er": 0.8922,
+        "chrf++": 11.9029
+      },
+      "n": 35,
+      "n_langs": 1
+    },
+    "Ijoid": {
+      "scores": {
+        "word_acc": 24.2857,
+        "morpheme_acc": 23.9234,
+        "stem_f1": 30.4965,
+        "gram_f1": 43.4783,
+        "morpheme_er": 0.5981,
+        "chrf++": 42.2686
+      },
+      "n": 36,
+      "n_langs": 1
+    },
+    "Bookkeeping": {
+      "scores": {
+        "word_acc": 6.3943,
+        "morpheme_acc": 7.1192,
+        "stem_f1": 9.4198,
+        "gram_f1": 19.8154,
+        "morpheme_er": 0.8771,
+        "chrf++": 10.6815
+      },
+      "n": 272,
+      "n_langs": 5
+    },
+    "Koreanic": {
+      "scores": {
+        "word_acc": 1.7172,
+        "morpheme_acc": 5.7095,
+        "stem_f1": 8.5926,
+        "gram_f1": 16.3576,
+        "morpheme_er": 0.8967,
+        "chrf++": 9.0287
+      },
+      "n": 3300,
+      "n_langs": 2
+    },
+    "kajt": {
+      "scores": {
+        "word_acc": 1.556,
+        "morpheme_acc": 3.0354,
+        "stem_f1": 4.0392,
+        "gram_f1": 7.3651,
+        "morpheme_er": 0.9564,
+        "chrf++": 4.1958
+      },
+      "n": 996,
+      "n_langs": 1
+    },
+    "West Bomberai": {
+      "scores": {
+        "word_acc": 4.6966,
+        "morpheme_acc": 5.5094,
+        "stem_f1": 7.9444,
+        "gram_f1": 30.691,
+        "morpheme_er": 0.8909,
+        "chrf++": 8.0825
+      },
+      "n": 472,
+      "n_langs": 1
+    },
+    "Tangkic": {
+      "scores": {
+        "word_acc": 2.381,
+        "morpheme_acc": 5.7803,
+        "stem_f1": 9.6154,
+        "gram_f1": 14.7766,
+        "morpheme_er": 0.8924,
+        "chrf++": 8.4097
+      },
+      "n": 39,
+      "n_langs": 1
+    },
+    "Yeniseian": {
+      "scores": {
+        "word_acc": 7.5342,
+        "morpheme_acc": 7.6923,
+        "stem_f1": 9.5238,
+        "gram_f1": 13.0217,
+        "morpheme_er": 0.8601,
+        "chrf++": 11.1721
+      },
+      "n": 31,
+      "n_langs": 1
+    },
+    "Yam": {
+      "scores": {
+        "word_acc": 4.0237,
+        "morpheme_acc": 4.247,
+        "stem_f1": 5.812,
+        "gram_f1": 42.0137,
+        "morpheme_er": 0.954,
+        "chrf++": 12.1224
+      },
+      "n": 2130,
+      "n_langs": 2
+    },
+    "Songhay": {
+      "scores": {
+        "word_acc": 25.0,
+        "morpheme_acc": 22.9358,
+        "stem_f1": 23.2558,
+        "gram_f1": 50.5747,
+        "morpheme_er": 0.7018,
+        "chrf++": 35.9285
+      },
+      "n": 17,
+      "n_langs": 1
+    },
+    "Kadugli-Krongo": {
+      "scores": {
+        "word_acc": 14.2857,
+        "morpheme_acc": 43.3333,
+        "stem_f1": 48.1481,
+        "gram_f1": 0,
+        "morpheme_er": 0.5303,
+        "chrf++": 60.1908
+      },
+      "n": 11,
+      "n_langs": 1
+    },
+    "Cochimi-Yuman": {
+      "scores": {
+        "word_acc": 15.3846,
+        "morpheme_acc": 18.8088,
+        "stem_f1": 19.5,
+        "gram_f1": 30.0,
+        "morpheme_er": 0.7821,
+        "chrf++": 11.6934
+      },
+      "n": 50,
+      "n_langs": 3
+    },
+    "kute": {
+      "scores": {
+        "word_acc": 6.8063,
+        "morpheme_acc": 12.2563,
+        "stem_f1": 16.0772,
+        "gram_f1": 17.8151,
+        "morpheme_er": 0.8116,
+        "chrf++": 14.2979
+      },
+      "n": 60,
+      "n_langs": 1
+    },
+    "kwaz": {
+      "scores": {
+        "word_acc": 1.5544,
+        "morpheme_acc": 3.9535,
+        "stem_f1": 6.4935,
+        "gram_f1": 5.2434,
+        "morpheme_er": 0.9474,
+        "chrf++": 4.2169
+      },
+      "n": 43,
+      "n_langs": 1
+    },
+    "Araucanian": {
+      "scores": {
+        "word_acc": 7.6923,
+        "morpheme_acc": 8.5561,
+        "stem_f1": 12.2896,
+        "gram_f1": 16.4408,
+        "morpheme_er": 0.8185,
+        "chrf++": 22.2385
+      },
+      "n": 133,
+      "n_langs": 1
+    },
+    "Pano-Tacanan": {
+      "scores": {
+        "word_acc": 3.125,
+        "morpheme_acc": 6.7143,
+        "stem_f1": 7.8431,
+        "gram_f1": 16.655,
+        "morpheme_er": 0.9078,
+        "chrf++": 6.0079
+      },
+      "n": 96,
+      "n_langs": 2
+    },
+    "Cariban": {
+      "scores": {
+        "word_acc": 0.7586,
+        "morpheme_acc": 3.9106,
+        "stem_f1": 3.4783,
+        "gram_f1": 10.7067,
+        "morpheme_er": 0.9415,
+        "chrf++": 2.6195
+      },
+      "n": 354,
+      "n_langs": 2
+    },
+    "mose": {
+      "scores": {
+        "word_acc": 5.6604,
+        "morpheme_acc": 7.1429,
+        "stem_f1": 15.625,
+        "gram_f1": 15.0,
+        "morpheme_er": 0.8112,
+        "chrf++": 20.8332
+      },
+      "n": 11,
+      "n_langs": 1
+    },
+    "Khoe-Kwadi": {
+      "scores": {
+        "word_acc": 15.0376,
+        "morpheme_acc": 23.7569,
+        "stem_f1": 29.1391,
+        "gram_f1": 39.2045,
+        "morpheme_er": 0.7496,
+        "chrf++": 27.8558
+      },
+      "n": 31,
+      "n_langs": 1
+    },
+    "Sahaptian": {
+      "scores": {
+        "word_acc": 4.9645,
+        "morpheme_acc": 9.854,
+        "stem_f1": 15.2672,
+        "gram_f1": 11.7381,
+        "morpheme_er": 0.8682,
+        "chrf++": 12.6986
+      },
+      "n": 42,
+      "n_langs": 1
+    },
+    "Tuu": {
+      "scores": {
+        "word_acc": 10.5932,
+        "morpheme_acc": 9.4222,
+        "stem_f1": 11.3385,
+        "gram_f1": 43.4946,
+        "morpheme_er": 0.8353,
+        "chrf++": 10.7889
+      },
+      "n": 1804,
+      "n_langs": 1
+    },
+    "nort": {
+      "scores": {
+        "word_acc": 36.5591,
+        "morpheme_acc": 57.6998,
+        "stem_f1": 57.847,
+        "gram_f1": 72.3577,
+        "morpheme_er": 0.4701,
+        "chrf++": 40.7152
+      },
+      "n": 59,
+      "n_langs": 1
+    },
+    "Dravidian": {
+      "scores": {
+        "word_acc": 18.6136,
+        "morpheme_acc": 21.8287,
+        "stem_f1": 30.7163,
+        "gram_f1": 29.1913,
+        "morpheme_er": 0.7266,
+        "chrf++": 25.8734
+      },
+      "n": 216,
+      "n_langs": 2
+    },
+    "Sko": {
+      "scores": {
+        "word_acc": 6.6667,
+        "morpheme_acc": 10.1449,
+        "stem_f1": 8.5714,
+        "gram_f1": 37.8378,
+        "morpheme_er": 0.7524,
+        "chrf++": 20.0548
+      },
+      "n": 12,
+      "n_langs": 1
+    },
+    "Japonic": {
+      "scores": {
+        "word_acc": 1.9287,
+        "morpheme_acc": 9.6554,
+        "stem_f1": 11.9181,
+        "gram_f1": 31.4548,
+        "morpheme_er": 0.8775,
+        "chrf++": 12.6126
+      },
+      "n": 2031,
+      "n_langs": 2
+    },
+    "Austroasiatic": {
+      "scores": {
+        "word_acc": 17.8832,
+        "morpheme_acc": 16.9284,
+        "stem_f1": 19.9794,
+        "gram_f1": 65.8996,
+        "morpheme_er": 0.7017,
+        "chrf++": 13.6248
+      },
+      "n": 85,
+      "n_langs": 2
+    },
+    "Tupian": {
+      "scores": {
+        "word_acc": 2.4129,
+        "morpheme_acc": 5.5959,
+        "stem_f1": 3.8929,
+        "gram_f1": 15.8116,
+        "morpheme_er": 0.9372,
+        "chrf++": 6.5375
+      },
+      "n": 94,
+      "n_langs": 3
+    },
+    "savo": {
+      "scores": {
+        "word_acc": 2.3593,
+        "morpheme_acc": 2.974,
+        "stem_f1": 2.7931,
+        "gram_f1": 30.5676,
+        "morpheme_er": 0.9541,
+        "chrf++": 5.6174
+      },
+      "n": 373,
+      "n_langs": 1
+    },
+    "Yukaghir": {
+      "scores": {
+        "word_acc": 6.8966,
+        "morpheme_acc": 10.4762,
+        "stem_f1": 13.8889,
+        "gram_f1": 16.5049,
+        "morpheme_er": 0.8811,
+        "chrf++": 17.9723
+      },
+      "n": 12,
+      "n_langs": 1
+    },
+    "Taulil-Butam": {
+      "scores": {
+        "word_acc": 7.8014,
+        "morpheme_acc": 9.1429,
+        "stem_f1": 13.4146,
+        "gram_f1": 24.4648,
+        "morpheme_er": 0.8127,
+        "chrf++": 15.1969
+      },
+      "n": 32,
+      "n_langs": 1
+    },
+    "Kiowa-Tanoan": {
+      "scores": {
+        "word_acc": 32.2034,
+        "morpheme_acc": 27.6596,
+        "stem_f1": 33.3333,
+        "gram_f1": 55.6701,
+        "morpheme_er": 0.6436,
+        "chrf++": 38.9106
+      },
+      "n": 17,
+      "n_langs": 1
+    },
+    "Mixe-Zoque": {
+      "scores": {
+        "word_acc": 20.9677,
+        "morpheme_acc": 18.6916,
+        "stem_f1": 17.094,
+        "gram_f1": 39.1608,
+        "morpheme_er": 0.7402,
+        "chrf++": 27.9735
+      },
+      "n": 26,
+      "n_langs": 1
+    },
+    "Tai-Kadai": {
+      "scores": {
+        "word_acc": 32.0072,
+        "morpheme_acc": 31.9495,
+        "stem_f1": 37.1179,
+        "gram_f1": 79.8176,
+        "morpheme_er": 0.5827,
+        "chrf++": 47.6155
+      },
+      "n": 105,
+      "n_langs": 1
+    },
+    "Barbacoan": {
+      "scores": {
+        "word_acc": 6.0241,
+        "morpheme_acc": 11.4943,
+        "stem_f1": 17.7419,
+        "gram_f1": 9.4488,
+        "morpheme_er": 0.7584,
+        "chrf++": 13.4591
+      },
+      "n": 32,
+      "n_langs": 1
+    },
+    "Arawakan": {
+      "scores": {
+        "word_acc": 1.476,
+        "morpheme_acc": 3.89,
+        "stem_f1": 1.2397,
+        "gram_f1": 13.3773,
+        "morpheme_er": 0.9807,
+        "chrf++": 2.3456
+      },
+      "n": 127,
+      "n_langs": 1
+    },
+    "Nuclear Torricelli": {
+      "scores": {
+        "word_acc": 5.3957,
+        "morpheme_acc": 7.7108,
+        "stem_f1": 9.4708,
+        "gram_f1": 31.0502,
+        "morpheme_er": 0.9012,
+        "chrf++": 5.2753
+      },
+      "n": 62,
+      "n_langs": 1
+    },
+    "Yuki-Wappo": {
+      "scores": {
+        "word_acc": 12.0482,
+        "morpheme_acc": 16.5354,
+        "stem_f1": 14.1414,
+        "gram_f1": 33.0645,
+        "morpheme_er": 0.6877,
+        "chrf++": 20.117
+      },
+      "n": 17,
+      "n_langs": 1
+    },
+    "Keram": {
+      "scores": {
+        "word_acc": 8.3665,
+        "morpheme_acc": 8.8009,
+        "stem_f1": 7.5967,
+        "gram_f1": 29.531,
+        "morpheme_er": 0.8024,
+        "chrf++": 8.6939
+      },
+      "n": 303,
+      "n_langs": 1
+    },
+    "Totonacan": {
+      "scores": {
+        "word_acc": 0.0,
+        "morpheme_acc": 10.9375,
+        "stem_f1": 0,
+        "gram_f1": 31.0345,
+        "morpheme_er": 0.9113,
+        "chrf++": 8.4068
+      },
+      "n": 11,
+      "n_langs": 1
+    }
+  },
+  "model": "Qwen/Qwen3.5-0.8B",
+  "task": "igt"
+}

@@ -1,0 +1,190 @@
+{
+  "config": {
+    "model": "Gemma4-E4B",
+    "k": 0.95,
+    "token_region": "target",
+    "selection": "tan"
+  },
+  "results": {
+    "b2": {
+      "seen": {
+        "none": {
+          "chrf++": 51.1801,
+          "n": 1973,
+          "delta_chrf++": 0.0
+        },
+        "ablate-MT": {
+          "chrf++": 0.842,
+          "n": 1973,
+          "delta_chrf++": -50.338100000000004
+        },
+        "ablate-IGT": {
+          "chrf++": 0.2373,
+          "n": 1973,
+          "delta_chrf++": -50.942800000000005
+        },
+        "ablate-random": {
+          "chrf++": 1.757,
+          "n": 1973,
+          "delta_chrf++": -49.423100000000005
+        },
+        "ablate-intersection": {
+          "chrf++": 0.2999,
+          "n": 1973,
+          "delta_chrf++": -50.8802
+        },
+        "ablate-mt-only": {
+          "chrf++": 45.8843,
+          "n": 1973,
+          "delta_chrf++": -5.2958
+        },
+        "ablate-igt-only": {
+          "chrf++": 45.628,
+          "n": 1973,
+          "delta_chrf++": -5.552100000000003
+        }
+      },
+      "unseen": {
+        "none": {
+          "chrf++": 47.9014,
+          "n": 1598,
+          "delta_chrf++": 0.0
+        },
+        "ablate-MT": {
+          "chrf++": 1.0821,
+          "n": 1598,
+          "delta_chrf++": -46.819300000000005
+        },
+        "ablate-IGT": {
+          "chrf++": 0.2836,
+          "n": 1598,
+          "delta_chrf++": -47.6178
+        },
+        "ablate-random": {
+          "chrf++": 1.8395,
+          "n": 1598,
+          "delta_chrf++": -46.0619
+        },
+        "ablate-intersection": {
+          "chrf++": 0.368,
+          "n": 1598,
+          "delta_chrf++": -47.5334
+        },
+        "ablate-mt-only": {
+          "chrf++": 43.2823,
+          "n": 1598,
+          "delta_chrf++": -4.619100000000003
+        },
+        "ablate-igt-only": {
+          "chrf++": 43.1093,
+          "n": 1598,
+          "delta_chrf++": -4.792100000000005
+        }
+      }
+    },
+    "b1": {
+      "seen": {
+        "none": {
+          "mer": 0.5460543012903909,
+          "chrf++": 46.752,
+          "n": 1973,
+          "delta_chrf++": 0.0,
+          "delta_mer": 0.0
+        },
+        "ablate-MT": {
+          "mer": 1.6102382159148505,
+          "chrf++": 1.0801,
+          "n": 1973,
+          "delta_chrf++": -45.6719,
+          "delta_mer": -1.0641839146244596
+        },
+        "ablate-IGT": {
+          "mer": 5.265585402939686,
+          "chrf++": 0.1188,
+          "n": 1973,
+          "delta_chrf++": -46.6332,
+          "delta_mer": -4.719531101649295
+        },
+        "ablate-random": {
+          "mer": 1.0,
+          "chrf++": 1.1424,
+          "n": 1973,
+          "delta_chrf++": -45.6096,
+          "delta_mer": -0.4539456987096091
+        },
+        "ablate-intersection": {
+          "mer": 2.8388241256969082,
+          "chrf++": 0.3593,
+          "n": 1973,
+          "delta_chrf++": -46.392700000000005,
+          "delta_mer": -2.292769824406517
+        },
+        "ablate-mt-only": {
+          "mer": 0.5570239555378326,
+          "chrf++": 44.1187,
+          "n": 1973,
+          "delta_chrf++": -2.6333000000000055,
+          "delta_mer": -0.010969654247441674
+        },
+        "ablate-igt-only": {
+          "mer": 0.5726825022406706,
+          "chrf++": 42.8547,
+          "n": 1973,
+          "delta_chrf++": -3.8973000000000013,
+          "delta_mer": -0.026628200950279735
+        }
+      },
+      "unseen": {
+        "none": {
+          "mer": 0.49566700036822137,
+          "chrf++": 49.6835,
+          "n": 1598,
+          "delta_chrf++": 0.0,
+          "delta_mer": 0.0
+        },
+        "ablate-MT": {
+          "mer": 1.5844806007509387,
+          "chrf++": 1.2265,
+          "n": 1598,
+          "delta_chrf++": -48.457,
+          "delta_mer": -1.0888136003827174
+        },
+        "ablate-IGT": {
+          "mer": 6.18523153942428,
+          "chrf++": 0.173,
+          "n": 1598,
+          "delta_chrf++": -49.5105,
+          "delta_mer": -5.689564539056059
+        },
+        "ablate-random": {
+          "mer": 1.0,
+          "chrf++": 1.1753,
+          "n": 1598,
+          "delta_chrf++": -48.5082,
+          "delta_mer": -0.5043329996317787
+        },
+        "ablate-intersection": {
+          "mer": 2.824702753441802,
+          "chrf++": 0.4123,
+          "n": 1598,
+          "delta_chrf++": -49.2712,
+          "delta_mer": -2.3290357530735806
+        },
+        "ablate-mt-only": {
+          "mer": 0.5119294386280571,
+          "chrf++": 47.2797,
+          "n": 1598,
+          "delta_chrf++": -2.403800000000004,
+          "delta_mer": -0.0162624382598357
+        },
+        "ablate-igt-only": {
+          "mer": 0.5331153226610996,
+          "chrf++": 44.7798,
+          "n": 1598,
+          "delta_chrf++": -4.903700000000001,
+          "delta_mer": -0.037448322292878256
+        }
+      }
+    }
+  }
+}

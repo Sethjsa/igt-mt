@@ -1,0 +1,16 @@
+
+==============================================================================
+TABLE 2 (E4) — Condition contrasts: gold helps, self hurts
+==============================================================================
+task contrast   estimate              95% CI    p_holm  units
+------------------------------------------------------------------------------
+MT   G−B         +19.321 [+19.135,+19.507]     <.001*  ChrF++
+MT   S−B          -1.324 [ -1.510, -1.138]     <.001*  ChrF++
+MT   G−S         +20.645 [+20.459,+20.831]     <.001*  ChrF++
+IGT  G−B          -0.081 [ -0.083, -0.080]     <.001*  MER
+IGT  S−B          +0.029 [ +0.028, +0.031]     <.001*  MER
+IGT  G−S          -0.111 [ -0.112, -0.110]     <.001*  MER
+------------------------------------------------------------------------------
+  self-penalty (fraction of baseline capability lost, paired over languages): MT +0.050  IGT +0.117  p=<.001*
+  units: MT = ChrF++ (positive = better); IGT = MER (negative = better).
+  G−B/S−B/G−S from score ~ condition + (1|lang) + (1|model).

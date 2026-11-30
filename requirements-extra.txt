@@ -1,0 +1,9 @@
+# Optional extras, kept separate because they were run in a different environment.
+#
+# COMET robustness check (polygloss_bench/comet_score.py, run_comet_slurm.sh).
+# Ran in its own env; unbabel-comet pins older torch/transformers than requirements.txt.
+unbabel-comet==2.2.7
+#
+# Typological distances (polygloss_bench/distances.py → data/l2v_distances.json).
+# Output is already committed; only needed to regenerate it.
+distals

@@ -1,0 +1,16 @@
+
+==============================================================================
+TABLE 1 (E1) — Sequential OLS: incremental variance explained
+==============================================================================
+      Block                         IGT direction        MT direction
+                                    ΔR²        R²       ΔR²        R²
+------------------------------------------------------------------------------
+M0    intercept                       —     0.000         —     0.000
+M1    + BPC                      +0.040     0.040    +0.092     0.092
+M2    + log-params, family       +0.184     0.225    +0.141     0.233
+M3    + typology, morphology     +0.116     0.340    +0.163     0.396
+M4    + other-task score         +0.327     0.667    +0.299     0.695
+------------------------------------------------------------------------------
+  IGT direction, M4 cross-task: β=-0.735 [-0.752, -0.719]  F=7717.5  p=<.001*
+  MT direction, M4 cross-task: β=-0.673 [-0.688, -0.658]  F=7717.5  p=<.001*
+  n = 7880.  DV = z-scored task score; IGT DV is MER, so a negative β means better MT ↔ fewer gloss errors.

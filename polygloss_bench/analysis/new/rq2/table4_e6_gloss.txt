@@ -1,0 +1,14 @@
+
+==============================================================================
+TABLE 4 (E6) — Lexical vs grammatical gloss content
+==============================================================================
+contrast              estimate              95% CI    p_holm
+------------------------------------------------------------------------------
+lex-only−baseline      +17.264 [+17.089,+17.438]     <.001*
+gram-only−baseline      +0.912 [ +0.737, +1.087]     <.001*
+full−baseline          +19.321 [+19.146,+19.496]     <.001*
+full−lex-only           +2.057 [ +1.883, +2.232]     <.001*
+------------------------------------------------------------------------------
+  means (ChrF++): baseline 26.85  gram-only 27.77  lex-only 44.12  full 46.18
+  gram-only recovers 4.7% of the full-gloss benefit.
+  → lexical content carries the usable signal

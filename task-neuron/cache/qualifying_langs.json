@@ -1,0 +1,630 @@
+{
+  "model": "Qwen3-8B",
+  "mt_floor": 25.0,
+  "mer_ceil": 0.75,
+  "min_test": 50,
+  "max_langs": 50,
+  "seed": 42,
+  "n": 50,
+  "glottocodes": [
+    "norw1259",
+    "sing1272",
+    "plat1254",
+    "dani1285",
+    "tokp1240",
+    "stan1288",
+    "drun1238",
+    "serb1264",
+    "baha1260",
+    "taga1270",
+    "loui1240",
+    "stan1289",
+    "tehr1242",
+    "hind1269",
+    "west2369",
+    "stan1295",
+    "nucl1417",
+    "stan1290",
+    "nort2690",
+    "beng1280",
+    "afri1274",
+    "yoru1245",
+    "roma1327",
+    "loka1252",
+    "thai1261",
+    "yami1254",
+    "nupe1254",
+    "ital1282",
+    "nucl1305",
+    "kips1239",
+    "vlaa1240",
+    "jama1262",
+    "hung1274",
+    "olde1238",
+    "esto1258",
+    "nucl1301",
+    "nica1252",
+    "avat1244",
+    "iris1253",
+    "chav1241",
+    "nort2795",
+    "mand1415",
+    "kiny1244",
+    "barg1250",
+    "hoch1243",
+    "guad1242",
+    "icel1247",
+    "swed1254",
+    "dutc1256",
+    "port1283"
+  ],
+  "details": [
+    {
+      "glottocode": "afri1274",
+      "lang_name": "Afrikaans",
+      "family": "Indo-European",
+      "n_test": 325,
+      "mt_chrf": 44.76,
+      "igt_mer": 0.4384,
+      "qualifies": true
+    },
+    {
+      "glottocode": "avat1244",
+      "lang_name": "Avatime",
+      "family": "Atlantic-Congo",
+      "n_test": 53,
+      "mt_chrf": 47.8,
+      "igt_mer": 0.4169,
+      "qualifies": true
+    },
+    {
+      "glottocode": "baha1260",
+      "lang_name": "Bahamas Creole English",
+      "family": "Indo-European",
+      "n_test": 68,
+      "mt_chrf": 44.48,
+      "igt_mer": 0.4571,
+      "qualifies": true
+    },
+    {
+      "glottocode": "barg1250",
+      "lang_name": "Barguzin",
+      "family": "Mongolic-Khitan",
+      "n_test": 55,
+      "mt_chrf": 31.32,
+      "igt_mer": 0.6521,
+      "qualifies": true
+    },
+    {
+      "glottocode": "beng1280",
+      "lang_name": "Bengali",
+      "family": "Indo-European",
+      "n_test": 71,
+      "mt_chrf": 29.45,
+      "igt_mer": 0.7313,
+      "qualifies": true
+    },
+    {
+      "glottocode": "chav1241",
+      "lang_name": "Chavacano",
+      "family": "Indo-European",
+      "n_test": 80,
+      "mt_chrf": 28.24,
+      "igt_mer": 0.6577,
+      "qualifies": true
+    },
+    {
+      "glottocode": "dani1285",
+      "lang_name": "Danish",
+      "family": "Indo-European",
+      "n_test": 150,
+      "mt_chrf": 63.24,
+      "igt_mer": 0.4118,
+      "qualifies": true
+    },
+    {
+      "glottocode": "drun1238",
+      "lang_name": "Drung",
+      "family": "Sino-Tibetan",
+      "n_test": 53,
+      "mt_chrf": 34.32,
+      "igt_mer": 0.5495,
+      "qualifies": true
+    },
+    {
+      "glottocode": "dutc1256",
+      "lang_name": "Dutch",
+      "family": "Indo-European",
+      "n_test": 664,
+      "mt_chrf": 57.35,
+      "igt_mer": 0.3486,
+      "qualifies": true
+    },
+    {
+      "glottocode": "esto1258",
+      "lang_name": "Estonian",
+      "family": "Uralic",
+      "n_test": 76,
+      "mt_chrf": 61.03,
+      "igt_mer": 0.6079,
+      "qualifies": true
+    },
+    {
+      "glottocode": "guad1242",
+      "lang_name": "Guadeloupe-Martinique Creole French",
+      "family": "Indo-European",
+      "n_test": 112,
+      "mt_chrf": 40.32,
+      "igt_mer": 0.4813,
+      "qualifies": true
+    },
+    {
+      "glottocode": "halh1238",
+      "lang_name": "Halh Mongolian",
+      "family": "Mongolic-Khitan",
+      "n_test": 116,
+      "mt_chrf": 47.4,
+      "igt_mer": 0.4561,
+      "qualifies": true
+    },
+    {
+      "glottocode": "hind1269",
+      "lang_name": "Hindi",
+      "family": "Indo-European",
+      "n_test": 191,
+      "mt_chrf": 47.51,
+      "igt_mer": 0.7403,
+      "qualifies": true
+    },
+    {
+      "glottocode": "hoch1243",
+      "lang_name": "Ho-Chunk",
+      "family": "Siouan",
+      "n_test": 95,
+      "mt_chrf": 34.53,
+      "igt_mer": 0.5408,
+      "qualifies": true
+    },
+    {
+      "glottocode": "hung1274",
+      "lang_name": "Hungarian",
+      "family": "Uralic",
+      "n_test": 489,
+      "mt_chrf": 55.73,
+      "igt_mer": 0.7278,
+      "qualifies": true
+    },
+    {
+      "glottocode": "icel1247",
+      "lang_name": "Icelandic",
+      "family": "Indo-European",
+      "n_test": 53,
+      "mt_chrf": 38.22,
+      "igt_mer": 0.7477,
+      "qualifies": true
+    },
+    {
+      "glottocode": "indo1316",
+      "lang_name": "Standard Indonesian",
+      "family": "Austronesian",
+      "n_test": 525,
+      "mt_chrf": 52.69,
+      "igt_mer": 0.5059,
+      "qualifies": true
+    },
+    {
+      "glottocode": "iris1253",
+      "lang_name": "Irish",
+      "family": "Indo-European",
+      "n_test": 168,
+      "mt_chrf": 44.95,
+      "igt_mer": 0.6105,
+      "qualifies": true
+    },
+    {
+      "glottocode": "ital1282",
+      "lang_name": "Italian",
+      "family": "Indo-European",
+      "n_test": 492,
+      "mt_chrf": 55.75,
+      "igt_mer": 0.5851,
+      "qualifies": true
+    },
+    {
+      "glottocode": "jama1262",
+      "lang_name": "Jamaican Creole English",
+      "family": "Indo-European",
+      "n_test": 79,
+      "mt_chrf": 41.86,
+      "igt_mer": 0.4213,
+      "qualifies": true
+    },
+    {
+      "glottocode": "kava1241",
+      "lang_name": "Kavalan",
+      "family": "Austronesian",
+      "n_test": 72,
+      "mt_chrf": 35.63,
+      "igt_mer": 0.5437,
+      "qualifies": true
+    },
+    {
+      "glottocode": "kiny1244",
+      "lang_name": "Kinyarwanda",
+      "family": "Atlantic-Congo",
+      "n_test": 62,
+      "mt_chrf": 46.77,
+      "igt_mer": 0.7314,
+      "qualifies": true
+    },
+    {
+      "glottocode": "kips1239",
+      "lang_name": "Kipsigis",
+      "family": "Nilotic",
+      "n_test": 59,
+      "mt_chrf": 37.09,
+      "igt_mer": 0.6058,
+      "qualifies": true
+    },
+    {
+      "glottocode": "krio1252",
+      "lang_name": "Kriol",
+      "family": "Indo-European",
+      "n_test": 363,
+      "mt_chrf": 31.76,
+      "igt_mer": 0.7207,
+      "qualifies": true
+    },
+    {
+      "glottocode": "loka1252",
+      "lang_name": "Lokaa",
+      "family": "Atlantic-Congo",
+      "n_test": 53,
+      "mt_chrf": 38.93,
+      "igt_mer": 0.639,
+      "qualifies": true
+    },
+    {
+      "glottocode": "loui1240",
+      "lang_name": "Louisiana Creole French",
+      "family": "Indo-European",
+      "n_test": 179,
+      "mt_chrf": 32.18,
+      "igt_mer": 0.6359,
+      "qualifies": true
+    },
+    {
+      "glottocode": "mand1415",
+      "lang_name": "Mandarin Chinese",
+      "family": "Sino-Tibetan",
+      "n_test": 2000,
+      "mt_chrf": 32.89,
+      "igt_mer": 0.7071,
+      "qualifies": true
+    },
+    {
+      "glottocode": "nica1252",
+      "lang_name": "Nicaragua Creole English",
+      "family": "Indo-European",
+      "n_test": 142,
+      "mt_chrf": 43.86,
+      "igt_mer": 0.495,
+      "qualifies": true
+    },
+    {
+      "glottocode": "nort2690",
+      "lang_name": "Northern Uzbek",
+      "family": "Turkic",
+      "n_test": 73,
+      "mt_chrf": 48.49,
+      "igt_mer": 0.3195,
+      "qualifies": true
+    },
+    {
+      "glottocode": "nort2795",
+      "lang_name": "nort2795",
+      "family": "nort",
+      "n_test": 59,
+      "mt_chrf": 47.85,
+      "igt_mer": 0.4442,
+      "qualifies": true
+    },
+    {
+      "glottocode": "norw1259",
+      "lang_name": "Norwegian Bokm\u00e5l",
+      "family": "Indo-European",
+      "n_test": 522,
+      "mt_chrf": 67.0,
+      "igt_mer": 0.3543,
+      "qualifies": true
+    },
+    {
+      "glottocode": "nucl1301",
+      "lang_name": "Turkish",
+      "family": "Turkic",
+      "n_test": 729,
+      "mt_chrf": 50.24,
+      "igt_mer": 0.7119,
+      "qualifies": true
+    },
+    {
+      "glottocode": "nucl1305",
+      "lang_name": "Kannada",
+      "family": "Dravidian",
+      "n_test": 135,
+      "mt_chrf": 37.8,
+      "igt_mer": 0.5977,
+      "qualifies": true
+    },
+    {
+      "glottocode": "nucl1417",
+      "lang_name": "Igbo",
+      "family": "Atlantic-Congo",
+      "n_test": 63,
+      "mt_chrf": 40.43,
+      "igt_mer": 0.5268,
+      "qualifies": true
+    },
+    {
+      "glottocode": "nupe1254",
+      "lang_name": "Nupe-Nupe-Tako",
+      "family": "Atlantic-Congo",
+      "n_test": 64,
+      "mt_chrf": 35.43,
+      "igt_mer": 0.4809,
+      "qualifies": true
+    },
+    {
+      "glottocode": "olde1238",
+      "lang_name": "Old English (ca. 450-1100)",
+      "family": "Indo-European",
+      "n_test": 70,
+      "mt_chrf": 39.56,
+      "igt_mer": 0.5748,
+      "qualifies": true
+    },
+    {
+      "glottocode": "olds1249",
+      "lang_name": "Old Spanish",
+      "family": "Indo-European",
+      "n_test": 77,
+      "mt_chrf": 51.85,
+      "igt_mer": 0.4296,
+      "qualifies": true
+    },
+    {
+      "glottocode": "plat1254",
+      "lang_name": "Plateau Malagasy",
+      "family": "Austronesian",
+      "n_test": 505,
+      "mt_chrf": 27.72,
+      "igt_mer": 0.7429,
+      "qualifies": true
+    },
+    {
+      "glottocode": "port1283",
+      "lang_name": "Portuguese",
+      "family": "Indo-European",
+      "n_test": 125,
+      "mt_chrf": 62.97,
+      "igt_mer": 0.5715,
+      "qualifies": true
+    },
+    {
+      "glottocode": "roma1327",
+      "lang_name": "Romanian",
+      "family": "Indo-European",
+      "n_test": 179,
+      "mt_chrf": 51.19,
+      "igt_mer": 0.6189,
+      "qualifies": true
+    },
+    {
+      "glottocode": "serb1264",
+      "lang_name": "Serbian Standard",
+      "family": "Indo-European",
+      "n_test": 353,
+      "mt_chrf": 57.61,
+      "igt_mer": 0.5734,
+      "qualifies": true
+    },
+    {
+      "glottocode": "sing1272",
+      "lang_name": "Singlish",
+      "family": "Indo-European",
+      "n_test": 71,
+      "mt_chrf": 76.52,
+      "igt_mer": 0.3162,
+      "qualifies": true
+    },
+    {
+      "glottocode": "stan1288",
+      "lang_name": "Spanish",
+      "family": "Indo-European",
+      "n_test": 619,
+      "mt_chrf": 54.42,
+      "igt_mer": 0.7049,
+      "qualifies": true
+    },
+    {
+      "glottocode": "stan1289",
+      "lang_name": "Catalan",
+      "family": "Indo-European",
+      "n_test": 109,
+      "mt_chrf": 62.63,
+      "igt_mer": 0.3934,
+      "qualifies": true
+    },
+    {
+      "glottocode": "stan1290",
+      "lang_name": "French",
+      "family": "Indo-European",
+      "n_test": 753,
+      "mt_chrf": 55.53,
+      "igt_mer": 0.4662,
+      "qualifies": true
+    },
+    {
+      "glottocode": "stan1295",
+      "lang_name": "German",
+      "family": "Indo-European",
+      "n_test": 2000,
+      "mt_chrf": 57.87,
+      "igt_mer": 0.525,
+      "qualifies": true
+    },
+    {
+      "glottocode": "swed1254",
+      "lang_name": "Swedish",
+      "family": "Indo-European",
+      "n_test": 273,
+      "mt_chrf": 46.19,
+      "igt_mer": 0.6895,
+      "qualifies": true
+    },
+    {
+      "glottocode": "taga1270",
+      "lang_name": "Tagalog",
+      "family": "Austronesian",
+      "n_test": 56,
+      "mt_chrf": 45.93,
+      "igt_mer": 0.6447,
+      "qualifies": true
+    },
+    {
+      "glottocode": "tehr1242",
+      "lang_name": "Tehrani",
+      "family": "Indo-European",
+      "n_test": 177,
+      "mt_chrf": 36.41,
+      "igt_mer": 0.5381,
+      "qualifies": true
+    },
+    {
+      "glottocode": "thai1261",
+      "lang_name": "Thai",
+      "family": "Tai-Kadai",
+      "n_test": 105,
+      "mt_chrf": 29.13,
+      "igt_mer": 0.7309,
+      "qualifies": true
+    },
+    {
+      "glottocode": "tokp1240",
+      "lang_name": "Tok Pisin",
+      "family": "Indo-European",
+      "n_test": 140,
+      "mt_chrf": 28.68,
+      "igt_mer": 0.5677,
+      "qualifies": true
+    },
+    {
+      "glottocode": "tong1325",
+      "lang_name": "Tonga (Tonga Islands)",
+      "family": "Austronesian",
+      "n_test": 91,
+      "mt_chrf": 28.79,
+      "igt_mer": 0.7205,
+      "qualifies": true
+    },
+    {
+      "glottocode": "viet1252",
+      "lang_name": "Vietnamese",
+      "family": "Austroasiatic",
+      "n_test": 63,
+      "mt_chrf": 37.7,
+      "igt_mer": 0.6036,
+      "qualifies": true
+    },
+    {
+      "glottocode": "vlaa1240",
+      "lang_name": "Western Flemish",
+      "family": "Indo-European",
+      "n_test": 57,
+      "mt_chrf": 53.27,
+      "igt_mer": 0.4413,
+      "qualifies": true
+    },
+    {
+      "glottocode": "west2369",
+      "lang_name": "Western Farsi",
+      "family": "Indo-European",
+      "n_test": 382,
+      "mt_chrf": 34.57,
+      "igt_mer": 0.7389,
+      "qualifies": true
+    },
+    {
+      "glottocode": "yami1254",
+      "lang_name": "Yami",
+      "family": "Austronesian",
+      "n_test": 52,
+      "mt_chrf": 30.98,
+      "igt_mer": 0.7184,
+      "qualifies": true
+    },
+    {
+      "glottocode": "yoru1245",
+      "lang_name": "Yoruba",
+      "family": "Atlantic-Congo",
+      "n_test": 73,
+      "mt_chrf": 25.84,
+      "igt_mer": 0.7312,
+      "qualifies": true
+    }
+  ],
+  "seen": [
+    "norw1259",
+    "sing1272",
+    "plat1254",
+    "dani1285",
+    "tokp1240",
+    "stan1288",
+    "drun1238",
+    "serb1264",
+    "baha1260",
+    "taga1270",
+    "loui1240",
+    "stan1289",
+    "tehr1242",
+    "hind1269",
+    "west2369",
+    "stan1295",
+    "nucl1417",
+    "stan1290",
+    "nort2690",
+    "beng1280",
+    "afri1274",
+    "yoru1245",
+    "roma1327",
+    "loka1252",
+    "thai1261"
+  ],
+  "unseen": [
+    "yami1254",
+    "nupe1254",
+    "ital1282",
+    "nucl1305",
+    "kips1239",
+    "vlaa1240",
+    "jama1262",
+    "hung1274",
+    "olde1238",
+    "esto1258",
+    "nucl1301",
+    "nica1252",
+    "avat1244",
+    "iris1253",
+    "chav1241",
+    "nort2795",
+    "mand1415",
+    "kiny1244",
+    "barg1250",
+    "hoch1243",
+    "guad1242",
+    "icel1247",
+    "swed1254",
+    "dutc1256",
+    "port1283"
+  ]
+}

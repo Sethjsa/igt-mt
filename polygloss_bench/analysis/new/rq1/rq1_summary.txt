@@ -1,0 +1,39 @@
+
+==============================================================================
+TABLE 1 (E1) — Sequential OLS: incremental variance explained
+==============================================================================
+      Block                         IGT direction        MT direction
+                                    ΔR²        R²       ΔR²        R²
+------------------------------------------------------------------------------
+M0    intercept                       —     0.000         —     0.000
+M1    + BPC                      +0.040     0.040    +0.092     0.092
+M2    + log-params, family       +0.184     0.225    +0.141     0.233
+M3    + typology, morphology     +0.116     0.340    +0.163     0.396
+M4    + other-task score         +0.327     0.667    +0.299     0.695
+------------------------------------------------------------------------------
+  IGT direction, M4 cross-task: β=-0.735 [-0.752, -0.719]  F=7717.5  p=<.001*
+  MT direction, M4 cross-task: β=-0.673 [-0.688, -0.658]  F=7717.5  p=<.001*
+  n = 7880.  DV = z-scored task score; IGT DV is MER, so a negative β means better MT ↔ fewer gloss errors.
+
+==============================================================================
+TABLE 2 (E2) — Mixed model, within-language (lang random intercept + model variance)
+==============================================================================
+direction RE                 β_cross              95% CI         p    R²m    R²c
+------------------------------------------------------------------------------
+IGT       lang+model          -0.735 [ -0.750, -0.721]    <.001*  0.667  0.833
+MT        lang+model          -0.673 [ -0.683, -0.664]    <.001*  0.695  0.847
+------------------------------------------------------------------------------
+  β_cross = coefficient on the other task's z-scored score, within a
+  language, across models. CI excludes 0 in both directions → the RQ1
+  coupling holds within-language, not merely across languages.
+
+==============================================================================
+RQ1 VERDICT
+==============================================================================
+  E1  ΔR² at M4:  IGT +0.327   MT +0.299   (threshold 0.05)
+  E2  within-language β CI excludes 0 both directions: YES
+  E3  residual r = +0.704 [+0.656, +0.747]   CI excludes 0: YES
+
+  H3 (exposure-only) rejected: use and analysis covary beyond
+  exposure, scale, family, typology and morphology, and the
+  coupling holds within a language across models.
