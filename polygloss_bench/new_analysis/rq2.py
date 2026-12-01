@@ -456,11 +456,16 @@ _F1_TASKS = {
     "Gram F1": ("b1_gram_f1", "s2_gram_f1", "g2_gram_f1"),
 }
 
+_F1_BAG_TASKS = {
+    "Bag Stem F1": ("b1_stem_f1_bag", "s2_stem_f1_bag", "g2_stem_f1_bag"),
+    "Bag Gram F1": ("b1_gram_f1_bag", "s2_gram_f1_bag", "g2_gram_f1_bag"),
+}
 
-def _condition_model_f1(df: pd.DataFrame, label: str) -> dict:
+
+def _condition_model_f1_cols(df: pd.DataFrame, label: str, cols_tuple: tuple[str, str, str]) -> dict:
     """Same long-format condition model as E4 (score ~ condition + (1|lang) +
-    (1|model)), applied to stem/gram F1 instead of the pooled task metric."""
-    base, self_c, gold_c = _F1_TASKS[label]
+    (1|model)), applied to stem/gram F1 (positional or bag) instead of pooled MER."""
+    base, self_c, gold_c = cols_tuple
     _require(["lang", "model", base, self_c, gold_c], df, f"E4b ({label})")
     wide = df[["lang", "model", base, self_c, gold_c]].dropna()
 
@@ -494,6 +499,10 @@ def _condition_model_f1(df: pd.DataFrame, label: str) -> dict:
             "n_langs": int(wide["lang"].nunique()),
             "contrasts": contrasts, "p_holm": p_holm,
             "means": means, "sems": sems}
+
+
+def _condition_model_f1(df: pd.DataFrame, label: str) -> dict:
+    return _condition_model_f1_cols(df, label, _F1_TASKS[label])
 
 
 def fig5a_stem_gram_f1(results: dict, odir: Path) -> None:
@@ -620,6 +629,16 @@ def table_e4b(e4b: dict) -> str:
     else:
         v = "gold translation helps stem and gram content about equally"
     txt.append(f"  gold−baseline: stem {sf_gain:+.3f}, gram {gf_gain:+.3f} → {v}")
+    if "bag" in e4b:
+        bs = e4b["bag"]["Bag Stem F1"]["contrasts"]["G−B"]["coef"]
+        bg = e4b["bag"]["Bag Gram F1"]["contrasts"]["G−B"]["coef"]
+        txt.append(f"  bag-of-morphemes G−B: stem {bs:+.3f}, gram {bg:+.3f}")
+    if "format_clean_ge98" in e4b:
+        fc = e4b["format_clean_ge98"]
+        n_fc = fc["Stem F1"]["n_rows"]
+        fs = fc["Stem F1"]["contrasts"]["G−B"]["coef"]
+        fg = fc["Gram F1"]["contrasts"]["G−B"]["coef"]
+        txt.append(f"  format-clean (b1_fmt≥0.98, n={n_fc}) G−B: stem {fs:+.3f}, gram {fg:+.3f}")
     return "\n".join(txt)
 
 
@@ -629,6 +648,26 @@ def run_e4b(df: pd.DataFrame, odir: Path) -> dict:
                     ["b1_stem_f1", "s2_stem_f1", "g2_stem_f1",
                      "b1_gram_f1", "s2_gram_f1", "g2_gram_f1"])
     results = {label: _condition_model_f1(df, label) for label in _F1_TASKS}
+    # Alignment-invariant bag-of-morphemes F1 companion
+    if all(c in df.columns for cols in _F1_BAG_TASKS.values() for c in cols):
+        results["bag"] = {
+            label: _condition_model_f1_cols(df, label, cols)
+            for label, cols in _F1_BAG_TASKS.items()
+        }
+    # Format-clean baseline subset (b1_format_valid >= 0.98) to separate
+    # XML-formatting stabilization from genuine lexical/grammatical gains
+    if "b1_format_valid" in df.columns:
+        clean = df[df["b1_format_valid"] >= 0.98]
+        if len(clean) >= 100:
+            results["format_clean_ge98"] = {
+                label: _condition_model_f1_cols(clean, f"{label} (fmt≥0.98)", cols)
+                for label, cols in _F1_TASKS.items()
+            }
+            if all(c in clean.columns for cols in _F1_BAG_TASKS.values() for c in cols):
+                for label, cols in _F1_BAG_TASKS.items():
+                    results["format_clean_ge98"][label] = _condition_model_f1_cols(
+                        clean, f"{label} (fmt≥0.98)", cols
+                    )
     fig5a_stem_gram_f1(results, odir)
     fig5b_stem_gram_by_quartile(df, odir)
     fig5b_stem_gram_by_quartile_bars(df, odir)

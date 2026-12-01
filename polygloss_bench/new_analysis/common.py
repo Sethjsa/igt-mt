@@ -487,19 +487,38 @@ def holm(pvals: dict[str, float]) -> dict[str, float]:
 def fit_mixedlm(formula: str, data: pd.DataFrame) -> tuple:
     """
     Fit MixedLM with fallback RE structures:
-      (1|lang) + vc(model)  →  (1|lang) + C(model) fixed  →  (1|lang)
+      - If each (lang, model) cell has 1 row: crossed (1|lang) + (1|model)
+        via single-group vc_formula (avoiding statsmodels' nested-vc degeneracy).
+      - If (lang, model) cells have repeated rows (e.g., multiple conditions):
+        (1|lang) + (1|lang:model) with explicit re_formula='1'.
+      Fallbacks: (1|lang) + C(model) fixed  →  (1|lang).
     Returns (fit, re_structure_used).
     """
     import statsmodels.formula.api as smf
 
-    data = data.reset_index(drop=True)
+    data = data.reset_index(drop=True).copy()
+    has_repeated_cells = bool(
+        {"lang", "model"}.issubset(data.columns)
+        and data.duplicated(subset=["lang", "model"]).any()
+    )
     for re_struct in ["lang+model", "lang+C(model)_fixed", "lang"]:
         try:
             with warnings.catch_warnings():
                 warnings.simplefilter("ignore")
                 if re_struct == "lang+model":
-                    md = smf.mixedlm(formula, data=data, groups=data["lang"],
-                                     vc_formula={"model": "0 + C(model)"})
+                    if has_repeated_cells:
+                        md = smf.mixedlm(
+                            formula, data=data, groups=data["lang"],
+                            re_formula="1",
+                            vc_formula={"model": "0 + C(model)"},
+                        )
+                    else:
+                        data["_one"] = 1
+                        md = smf.mixedlm(
+                            formula, data=data, groups=data["_one"],
+                            re_formula="0",
+                            vc_formula={"lang": "0 + C(lang)", "model": "0 + C(model)"},
+                        )
                 elif re_struct == "lang+C(model)_fixed":
                     md = smf.mixedlm(formula + " + C(model)", data=data, groups=data["lang"])
                 else:

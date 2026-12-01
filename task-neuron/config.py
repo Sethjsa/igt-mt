@@ -74,24 +74,34 @@ class Config:
     token_region: str = "source"
 
     # selection: neuron selection algorithm.
-    # "tan"         = cumulative activation mass (Tan et al. 2024) — default, 7 conditions.
-    # "contrastive" = contrastive criterion only (Wang et al. 2022 / Rimsky et al. 2024 style);
-    #                 9 conditions, output goes to a separate _contrastive directory.
-    # "both"        = Tan conditions first, then contrastive appended; 9 conditions, same
-    #                 output directory as "tan" (contrastive is a superset of tan).
+    # "tan"             = cumulative activation mass (Tan et al. 2024) — default, 7 conditions.
+    # "contrastive"     = contrastive criterion only (Wang et al. 2022 / Rimsky et al. 2024 style);
+    #                     9 conditions, output goes to a separate _contrastive directory.
+    # "both"            = Tan conditions first, then contrastive appended; 9 conditions, same
+    #                     output directory as "tan" (contrastive is a superset of tan).
+    # "lape"            = LAPE entropy-based selection (Tang et al. 2024).
+    # "contrastive_eng" = Eng-subtracted contrastive top-k selection (p_task - p_eng)
+    #                     across {MT, IGT, IGT-lex, IGT-gram, Seg} + Eng control (p_eng - p_seg)
+    #                     + layer-matched random control. Exact equal neuron budgets across
+    #                     tasks and models.
     selection: str = "tan"
+
+    # Minimum firing rate on the target task for contrastive_eng selection
+    # (prevents selecting near-dead neurons with small noise differences).
+    min_task_rate: float = 0.05
 
     num_fewshot: int = 10
     seed: int = 42
 
-    # Seed for the ablate-random control ONLY. Kept separate from `seed` because
-    # `seed` also drives few-shot demonstration sampling: changing it to get a
-    # different random neuron draw would silently change the prompts too, so the
-    # new random condition would no longer be comparable to the `none` baseline
-    # it is tested against. Vary this instead to obtain independent draws.
-    # Each value writes its own condition, `ablate-random` for the default 42 and
+    # Seed(s) for the ablate-random control ONLY. Kept separate from `seed`
+    # because `seed` also drives few-shot demonstration sampling: changing it to
+    # get a different random neuron draw would silently change the prompts too,
+    # so the new random condition would no longer be comparable to the `none`
+    # baseline it is tested against. Vary these instead to obtain independent draws.
+    # Each value writes its own condition: `ablate-random` for 42 and
     # `ablate-random-s<N>` otherwise, so multiple seeds coexist in one run dir.
     random_seed: int = 42
+    random_seeds: tuple[int, ...] = (42, 43, 44)
 
     # -----------------------------------------------------------------------
     # LAPE selection (Tang et al. 2024, arXiv 2402.16438)
@@ -112,12 +122,16 @@ class Config:
     # -----------------------------------------------------------------------
     # Generation
     # -----------------------------------------------------------------------
-    gen_batch_size: int = 4               # records per model.generate call in Stage 4
+    gen_batch_size: int = 4               # max records per model.generate call in Stage 4
+    max_prompt_tokens: int = 24576        # dynamic token-budget cap per batch (prevents 48GB OOM on long prompts)
     max_eval_per_lang: int | None = None  # cap eval records per language (None = all)
     use_flash_attention: bool = False     # use sdpa (PyTorch fused attention) if True
     use_compile: bool = False             # torch.compile the model before generation
-    max_new_tokens_mt: int = 256          # MT generation cap (translations rarely exceed this)
-    max_new_tokens_igt: int = 256         # IGT generation cap (glosses rarely exceed this)
+    max_new_tokens_mt: int = 96           # MT generation cap (p99 gold ≈ 28 tok, max ≈ 78 tok)
+    max_new_tokens_igt: int = 112         # IGT generation cap (p99 gold ≈ 40 tok, max ≈ 85 tok)
+    max_new_tokens_seg: int = 112         # Segmentation generation cap (p99 gold ≈ 35 tok)
+    max_new_tokens_eng: int = 96          # English control generation cap
+    include_freq_random: bool = False     # also run firing-rate-matched random control (ablate-random-freq)
 
     # -----------------------------------------------------------------------
     # Paths (resolved relative to repo root at runtime)
@@ -140,32 +154,45 @@ class Config:
     def cache_dir(self) -> Path:
         return self.repo_root / "task-neuron" / "cache"
 
+    def k_str(self) -> str:
+        """Format k for cache/output filenames without collisions (e.g. 0.005 → 0p005, 0.10 → 0p10)."""
+        if abs(self.k - round(self.k, 2)) < 1e-9:
+            return f"{self.k:.2f}".replace(".", "p")
+        return f"{self.k:g}".replace(".", "p")
+
     def activation_cache_path(self, model_short: str, task: str) -> Path:
         return self.cache_dir / f"a_t_{model_short}_{task}_{self.token_region}.pt"
 
     def neuron_cache_path(self, model_short: str, task: str) -> Path:
-        k_str = f"{self.k:.2f}".replace(".", "p")
-        prefix = "neurons_lape" if self.selection == "lape" else "neurons"
-        return self.cache_dir / f"{prefix}_{model_short}_{task}_k{k_str}_{self.token_region}.json"
+        ks = self.k_str()
+        if self.selection == "lape":
+            prefix = "neurons_lape"
+        elif self.selection == "contrastive_eng":
+            prefix = "neurons_ceng"
+        else:
+            prefix = "neurons"
+        return self.cache_dir / f"{prefix}_{model_short}_{task}_k{ks}_{self.token_region}.json"
 
     def split_cache_path(self) -> Path:
         return self.cache_dir / f"split_{self.bpc_model}.json"
 
     def run_output_dir(self, model_short: str) -> Path:
         """Output directory unique to (model, k, token_region[, selection])."""
-        k_str = f"{self.k:.2f}".replace(".", "p")
+        ks = self.k_str()
         if self.selection == "lape":
             suffix = "_lape"
         elif self.selection == "contrastive":
             suffix = "_contrastive"
+        elif self.selection == "contrastive_eng":
+            suffix = "_contrastive_eng"
         else:
             suffix = ""
-        return self.output_dir / f"{model_short}_k{k_str}_{self.token_region}{suffix}"
+        return self.output_dir / f"{model_short}_k{ks}_{self.token_region}{suffix}"
 
     def contrastive_cache_path(self, model_short: str, variant: str) -> Path:
         """Cache path for a contrastive neuron set. variant ∈ {'mt-pref', 'igt-pref'}."""
-        k_str = f"{self.k:.2f}".replace(".", "p")
-        return self.cache_dir / f"neurons_{model_short}_contrastive_{variant}_k{k_str}_{self.token_region}.json"
+        ks = self.k_str()
+        return self.cache_dir / f"neurons_{model_short}_contrastive_{variant}_k{ks}_{self.token_region}.json"
 
 
 # ---------------------------------------------------------------------------

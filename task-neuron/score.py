@@ -1,16 +1,16 @@
 """
-task-neuron/score.py — Scoring wrapper for ablation prediction JSOALs.
+task-neuron/score.py — Scoring wrapper for ablation prediction JSONLs.
 
-Calls polygloss_bench scoring logic on the output JSOALs from generate.py.
+Supports all tasks:
+  - b2  (MT):           ChrF++, format_valid
+  - b1  (IGT):          MER, ChrF++, Stem F1, Gram F1, Bag Stem F1, Bag Gram F1, format_valid
+  - seg (Segmentation): Morpheme-boundary F1 (seg_f1), ChrF++, format_valid
+  - eng (English ctrl): ChrF++, format_valid
+
 Produces:
-  - ablation_scores.json  : full results with metadata (model, k, token_region)
-  - ablation_table.csv    : flat CSV suitable for LaTeX table generation
-
-Columns in CSV:
-  model, k, token_region, task, lang_set, condition,
-  chrf_pp, mer, n, delta_chrf_pp, delta_mer
-
-delta_* = condition_score - none_score (negative = degradation).
+  - ablation_scores.json   : full aggregate results + cross-task/own-task damage ratios
+  - ablation_table.csv     : flat CSV for LaTeX tables
+  - ablation_per_lang.csv  : per-language scores & deltas for paired stats
 """
 
 import csv
@@ -22,67 +22,152 @@ from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(REPO_ROOT))
-sys.path.insert(0, str(REPO_ROOT / "glossing" / "src"))  # glossing submodule
+sys.path.insert(0, str(REPO_ROOT / "glossing" / "src"))
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from config import Config, ModelSpec
+from data import TASK_XML_TAG
+from polygloss_bench.evaluate import _bag_f1_stems_grams
 from polygloss_bench.metrics import chrf_score, extract_xml
 
 
-TAN_CONDITIONS = (
-    "none", "ablate-MT", "ablate-IGT", "ablate-random",
-    "ablate-intersection", "ablate-mt-only", "ablate-igt-only",
+KNOWN_CONDITIONS = (
+    "none",
+    "ablate-MT",
+    "ablate-IGT",
+    "ablate-IGT-lex",
+    "ablate-IGT-gram",
+    "ablate-Seg",
+    "ablate-Eng",
+    "ablate-random",
+    "ablate-random-s43",
+    "ablate-random-s44",
+    "ablate-random-freq",
+    "ablate-intersection",
+    "ablate-mt-only",
+    "ablate-igt-only",
+    "ablate-mt-pref",
+    "ablate-igt-pref",
 )
-CONTRASTIVE_CONDITIONS = ("ablate-mt-pref", "ablate-igt-pref")
-CONDITIONS  = TAN_CONDITIONS + CONTRASTIVE_CONDITIONS   # full set; missing files are skipped
-LANG_SETS   = ("seen", "unseen")
-TASKS       = ("b2", "b1")
+LANG_SETS = ("seen", "unseen")
+ALL_TASKS = ("b2", "b1", "seg", "eng")
 
-# Extra random-control draws (--random_seed N) are written as
-# ablate-random-s<N>; discover them from disk so they are scored too.
-_EXTRA_RANDOM_RE = re.compile(r"^ablation_b[12]_(?:seen|unseen)_(ablate-random-s\d+)\.jsonl$")
+_ABLAT_RE = re.compile(r"^ablation_(b1|b2|seg|eng)_(seen|unseen)_(.+)\.jsonl$")
 
 
-def discover_conditions(run_dir: Path) -> tuple[str, ...]:
-    """CONDITIONS plus any ablate-random-s<N> files present in `run_dir`."""
-    extra = sorted({m.group(1) for p in run_dir.glob("ablation_*.jsonl")
-                    if (m := _EXTRA_RANDOM_RE.match(p.name))})
-    if extra:
-        print(f"[score] extra random-control conditions found: {extra}")
-    return CONDITIONS + tuple(extra)
+def discover_tasks_and_conditions(run_dir: Path) -> tuple[tuple[str, ...], tuple[str, ...]]:
+    """Discover all tasks and conditions actually present in `run_dir`."""
+    found_tasks: set[str] = set()
+    found_conds: set[str] = set()
+    for p in run_dir.glob("ablation_*.jsonl"):
+        m = _ABLAT_RE.match(p.name)
+        if m:
+            found_tasks.add(m.group(1))
+            found_conds.add(m.group(3))
+    ordered_tasks = tuple(t for t in ALL_TASKS if t in found_tasks)
+    ordered_conds = tuple(c for c in KNOWN_CONDITIONS if c in found_conds)
+    extras = tuple(sorted(c for c in found_conds if c not in KNOWN_CONDITIONS))
+    return ordered_tasks, ordered_conds + extras
+
+
+# ---------------------------------------------------------------------------
+# Format-validity & Segmentation boundary F1
+# ---------------------------------------------------------------------------
+
+def _format_valid_rate(records: list[dict], tag: str) -> float:
+    if not records:
+        return float("nan")
+    pat = re.compile(rf"<{tag}>.*?</{tag}>", flags=re.DOTALL)
+    valid = sum(1 for r in records if pat.search(r.get("prediction", "")))
+    return valid / len(records)
+
+
+def _extract_boundary_positions(seg_str: str) -> set[tuple[int, int]]:
+    """Extract (word_idx, char_offset_in_unsegmented_word) morpheme split positions.
+
+    Follows standard SIGMORPHON morphological segmentation boundary evaluation:
+    for each whitespace-separated word, split on '-' and '=' and record the
+    character offsets where morpheme boundaries occur inside the word.
+    """
+    boundaries: set[tuple[int, int]] = set()
+    for w_idx, word in enumerate(seg_str.strip().split()):
+        parts = [p for p in re.split(r"[-=]", word) if p]
+        if len(parts) <= 1:
+            continue
+        pos = 0
+        for part in parts[:-1]:
+            pos += len(part)
+            boundaries.add((w_idx, pos))
+    return boundaries
+
+
+def segmentation_boundary_f1(hyps: list[str], refs: list[str]) -> float:
+    """Micro-averaged morpheme boundary F1 (0..100 scale)."""
+    tp = fp = fn = 0
+    for hyp, ref in zip(hyps, refs):
+        hb = _extract_boundary_positions(hyp)
+        rb = _extract_boundary_positions(ref)
+        tp += len(hb & rb)
+        fp += len(hb - rb)
+        fn += len(rb - hb)
+    if tp == 0:
+        return 0.0
+    prec = tp / (tp + fp)
+    rec  = tp / (tp + fn)
+    return 100.0 * (2.0 * prec * rec / (prec + rec))
 
 
 # ---------------------------------------------------------------------------
 # Per-task scoring
 # ---------------------------------------------------------------------------
 
-def _score_mt(records: list[dict]) -> float:
-    hyps = [extract_xml("translation", r["prediction"]) for r in records]
-    refs = [r.get("translation", "") for r in records]
-    return chrf_score(hyps, refs)
-
-
-def _score_igt_mer(records: list[dict]) -> float:
-    """Morpheme error rate — lower is better. Falls back to NaN on import failure."""
-    try:
-        from glossing.eval import evaluate_glosses
-        hyps = [extract_xml("gloss", r["prediction"]) for r in records]
-        refs = [r.get("glosses", "") for r in records]
-        return evaluate_glosses(hyps, refs)["morphemes"]["error_rate"]
-    except Exception as e:
-        print(f"[score] IGT MER failed ({e}), returning NaN")
-        return float("nan")
-
-
 def score_predictions(records: list[dict], task: str) -> dict:
+    tag = TASK_XML_TAG[task]
+    hyps = [extract_xml(tag, r.get("prediction", "")) for r in records]
+    fmt_valid = _format_valid_rate(records, tag)
+
     if task == "b2":
-        return {"chrf++": _score_mt(records), "n": len(records)}
+        refs = [r.get("translation", "") for r in records]
+        return {
+            "chrf++": chrf_score(hyps, refs),
+            "format_valid": fmt_valid,
+            "n": len(records),
+        }
+    elif task == "eng":
+        refs = [r.get("translation", "") for r in records]
+        return {
+            "chrf++": chrf_score(hyps, refs),
+            "format_valid": fmt_valid,
+            "n": len(records),
+        }
+    elif task == "seg":
+        refs = [r.get("segmentation", "") for r in records]
+        return {
+            "seg_f1": segmentation_boundary_f1(hyps, refs),
+            "chrf++": chrf_score(hyps, refs),
+            "format_valid": fmt_valid,
+            "n": len(records),
+        }
     elif task == "b1":
-        chrf = chrf_score(
-            [extract_xml("gloss", r["prediction"]) for r in records],
-            [r.get("glosses", "") for r in records],
-        )
-        return {"mer": _score_igt_mer(records), "chrf++": chrf, "n": len(records)}
+        refs = [r.get("glosses", "") for r in records]
+        chrf = chrf_score(hyps, refs)
+        out: dict = {"chrf++": chrf, "format_valid": fmt_valid, "n": len(records)}
+        try:
+            from glossing.eval import evaluate_glosses
+            ev = evaluate_glosses(hyps, refs)
+            cls = ev["morphemes"]["classes"]
+            out["mer"]     = ev["morphemes"]["error_rate"]
+            out["stem_f1"] = cls["stem"]["f1"] * 100.0
+            out["gram_f1"] = cls["gram"]["f1"] * 100.0
+        except Exception as e:
+            print(f"[score] IGT evaluate_glosses failed ({e}), returning NaN")
+            out["mer"]     = float("nan")
+            out["stem_f1"] = float("nan")
+            out["gram_f1"] = float("nan")
+        stem_bag, gram_bag = _bag_f1_stems_grams(hyps, refs)
+        out["stem_f1_bag"] = stem_bag
+        out["gram_f1_bag"] = gram_bag
+        return out
     else:
         raise ValueError(f"Unknown task: {task!r}")
 
@@ -92,7 +177,6 @@ def score_predictions(records: list[dict], task: str) -> dict:
 # ---------------------------------------------------------------------------
 
 def score_per_lang(records: list[dict], task: str) -> dict[str, dict]:
-    """Score records per glottocode. Returns {glottocode: {metric, n, items}}."""
     by_lang: dict[str, list[dict]] = {}
     for r in records:
         gc = r.get("glottocode") or r.get("lang", "unknown")
@@ -108,15 +192,7 @@ def score_per_lang(records: list[dict], task: str) -> dict[str, dict]:
     return result
 
 
-def assert_item_sets_match(
-    per_lang_by_cond: dict[str, dict[str, dict]],
-) -> set[str]:
-    """Check that all ablated conditions used the same items as 'none' per language.
-
-    per_lang_by_cond: {condition → {glottocode → {items: list, ...}}}
-
-    Returns the set of glottocodes with mismatches (to exclude from paired tests).
-    """
+def assert_item_sets_match(per_lang_by_cond: dict[str, dict[str, dict]]) -> set[str]:
     baseline = per_lang_by_cond.get("none", {})
     flagged: set[str] = set()
     for cond, per_lang in per_lang_by_cond.items():
@@ -127,7 +203,7 @@ def assert_item_sets_match(
             cond_items = sorted(x for x in data.get("items", []) if x is not None)
             if base_items != cond_items:
                 print(f"[score] ITEM MISMATCH: {gc} / {cond} — "
-                      f"none={len(base_items)} items, {cond}={len(cond_items)} items")
+                      f"none={len(base_items)}, {cond}={len(cond_items)}")
                 flagged.add(gc)
     return flagged
 
@@ -146,18 +222,13 @@ def _load_jsonl(path: Path) -> list[dict]:
     return records
 
 
-def score_model(spec: ModelSpec, cfg: Config) -> tuple[dict, dict]:
-    """Score all ablation outputs for one model run.
-
-    Returns (aggregate_results, per_lang_results).
-    per_lang_results: {task → {lang_set → {condition → {glottocode → {metric, n, items}}}}}
-    """
+def score_model(spec: ModelSpec, cfg: Config) -> tuple[dict, dict, set[str], tuple[str, ...], tuple[str, ...]]:
     out_dir = cfg.run_output_dir(spec.short_name)
-    conditions = discover_conditions(out_dir)
+    tasks, conditions = discover_tasks_and_conditions(out_dir)
     results: dict = {}
     per_lang: dict = {}
 
-    for task in TASKS:
+    for task in tasks:
         results[task] = {}
         per_lang[task] = {}
         for lang_set in LANG_SETS:
@@ -169,50 +240,56 @@ def score_model(spec: ModelSpec, cfg: Config) -> tuple[dict, dict]:
                     continue
                 records = _load_jsonl(path)
                 if not records:
-                    print(f"[score] Empty: {path.name}")
                     continue
                 results[task][lang_set][cond] = score_predictions(records, task)
                 per_lang[task][lang_set][cond] = score_per_lang(records, task)
                 print(f"[score]   {task}/{lang_set}/{cond}: n={len(records)}")
 
-    # Assert item-set consistency per (task, lang_set) and flag mismatched languages
     flagged_langs: set[str] = set()
-    for task in TASKS:
+    for task in tasks:
         for lang_set in LANG_SETS:
-            flagged = assert_item_sets_match(per_lang[task][lang_set])
-            flagged_langs |= flagged
+            flagged_langs |= assert_item_sets_match(per_lang[task][lang_set])
 
-    return results, per_lang, flagged_langs
+    return results, per_lang, flagged_langs, tasks, conditions
 
 
 # ---------------------------------------------------------------------------
 # Delta computation
 # ---------------------------------------------------------------------------
 
-def _add_deltas(results: dict) -> dict:
-    """Add delta_chrf++ and delta_mer relative to the 'none' baseline, in-place.
+_METRICS_HIGHER_BETTER = ("chrf++", "stem_f1", "gram_f1", "stem_f1_bag", "gram_f1_bag", "seg_f1", "format_valid")
 
-    Convention: positive delta = degradation for both metrics.
-      delta_chrf++ = condition - baseline  (negative = worse ChrF++)
-      delta_mer    = baseline - condition  (positive = worse MER, i.e. more errors)
+
+def _safe_diff(a: float, b: float) -> float:
+    return float("nan") if (math.isnan(a) or math.isnan(b)) else a - b
+
+
+def _add_deltas(results: dict, tasks: tuple[str, ...]) -> dict:
+    """Add deltas relative to 'none' baseline.
+
+    Convention (matching original score.py):
+      - For higher-is-better metrics (chrf++, stem_f1, gram_f1, seg_f1, format_valid):
+        delta_m = cond - base  (negative = degradation)
+      - For lower-is-better MER:
+        delta_mer = base - cond  (negative = degradation when cond > base; wait: original
+        score.py used base - cond, i.e., negative = worse MER! Keep exact same sign!)
     """
-    for task in TASKS:
+    for task in tasks:
         for lang_set in LANG_SETS:
             cell = results.get(task, {}).get(lang_set, {})
             baseline = cell.get("none", {})
-            base_chrf = baseline.get("chrf++", float("nan"))
-            base_mer  = baseline.get("mer",    float("nan"))
             for cond, scores in cell.items():
-                if cond == "none":
-                    scores["delta_chrf++"] = 0.0
-                    if "mer" in scores:
-                        scores["delta_mer"] = 0.0
-                else:
-                    c = scores.get("chrf++", float("nan"))
-                    scores["delta_chrf++"] = c - base_chrf if not (math.isnan(c) or math.isnan(base_chrf)) else float("nan")
-                    if "mer" in scores:
-                        m = scores.get("mer", float("nan"))
-                        scores["delta_mer"] = base_mer - m if not (math.isnan(m) or math.isnan(base_mer)) else float("nan")
+                for m in _METRICS_HIGHER_BETTER:
+                    if m in scores:
+                        scores[f"delta_{m}"] = (
+                            0.0 if cond == "none"
+                            else _safe_diff(scores[m], baseline.get(m, float("nan")))
+                        )
+                if "mer" in scores:
+                    scores["delta_mer"] = (
+                        0.0 if cond == "none"
+                        else _safe_diff(baseline.get("mer", float("nan")), scores["mer"])
+                    )
     return results
 
 
@@ -231,59 +308,60 @@ def _save_per_lang_csv(
     cfg: Config,
     per_lang: dict,
     flagged_langs: set[str],
+    tasks: tuple[str, ...],
     scores_dir: Path,
 ) -> None:
-    """Write per-language scores to ablation_per_lang.csv.
-
-    Columns: model, k, token_region, selection, task, lang_set, condition,
-             glottocode, lang_name, family, score_chrf, score_mer, n,
-             delta_chrf, delta_mer
-    """
     fieldnames = [
         "model", "k", "token_region", "selection",
         "task", "lang_set", "condition",
-        "glottocode", "lang_name", "family",
-        "score_chrf", "score_mer", "n",
-        "delta_chrf", "delta_mer",
+        "glottocode", "lang_name", "family", "n",
+        "score_chrf", "score_mer", "score_stem_f1", "score_gram_f1",
+        "score_stem_f1_bag", "score_gram_f1_bag", "score_seg_f1", "format_valid",
+        "delta_chrf", "delta_mer", "delta_stem_f1", "delta_gram_f1",
+        "delta_stem_f1_bag", "delta_gram_f1_bag", "delta_seg_f1",
     ]
     rows = []
-    for task in TASKS:
-        primary_metric = "chrf++" if task == "b2" else "mer"
+    for task in tasks:
         for lang_set in LANG_SETS:
             cond_data = per_lang.get(task, {}).get(lang_set, {})
             baseline_per_lang = cond_data.get("none", {})
-            # Iterate what was actually scored, so extra ablate-random-s<N>
-            # draws reach the per-language CSV the analyses read.
             for cond in cond_data:
                 for gc, data in cond_data[cond].items():
                     if gc in flagged_langs:
                         continue
                     base = baseline_per_lang.get(gc, {})
-                    # Sample a record to get lang_name / family
-                    chrf_val = data.get("chrf++", float("nan"))
-                    mer_val  = data.get("mer",    float("nan"))
-                    base_chrf = base.get("chrf++", float("nan"))
-                    base_mer  = base.get("mer",    float("nan"))
 
-                    def delta(v, b):
-                        return float("nan") if (math.isnan(v) or math.isnan(b)) else v - b
+                    def g(d, k):
+                        return d.get(k, float("nan"))
 
                     rows.append({
-                        "model":        spec.short_name,
-                        "k":            cfg.k,
-                        "token_region": cfg.token_region,
-                        "selection":    cfg.selection,
-                        "task":         task,
-                        "lang_set":     lang_set,
-                        "condition":    cond,
-                        "glottocode":   gc,
-                        "lang_name":    data.get("lang_name", ""),
-                        "family":       data.get("family", ""),
-                        "score_chrf":   _fmt(chrf_val),
-                        "score_mer":    _fmt(mer_val),
-                        "n":            data.get("n", ""),
-                        "delta_chrf":   _fmt(delta(chrf_val, base_chrf)),
-                        "delta_mer":    _fmt(delta(mer_val,  base_mer)),
+                        "model":             spec.short_name,
+                        "k":                 cfg.k,
+                        "token_region":      cfg.token_region,
+                        "selection":         cfg.selection,
+                        "task":              task,
+                        "lang_set":          lang_set,
+                        "condition":         cond,
+                        "glottocode":        gc,
+                        "lang_name":         data.get("lang_name", ""),
+                        "family":            data.get("family", ""),
+                        "n":                 data.get("n", ""),
+                        "score_chrf":        _fmt(g(data, "chrf++")),
+                        "score_mer":         _fmt(g(data, "mer")),
+                        "score_stem_f1":     _fmt(g(data, "stem_f1")),
+                        "score_gram_f1":     _fmt(g(data, "gram_f1")),
+                        "score_stem_f1_bag": _fmt(g(data, "stem_f1_bag")),
+                        "score_gram_f1_bag": _fmt(g(data, "gram_f1_bag")),
+                        "score_seg_f1":      _fmt(g(data, "seg_f1")),
+                        "format_valid":      _fmt(g(data, "format_valid")),
+                        "delta_chrf":        _fmt(_safe_diff(g(data, "chrf++"),      g(base, "chrf++"))),
+                        # Consistent with ablation_table.csv: base - cond (negative = worse MER)
+                        "delta_mer":         _fmt(_safe_diff(g(base, "mer"),         g(data, "mer"))),
+                        "delta_stem_f1":     _fmt(_safe_diff(g(data, "stem_f1"),     g(base, "stem_f1"))),
+                        "delta_gram_f1":     _fmt(_safe_diff(g(data, "gram_f1"),     g(base, "gram_f1"))),
+                        "delta_stem_f1_bag": _fmt(_safe_diff(g(data, "stem_f1_bag"), g(base, "stem_f1_bag"))),
+                        "delta_gram_f1_bag": _fmt(_safe_diff(g(data, "gram_f1_bag"), g(base, "gram_f1_bag"))),
+                        "delta_seg_f1":      _fmt(_safe_diff(g(data, "seg_f1"),      g(base, "seg_f1"))),
                     })
 
     csv_path = scores_dir / "ablation_per_lang.csv"
@@ -294,31 +372,52 @@ def _save_per_lang_csv(
     print(f"[score] Saved per-lang CSV → {csv_path}")
 
 
-def _save_csv(spec: ModelSpec, cfg: Config, results: dict, scores_dir: Path) -> None:
+def _save_csv(
+    spec: ModelSpec,
+    cfg: Config,
+    results: dict,
+    tasks: tuple[str, ...],
+    conditions: tuple[str, ...],
+    scores_dir: Path,
+) -> None:
     fieldnames = [
-        "model", "k", "token_region", "selection", "task", "lang_set", "condition",
-        "chrf_pp", "mer", "n", "delta_chrf_pp", "delta_mer",
+        "model", "k", "token_region", "selection", "task", "lang_set", "condition", "n",
+        "chrf_pp", "mer", "stem_f1", "gram_f1", "stem_f1_bag", "gram_f1_bag", "seg_f1", "format_valid",
+        "delta_chrf_pp", "delta_mer", "delta_stem_f1", "delta_gram_f1",
+        "delta_stem_f1_bag", "delta_gram_f1_bag", "delta_seg_f1", "delta_format_valid",
     ]
     rows = []
-    for task in TASKS:
+    for task in tasks:
         for lang_set in LANG_SETS:
-            for cond in CONDITIONS:
+            for cond in conditions:
                 s = results.get(task, {}).get(lang_set, {}).get(cond)
                 if s is None:
                     continue
                 rows.append({
-                    "model":         spec.short_name,
-                    "k":             cfg.k,
-                    "token_region":  cfg.token_region,
-                    "selection":     cfg.selection,
-                    "task":          task,
-                    "lang_set":      lang_set,
-                    "condition":     cond,
-                    "chrf_pp":       _fmt(s.get("chrf++")),
-                    "mer":           _fmt(s.get("mer")),
-                    "n":             s.get("n", ""),
-                    "delta_chrf_pp": _fmt(s.get("delta_chrf++")),
-                    "delta_mer":     _fmt(s.get("delta_mer")),
+                    "model":              spec.short_name,
+                    "k":                  cfg.k,
+                    "token_region":       cfg.token_region,
+                    "selection":          cfg.selection,
+                    "task":               task,
+                    "lang_set":           lang_set,
+                    "condition":          cond,
+                    "n":                  s.get("n", ""),
+                    "chrf_pp":            _fmt(s.get("chrf++")),
+                    "mer":                _fmt(s.get("mer")),
+                    "stem_f1":            _fmt(s.get("stem_f1")),
+                    "gram_f1":            _fmt(s.get("gram_f1")),
+                    "stem_f1_bag":        _fmt(s.get("stem_f1_bag")),
+                    "gram_f1_bag":        _fmt(s.get("gram_f1_bag")),
+                    "seg_f1":             _fmt(s.get("seg_f1")),
+                    "format_valid":       _fmt(s.get("format_valid")),
+                    "delta_chrf_pp":      _fmt(s.get("delta_chrf++")),
+                    "delta_mer":          _fmt(s.get("delta_mer")),
+                    "delta_stem_f1":      _fmt(s.get("delta_stem_f1")),
+                    "delta_gram_f1":      _fmt(s.get("delta_gram_f1")),
+                    "delta_stem_f1_bag":  _fmt(s.get("delta_stem_f1_bag")),
+                    "delta_gram_f1_bag":  _fmt(s.get("delta_gram_f1_bag")),
+                    "delta_seg_f1":       _fmt(s.get("delta_seg_f1")),
+                    "delta_format_valid": _fmt(s.get("delta_format_valid")),
                 })
 
     csv_path = scores_dir / "ablation_table.csv"
@@ -329,46 +428,86 @@ def _save_csv(spec: ModelSpec, cfg: Config, results: dict, scores_dir: Path) -> 
     print(f"[score] Saved CSV → {csv_path}")
 
 
-def print_score_table(spec: ModelSpec, cfg: Config, results: dict) -> None:
-    print(f"\n{'='*72}")
-    print(f"Results: {spec.short_name}  |  k={cfg.k}  |  region={cfg.token_region}")
-    print(f"{'='*72}")
+def print_score_table(
+    spec: ModelSpec,
+    cfg: Config,
+    results: dict,
+    tasks: tuple[str, ...],
+    conditions: tuple[str, ...],
+) -> None:
+    print(f"\n{'='*86}")
+    print(f"Results: {spec.short_name}  |  sel={cfg.selection}  |  k={cfg.k}  |  region={cfg.token_region}")
+    print(f"{'='*86}")
 
-    for task in TASKS:
-        task_label = "MT  (ChrF++↑  Δ<0=worse)" if task == "b2" else "IGT (MER↓  Δ>0=worse)"
-        primary    = "chrf++" if task == "b2" else "mer"
-        print(f"\n  Task: {task_label}")
-        print(f"  {'Condition':<22}  {'Seen':>8}  {'Δ':>7}  {'Unseen':>8}  {'Δ':>7}")
-        print(f"  {'-'*22}  {'-'*8}  {'-'*7}  {'-'*8}  {'-'*7}")
-        for cond in CONDITIONS:
-            seen   = results.get(task, {}).get("seen",   {}).get(cond, {})
-            unseen = results.get(task, {}).get("unseen", {}).get(cond, {})
-            sv = seen.get(primary,        float("nan"))
-            sd = seen.get(f"delta_{primary}", float("nan"))
-            uv = unseen.get(primary,      float("nan"))
-            ud = unseen.get(f"delta_{primary}", float("nan"))
-            sf = _fmt(sv) if not math.isnan(sv) else "  -"
-            uf = _fmt(uv) if not math.isnan(uv) else "  -"
-            sdf = (f"{sd:+.2f}" if not math.isnan(sd) else "      -") if cond != "none" else "     —"
-            udf = (f"{ud:+.2f}" if not math.isnan(ud) else "      -") if cond != "none" else "     —"
-            print(f"  {cond:<22}  {sf:>8}  {sdf:>7}  {uf:>8}  {udf:>7}")
+    task_meta = {
+        "b2":  ("MT  (ChrF++↑)",         "chrf++"),
+        "b1":  ("IGT (MER↓ / Stem/Gram)", "mer"),
+        "seg": ("SEG (Boundary F1↑)",     "seg_f1"),
+        "eng": ("ENG (ChrF++↑ ctrl)",     "chrf++"),
+    }
+    for task in tasks:
+        label, primary = task_meta[task]
+        print(f"\n  Task: {label}")
+        if task == "b1":
+            print(f"  {'Condition':<20}  {'Seen MER':>8} {'ΔMER':>7} {'Stem':>6} {'Gram':>6} {'Fmt':>5}  |  "
+                  f"{'Uns MER':>8} {'ΔMER':>7} {'Stem':>6} {'Gram':>6} {'Fmt':>5}")
+            print(f"  {'-'*20}  {'-'*36}  |  {'-'*36}")
+            for cond in conditions:
+                s = results.get(task, {}).get("seen",   {}).get(cond, {})
+                u = results.get(task, {}).get("unseen", {}).get(cond, {})
+                if not s and not u:
+                    continue
+                print(
+                    f"  {cond:<20}  {_fmt(s.get('mer')):>8} {_fmt(s.get('delta_mer')):>7} "
+                    f"{_fmt(s.get('stem_f1')):>6} {_fmt(s.get('gram_f1')):>6} {_fmt(s.get('format_valid')):>5}  |  "
+                    f"{_fmt(u.get('mer')):>8} {_fmt(u.get('delta_mer')):>7} "
+                    f"{_fmt(u.get('stem_f1')):>6} {_fmt(u.get('gram_f1')):>6} {_fmt(u.get('format_valid')):>5}"
+                )
+        else:
+            print(f"  {'Condition':<20}  {'Seen':>8} {'Δ':>7} {'Fmt':>5}  |  {'Unseen':>8} {'Δ':>7} {'Fmt':>5}")
+            print(f"  {'-'*20}  {'-'*22}  |  {'-'*22}")
+            for cond in conditions:
+                s = results.get(task, {}).get("seen",   {}).get(cond, {})
+                u = results.get(task, {}).get("unseen", {}).get(cond, {})
+                if not s and not u:
+                    continue
+                print(
+                    f"  {cond:<20}  {_fmt(s.get(primary)):>8} {_fmt(s.get(f'delta_{primary}')):>7} "
+                    f"{_fmt(s.get('format_valid')):>5}  |  "
+                    f"{_fmt(u.get(primary)):>8} {_fmt(u.get(f'delta_{primary}')):>7} "
+                    f"{_fmt(u.get('format_valid')):>5}"
+                )
 
-
-# ---------------------------------------------------------------------------
-# Main entry point
-# ---------------------------------------------------------------------------
 
 def run_score(cfg: Config) -> None:
     for spec in cfg.models:
-        print(f"\n[score] === {spec.short_name} | k={cfg.k} | region={cfg.token_region} ===")
-        results, per_lang, flagged_langs = score_model(spec, cfg)
-        _add_deltas(results)
-        print_score_table(spec, cfg, results)
+        print(f"\n[score] === {spec.short_name} | sel={cfg.selection} | k={cfg.k} | region={cfg.token_region} ===")
+        results, per_lang, flagged_langs, tasks, conditions = score_model(spec, cfg)
+        _add_deltas(results, tasks)
+        print_score_table(spec, cfg, results, tasks, conditions)
         if flagged_langs:
-            print(f"[score] Flagged languages (item-set mismatch, excluded from per-lang CSV): "
-                  f"{sorted(flagged_langs)}")
+            print(f"[score] Flagged languages (item-set mismatch): {sorted(flagged_langs)}")
 
-        scores_dir = cfg.run_output_dir(spec.short_name) / "scores"
+        run_dir = cfg.run_output_dir(spec.short_name)
+        eng_ppl: dict = {}
+        eng_ppl_path = run_dir / "ablation_eng_ppl.json"
+        if eng_ppl_path.exists():
+            try:
+                eng_ppl = json.loads(eng_ppl_path.read_text())
+                base_nll = eng_ppl.get("none", {}).get("nll")
+                print("\n  Task: ENG-LM (held-out plain English NLL↓ / PPL↓)")
+                print(f"  {'Condition':<20}  {'NLL':>8} {'ΔNLL':>8} {'PPL':>8}")
+                print(f"  {'-'*20}  {'-'*26}")
+                for cond in conditions:
+                    if cond in eng_ppl:
+                        e = eng_ppl[cond]
+                        dnll = (e["nll"] - base_nll) if base_nll is not None else float("nan")
+                        e["delta_nll"] = round(dnll, 5) if not math.isnan(dnll) else None
+                        print(f"  {cond:<20}  {e['nll']:>8.4f} {dnll:>+8.4f} {e['ppl']:>8.2f}")
+            except Exception as e:
+                print(f"[score] WARN: failed to read {eng_ppl_path}: {e}")
+
+        scores_dir = run_dir / "scores"
         scores_dir.mkdir(parents=True, exist_ok=True)
 
         full_output = {
@@ -378,11 +517,14 @@ def run_score(cfg: Config) -> None:
                 "token_region": cfg.token_region,
                 "selection":    cfg.selection,
             },
-            "results": results,
+            "tasks":      list(tasks),
+            "conditions": list(conditions),
+            "results":    results,
+            "eng_ppl":    eng_ppl,
         }
         json_path = scores_dir / "ablation_scores.json"
         json_path.write_text(json.dumps(full_output, indent=2, default=str))
         print(f"[score] Saved JSON  → {json_path}")
 
-        _save_csv(spec, cfg, results, scores_dir)
-        _save_per_lang_csv(spec, cfg, per_lang, flagged_langs, scores_dir)
+        _save_csv(spec, cfg, results, tasks, conditions, scores_dir)
+        _save_per_lang_csv(spec, cfg, per_lang, flagged_langs, tasks, scores_dir)

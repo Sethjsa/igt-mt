@@ -4,8 +4,8 @@ TABLE 2 (E2) — Mixed model, within-language (lang random intercept + model var
 ==============================================================================
 direction RE                 β_cross              95% CI         p    R²m    R²c
 ------------------------------------------------------------------------------
-IGT       lang+model          -0.735 [ -0.750, -0.721]    <.001*  0.667  0.833
-MT        lang+model          -0.673 [ -0.683, -0.664]    <.001*  0.695  0.847
+IGT       lang+model          -0.466 [ -0.486, -0.446]    <.001*  0.557  0.918
+MT        lang+model          -0.461 [ -0.481, -0.441]    <.001*  0.601  0.919
 ------------------------------------------------------------------------------
   β_cross = coefficient on the other task's z-scored score, within a
   language, across models. CI excludes 0 in both directions → the RQ1

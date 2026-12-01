@@ -10,34 +10,34 @@ REBUTTAL SUMMARY
 
 (B) RQ1 headline coupling, on the identical 20-model / high-resource-language subset:
     ChrF++  r = +0.612 [+0.450, +0.777]  (n=360)  CI excludes 0: YES
-    COMET   r = +0.552 [+0.367, +0.735]  (n=360)  CI excludes 0: YES
+    COMET   r = +0.552 [+0.367, +0.736]  (n=360)  CI excludes 0: YES
 
 (B2) E4 MT self-penalty (baseline-self)/baseline, ChrF++ vs COMET, same subset (n=360):
-    chrf    median = +0.0112 [+0.0071, +0.0168]  CI excludes 0: YES
-    comet   median = +0.0081 [+0.0057, +0.0104]  CI excludes 0: YES
+    chrf    median = +0.0112 [+0.0059, +0.0188]  CI excludes 0: YES
+    comet   median = +0.0081 [+0.0046, +0.0124]  CI excludes 0: YES
 
 (D) RQ1 headline coupling (E3), stratified by language family (full 20-model set, >= 10 languages per family):
-    Indo-European        (n_langs= 91) before: r=+0.733 [+0.650,+0.805] YES   with controls: r=+0.597 [+0.477,+0.695] YES
-    Atlantic-Congo       (n_langs= 42) before: r=+0.704 [+0.547,+0.812] YES   with controls: r=+0.638 [+0.446,+0.771] YES
-    Austronesian         (n_langs= 39) before: r=+0.836 [+0.771,+0.878] YES   with controls: r=+0.814 [+0.704,+0.878] YES
-    Uralic               (n_langs= 29) before: r=+0.863 [+0.804,+0.919] YES   with controls: r=+0.742 [+0.618,+0.828] YES
+    Indo-European        (n_langs= 91) before: r=+0.733 [+0.650,+0.805] YES   with controls: r=+0.597 [+0.478,+0.695] YES
+    Atlantic-Congo       (n_langs= 42) before: r=+0.705 [+0.551,+0.815] YES   with controls: r=+0.641 [+0.449,+0.776] YES
+    Austronesian         (n_langs= 39) before: r=+0.837 [+0.772,+0.878] YES   with controls: r=+0.815 [+0.704,+0.878] YES
+    Uralic               (n_langs= 29) before: r=+0.866 [+0.809,+0.921] YES   with controls: r=+0.750 [+0.630,+0.834] YES
     Afro-Asiatic         (n_langs= 22) before: r=+0.819 [+0.763,+0.888] YES   with controls: r=+0.718 [+0.580,+0.850] YES
     Sino-Tibetan         (n_langs= 13) before: r=+0.855 [+0.754,+0.909] YES   with controls: r=+0.846 [+0.663,+0.916] YES
-    Nakh-Daghestanian    (n_langs= 12) before: r=+0.668 [+0.154,+0.881] YES   with controls: r=+0.538 [+0.260,+0.830] no
+    Nakh-Daghestanian    (n_langs= 12) before: r=+0.668 [+0.154,+0.881] YES   with controls: r=+0.538 [-0.067,+0.830] no
     Mayan                (n_langs= 11) before: r=+0.628 [+0.246,+0.866] YES   with controls: r=+0.599 [+0.285,+0.851] YES
 
 (C1) RQ1 — full 20-model set vs 9-model no-Qwen set:
-    E1 M4 delta-R^2   IGT: +0.327 -> +0.326    MT: +0.299 -> +0.293
-    E2 IGT mixed-model cross-task beta  -0.735 [-0.750,-0.721]  ->  -0.736 [-0.761,-0.711]
-    E2 MT  mixed-model cross-task beta  -0.673 [-0.683,-0.664]  ->  -0.661 [-0.674,-0.648]
-    E3 residual r     +0.704 [+0.656, +0.747] (excl.0: YES)  ->  +0.698 [+0.648, +0.744] (excl.0: YES)
+    E1 M4 delta-R^2   IGT: +0.327 -> +0.326    MT: +0.300 -> +0.293
+    E2 IGT mixed-model cross-task beta  -0.466 [-0.486,-0.446]  ->  -0.479 [-0.509,-0.450]
+    E2 MT  mixed-model cross-task beta  -0.461 [-0.481,-0.441]  ->  -0.478 [-0.507,-0.449]
+    E3 residual r     +0.704 [+0.656, +0.748] (excl.0: YES)  ->  +0.698 [+0.648, +0.744] (excl.0: YES)
 
 (C2) RQ2 — full set vs no-Qwen set:
     E4 MT  gold-baseline  +19.321 [+19.135,+19.507]  ->  +19.281 [+19.003,+19.560]
     E4 MT  self-baseline  -1.324 [-1.510,-1.138]  ->  -1.349 [-1.627,-1.070]
     E4 IGT gold-baseline  -0.081 [-0.083,-0.080]  ->  -0.080 [-0.082,-0.078]
-    E4 IGT self-baseline  +0.029 [+0.028,+0.031]  ->  +0.032 [+0.030,+0.034]
-    E5 competence x task interaction  +0.0064 [+0.0010,+0.0118]  ->  -0.0025 [-0.0126,+0.0076]
+    E4 IGT self-baseline  +0.030 [+0.028,+0.031]  ->  +0.032 [+0.030,+0.034]
+    E5 competence x task interaction  +0.0052 [-0.0016,+0.0121]  ->  -0.0040 [-0.0140,+0.0060]
     E6 lex-only−baseline   +17.264 [+17.089,+17.438]  ->  +17.234 [+16.968,+17.500]
     E6 gram-only−baseline  +0.912 [+0.737,+1.087]  ->  +0.863 [+0.597,+1.129]
 

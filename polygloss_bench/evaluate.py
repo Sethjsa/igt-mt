@@ -9,10 +9,11 @@ Usage:
 import argparse
 import json
 import sys
-from collections import defaultdict
+from collections import Counter, defaultdict
 from pathlib import Path
 
 from glossing.eval import evaluate_glosses
+from glossing.igt import IGT, gloss_string_to_morpheme_glosses
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(REPO_ROOT))
@@ -57,17 +58,51 @@ def _extract_igt_pairs(records: list[dict], task: str) -> tuple[list[str], list[
     return hyps, refs
 
 
+def _bag_f1_stems_grams(hyps: list[str], refs: list[str]) -> tuple[float, float]:
+    """Alignment-invariant (multiset/bag) Stem F1 and Gram F1, skipping [SEP]."""
+    perf = {
+        "stem": {"correct": 0, "pred": 0, "gold": 0},
+        "gram": {"correct": 0, "pred": 0, "gold": 0},
+    }
+    for h, r in zip(hyps, refs):
+        pm = [t for t in gloss_string_to_morpheme_glosses(h) if t != IGT.SEP_TOKEN]
+        gm = [t for t in gloss_string_to_morpheme_glosses(r) if t != IGT.SEP_TOKEN]
+        for key, fn in (("gram", str.isupper), ("stem", lambda s: not s.isupper())):
+            cp = Counter(t for t in pm if fn(t))
+            cg = Counter(t for t in gm if fn(t))
+            perf[key]["pred"] += sum(cp.values())
+            perf[key]["gold"] += sum(cg.values())
+            perf[key]["correct"] += sum((cp & cg).values())
+
+    def _f1(d: dict[str, int]) -> float:
+        c, p, g = d["correct"], d["pred"], d["gold"]
+        if c == 0 or p == 0 or g == 0:
+            return 0.0
+        pr, rc = c / p, c / g
+        return round(100.0 * 2 * pr * rc / (pr + rc), 4)
+
+    return _f1(perf["stem"]), _f1(perf["gram"])
+
+
 def _score_igt(records: list[dict], task: str) -> dict[str, float]:
     hyps, refs = _extract_igt_pairs(records, task)
     scores = evaluate_glosses(hyps, refs)
     cls = scores["morphemes"]["classes"]
+    stem_bag, gram_bag = _bag_f1_stems_grams(hyps, refs)
+    fmt_valid = sum(
+        1 for r in records
+        if "<gloss>" in (r.get("prediction") or "") and "</gloss>" in (r.get("prediction") or "")
+    ) / len(records)
     return {
         "word_acc":     round(100 * scores["words"]["accuracy"]["micro"], 4),
         "morpheme_acc": round(100 * scores["morphemes"]["accuracy"]["micro"], 4),
         "stem_f1":      round(100 * cls["stem"]["f1"], 4),
         "gram_f1":      round(100 * cls["gram"]["f1"], 4),
+        "stem_f1_bag":  stem_bag,
+        "gram_f1_bag":  gram_bag,
         "morpheme_er":  round(scores["morphemes"]["error_rate"], 4),
         "chrf++":       chrf_score(hyps, refs),
+        "format_valid": round(fmt_valid, 4),
     }
 
 

@@ -4,11 +4,13 @@ TABLE 2b (E4b) — Stem F1 / Gram F1 by condition
 ==============================================================================
 metric    contrast   estimate              95% CI    p_holm
 ------------------------------------------------------------------------------
-Stem F1   G−B          +6.450 [ +6.302, +6.597]     <.001*
-Stem F1   S−B          -3.282 [ -3.430, -3.135]     <.001*
-Stem F1   G−S          +9.732 [ +9.585, +9.880]     <.001*
-Gram F1   G−B          +1.045 [ +0.913, +1.178]     <.001*
-Gram F1   S−B          -1.107 [ -1.240, -0.975]     <.001*
-Gram F1   G−S          +2.153 [ +2.021, +2.285]     <.001*
+Stem F1   G−B          +7.549 [ +7.386, +7.713]     <.001*
+Stem F1   S−B          -2.562 [ -2.725, -2.398]     <.001*
+Stem F1   G−S         +10.111 [ +9.948,+10.275]     <.001*
+Gram F1   G−B          +2.273 [ +2.111, +2.435]     <.001*
+Gram F1   S−B          -0.259 [ -0.420, -0.097]    0.0018*
+Gram F1   G−S          +2.532 [ +2.370, +2.694]     <.001*
 ------------------------------------------------------------------------------
-  gold−baseline: stem +6.450, gram +1.045 → gold translation helps stem (lexical) content more than gram content
+  gold−baseline: stem +7.549, gram +2.273 → gold translation helps stem (lexical) content more than gram content
+  bag-of-morphemes G−B: stem +22.431, gram +5.713
+  format-clean (b1_fmt≥0.98, n=5007) G−B: stem +7.001, gram +0.755

@@ -47,13 +47,13 @@ def verify_model(spec: ModelSpec, cfg: Config, device: str = "cpu") -> None:
     )
     model.eval()
 
-    # 1. Assert SiLU activation
-    # Qwen3.5 nests text config one level deeper (VLM wrapper)
+    # 1. Assert supported gated activation (SwiGLU / GeGLU: f(x)>0 iff x>0)
+    # Qwen3.5 / Gemma-4 nest text config one level deeper (VLM wrapper)
     _tcfg = getattr(model.config, "text_config", model.config)
     hact = getattr(_tcfg, "hidden_act", None) or getattr(_tcfg, "hidden_activation", None)
-    assert hact == "silu", (
-        f"{spec.hf_id}: expected hidden_act='silu', got {hact!r}. "
-        "Verify this is a SwiGLU/Llama-style model before proceeding."
+    assert hact in ("silu", "gelu", "gelu_pytorch_tanh"), (
+        f"{spec.hf_id}: expected hidden_act in ('silu', 'gelu', 'gelu_pytorch_tanh'), got {hact!r}. "
+        "Verify this is a SwiGLU/GeGLU gated-MLP model before proceeding."
     )
     print(f"  hidden_act: {hact!r} ✓")
 

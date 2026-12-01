@@ -144,6 +144,9 @@ def _igt_scores(entry: dict | None, prefix: str, row: dict) -> None:
     s = entry.get("scores", {}) if entry else {}
     for m in IGT_METRICS:
         row[f"{prefix}_{_col(m)}"] = s.get(m, float("nan"))
+    for extra in ("stem_f1_bag", "gram_f1_bag", "format_valid"):
+        if extra in s:
+            row[f"{prefix}_{extra}"] = s[extra]
 
 
 def _mt_score(entry: dict | None, prefix: str, row: dict) -> None:
@@ -250,21 +253,29 @@ def build_dataframe(
     for m in IGT_METRICS:
         c      = _col(m)
         s2_raw = df[f"s2_{c}"]
-        df[f"headroom_igt_{c}"] = np.where(
-            s2_raw > 1e-9, (s2_raw - df[f"g2_{c}"]) / s2_raw, float("nan")
-        )
+        if m == "morpheme_er":
+            df[f"headroom_igt_{c}"] = np.where(
+                s2_raw > 1e-9, (s2_raw - df[f"g2_{c}"]) / s2_raw, float("nan")
+            )
+        else:
+            df[f"headroom_igt_{c}"] = np.where(
+                (100 - s2_raw) > 1e-6, (df[f"g2_{c}"] - s2_raw) / (100 - s2_raw), float("nan")
+            )
 
     # Gold-vs-baseline absolute deltas (positive = gold condition better than no-context baseline)
     # MT: G1 − B2  (ChrF++: higher = better)
-    # IGT: B1 − G2 (MER: positive = gold reduced error vs baseline)
+    # IGT: B1 − G2 for MER (lower = better), G2 − B1 for higher-is-better metrics
     df["delta_mt_base"] = df["g1_chrf"] - df["b2_chrf"]
     for m in IGT_METRICS:
         c = _col(m)
-        df[f"delta_igt_{c}_base"] = df[f"b1_{c}"] - df[f"g2_{c}"]
+        if m == "morpheme_er":
+            df[f"delta_igt_{c}_base"] = df[f"b1_{c}"] - df[f"g2_{c}"]
+        else:
+            df[f"delta_igt_{c}_base"] = df[f"g2_{c}"] - df[f"b1_{c}"]
 
     # Headroom-normalised gold-vs-baseline
     # MT: (G1 − B2) / (100 − B2)
-    # IGT: (B1 − G2) / B1
+    # IGT: (B1 − G2) / B1 for MER; (G2 − B1) / (100 − B1) for higher-is-better metrics
     b2_raw = df["b2_chrf"]
     df["headroom_mt_base"] = np.where(
         (100 - b2_raw) > 1e-6, (df["g1_chrf"] - b2_raw) / (100 - b2_raw), float("nan")
@@ -272,9 +283,14 @@ def build_dataframe(
     for m in IGT_METRICS:
         c      = _col(m)
         b1_raw = df[f"b1_{c}"]
-        df[f"headroom_igt_{c}_base"] = np.where(
-            b1_raw > 1e-9, (b1_raw - df[f"g2_{c}"]) / b1_raw, float("nan")
-        )
+        if m == "morpheme_er":
+            df[f"headroom_igt_{c}_base"] = np.where(
+                b1_raw > 1e-9, (b1_raw - df[f"g2_{c}"]) / b1_raw, float("nan")
+            )
+        else:
+            df[f"headroom_igt_{c}_base"] = np.where(
+                (100 - b1_raw) > 1e-6, (df[f"g2_{c}"] - b1_raw) / (100 - b1_raw), float("nan")
+            )
 
     # Score filters (applied to baseline columns)
     n0 = len(df)

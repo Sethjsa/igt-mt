@@ -78,7 +78,9 @@ def bleu_score(
         )
         reference_corpus_length += best_match_length
     brevity_penalty: float = (
-        1.0
+        0.0
+        if candidate_corpus_length == 0
+        else 1.0
         if candidate_corpus_length > reference_corpus_length
         else math.exp(1 - (reference_corpus_length / candidate_corpus_length))
     )

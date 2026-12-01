@@ -25,9 +25,16 @@ from torch.nn import Module
 # ---------------------------------------------------------------------------
 
 def _make_gate_hook(layer_idx: int, store: dict[int, Tensor]) -> Callable:
-    """Return a forward hook that applies SiLU to gate_proj output and stores it."""
+    """Return a forward hook that applies SiLU to gate_proj output and stores it.
+
+    Architecture note (pkou Q1): Qwen3, Qwen3.5, Llama-3.1, and EuroLLM use
+    SwiGLU (SiLU gate); Gemma-4 uses GeGLU (gelu_pytorch_tanh gate). Because
+    both SiLU(x) and GELU(x) satisfy f(x) > 0 iff x > 0 for all finite x, the
+    binary firing predicate (act > 0) used in record.py is identical across all
+    five architectures.
+    """
     def hook(module: Module, inp: tuple, output: Tensor) -> None:
-        # output: [batch, seq, intermediate_size] — raw (pre-SiLU) gate values
+        # output: [batch, seq, intermediate_size] — raw (pre-activation) gate values
         store[layer_idx] = F.silu(output).detach().cpu()
     return hook
 
@@ -64,6 +71,53 @@ def gate_recording_hooks(model: Module, store: dict[int, Tensor]):
             h.remove()
 
 
+@contextmanager
+def gate_counting_hooks(model: Module, masks_holder: dict[str, dict[str, Tensor]], counts_out: dict[str, dict[int, Tensor]]):
+    """Fast GPU-side firing-count hooks for Stage 1 activation recording.
+
+    Computes `(output[0, mask, :] > 0).sum(dim=0)` directly on GPU for every
+    named mask in `masks_holder["masks"]`, returning tiny int32 `[D]` vectors
+    to CPU instead of copying the full `[1, seq, D]` float tensor (~400x less
+    PCIe traffic). Mathematically identical to `(SiLU(x) > 0)` and `(GELU(x) > 0)`
+    because both satisfy `f(x) > 0 iff x > 0` for all finite `x`.
+
+    Usage:
+        holder = {"masks": {}}
+        out = {}
+        with gate_counting_hooks(model, holder, out):
+            for inp in inputs:
+                holder["masks"] = {"main": region_mask_gpu, ...}
+                out.clear()
+                model(input_ids)
+                # out["main"][layer_idx] is a CPU int32 [D] vector
+    """
+    def _make_count_hook(layer_idx: int) -> Callable:
+        def hook(module: Module, inp: tuple, output: Tensor) -> None:
+            # output: [1, seq, intermediate_size] on GPU (raw pre-activation gate_proj)
+            active_masks = masks_holder.get("masks")
+            if not active_masks:
+                return
+            pos_out = output[0]
+            dev = pos_out.device
+            for name, m in active_masks.items():
+                if m is None:
+                    continue
+                m_dev = m if m.device == dev else m.to(dev, non_blocking=True)
+                fired = (pos_out[m_dev] > 0).sum(dim=0, dtype=torch.int32).cpu()
+                counts_out.setdefault(name, {})[layer_idx] = fired
+        return hook
+
+    handles = []
+    for i, layer in enumerate(get_layers(model)):
+        h = layer.mlp.gate_proj.register_forward_hook(_make_count_hook(i))
+        handles.append(h)
+    try:
+        yield
+    finally:
+        for h in handles:
+            h.remove()
+
+
 # ---------------------------------------------------------------------------
 # Ablation — down_proj forward_pre_hook
 # ---------------------------------------------------------------------------
@@ -85,21 +139,40 @@ def _make_ablation_pre_hook(neuron_indices: Tensor) -> Callable:
 
 @contextmanager
 def ablation_hooks(model: Module, layer_neurons: dict[int, Tensor]):
-    """Context manager: register down_proj pre-hooks for neuron ablation.
+    """Context manager: zero selected MLP channels during generation.
+
+    Uses exact in-place column zeroing of `down_proj.weight[:, indices]`
+    (mathematically identical to zeroing the input channels of `down_proj`:
+    `(x * m) @ W^T + b == x @ (W * m)^T + b`), eliminating per-token Python
+    hook overhead and `[B, seq, D]` clones during autoregressive decoding.
+    Restores the saved columns on exit. Falls back to a forward_pre_hook if
+    a layer does not expose a dense 2D `down_proj.weight`.
 
     Args:
         layer_neurons: {layer_idx → LongTensor of neuron indices to zero}
     """
-    handles = []
     layers = get_layers(model)
-    for layer_idx, indices in layer_neurons.items():
-        layer = layers[layer_idx]
-        h = layer.mlp.down_proj.register_forward_pre_hook(
-            _make_ablation_pre_hook(indices.to(next(model.parameters()).device))
-        )
-        handles.append(h)
+    saved: list[tuple[Tensor, Tensor, Tensor]] = []
+    handles = []
     try:
+        for layer_idx, indices in layer_neurons.items():
+            if len(indices) == 0:
+                continue
+            down_proj = layers[layer_idx].mlp.down_proj
+            w = getattr(down_proj, "weight", None)
+            if isinstance(w, Tensor) and w.ndim == 2:
+                idx = indices.to(device=w.device, dtype=torch.long)
+                orig_cols = w.data[:, idx].clone()
+                w.data[:, idx] = 0
+                saved.append((w.data, idx, orig_cols))
+            else:
+                h = down_proj.register_forward_pre_hook(
+                    _make_ablation_pre_hook(indices.to(next(model.parameters()).device))
+                )
+                handles.append(h)
         yield
     finally:
+        for w_data, idx, orig_cols in saved:
+            w_data[:, idx] = orig_cols
         for h in handles:
             h.remove()

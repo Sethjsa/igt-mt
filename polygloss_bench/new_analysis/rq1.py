@@ -364,6 +364,180 @@ def e3_residual_correlation(sub: pd.DataFrame, odir: Path) -> dict:
     return res
 
 
+def e3b_stem_gram_decomposition(df_raw: pd.DataFrame, odir: Path) -> dict:
+    """
+    E3b — Lexical vs. Grammatical decomposition & metric-symmetry check (RQ1).
+
+    Tests the 'glossese' construct-validity objection directly on observational
+    covariance (n=7,880, 20 models × 394 languages):
+      1. Metric symmetry: MT (ChrF++) ↔ IGT (ChrF++) vs. MT ↔ -MER (both | C).
+      2. Lexical vs. grammatical split: partial r(MT, Stem F1 | C) and
+         r(MT, Gram F1 | C), both positional and alignment-invariant bag F1.
+      3. Mutual conditional independence: r(MT, Gram F1 | C, Stem F1) vs.
+         r(MT, Stem F1 | C, Gram F1) + crossed MixedLM (1|lang)+(1|model).
+    """
+    needed = [
+        "b2_chrf", "b1_morpheme_er", "b1_chrfpp",
+        "b1_stem_f1", "b1_gram_f1", "b1_stem_f1_bag", "b1_gram_f1_bag",
+    ]
+    missing = [c for c in needed if c not in df_raw.columns]
+    if missing:
+        print(f"[rq1] E3b skipped — dataframe missing {missing}")
+        return {}
+
+    df = impute_l2v(df_raw.copy())
+    df = zscore_inplace(df, ["src_bpc", "log_params", "l2v_dist", "mpw"])
+    rhs_base = m3_formula(df) + " + C(family)"
+
+    def _partial_boot(x_col: str, y_col: str, extra: str = "", flip_sign: bool = False) -> dict:
+        cols = [x_col, y_col, "src_bpc_z", "log_params_z", "l2v_dist_z", "mpw_z", "family", "lang"]
+        if extra:
+            cols.append(extra)
+        sub = df.dropna(subset=cols).copy()
+        rhs = rhs_base if not extra else f"{rhs_base} + {extra}"
+        rx = _ols(f"{x_col} ~ {rhs}", sub).resid.values
+        ry = _ols(f"{y_col} ~ {rhs}", sub).resid.values
+        r_p, p_p = scipy_stats.pearsonr(rx, ry)
+        r_s, p_s = scipy_stats.spearmanr(rx, ry)
+
+        rng = np.random.default_rng(cfg.BOOTSTRAP_SEED)
+        langs = sub["lang"].values
+        uniq = np.unique(langs)
+        idx_by_lang = {l: np.where(langs == l)[0] for l in uniq}
+        boot = np.empty(cfg.BOOTSTRAP_B)
+        for b in range(cfg.BOOTSTRAP_B):
+            idx = np.concatenate([idx_by_lang[l] for l in rng.choice(uniq, len(uniq), replace=True)])
+            boot[b] = np.corrcoef(rx[idx], ry[idx])[0, 1]
+        lo, hi = float(np.percentile(boot, 2.5)), float(np.percentile(boot, 97.5))
+        r_val, rho_val = float(r_p), float(r_s)
+        if flip_sign:
+            r_val, rho_val, lo, hi = -r_val, -rho_val, -hi, -lo
+        return {
+            "n": int(len(sub)), "r": r_val, "ci_lo": lo, "ci_hi": hi,
+            "rho": rho_val, "p": float(p_p), "ci_excludes_0": bool(lo > 0 or hi < 0),
+        }
+
+    partial_specs = [
+        ("mt_vs_neg_mer",        "MT ↔ −MER | C",                  "b2_chrf", "b1_morpheme_er", "",               True),
+        ("mt_vs_igt_chrf",       "MT ↔ IGT ChrF++ | C",            "b2_chrf", "b1_chrfpp",      "",               False),
+        ("mt_vs_stem",           "MT ↔ Stem F1 | C",               "b2_chrf", "b1_stem_f1",     "",               False),
+        ("mt_vs_gram",           "MT ↔ Gram F1 | C",               "b2_chrf", "b1_gram_f1",     "",               False),
+        ("mt_vs_gram_ctrl_stem", "MT ↔ Gram F1 | C, Stem F1",      "b2_chrf", "b1_gram_f1",     "b1_stem_f1",     False),
+        ("mt_vs_stem_ctrl_gram", "MT ↔ Stem F1 | C, Gram F1",      "b2_chrf", "b1_stem_f1",     "b1_gram_f1",     False),
+        ("mt_vs_bag_stem",       "MT ↔ Bag Stem | C",              "b2_chrf", "b1_stem_f1_bag", "",               False),
+        ("mt_vs_bag_gram",       "MT ↔ Bag Gram | C",              "b2_chrf", "b1_gram_f1_bag", "",               False),
+        ("mt_vs_bag_gram_ctrl",  "MT ↔ Bag Gram | C, Bag Stem",    "b2_chrf", "b1_gram_f1_bag", "b1_stem_f1_bag", False),
+        ("mt_vs_bag_stem_ctrl",  "MT ↔ Bag Stem | C, Bag Gram",    "b2_chrf", "b1_stem_f1_bag", "b1_gram_f1_bag", False),
+    ]
+    partials: dict = {}
+    for key, label, x, y, extra, flip in partial_specs:
+        res = _partial_boot(x, y, extra=extra, flip_sign=flip)
+        res["label"] = label
+        partials[key] = res
+
+    # Crossed MixedLM (1|lang) + (1|model) companion
+    mixed: dict = {}
+    mixed_specs = [
+        ("igt_chrf_on_mt",       "IGT ChrF++ ~ MT",          "b1_chrfpp",      ""),
+        ("stem_on_mt",           "Stem F1 ~ MT",             "b1_stem_f1",     ""),
+        ("gram_on_mt",           "Gram F1 ~ MT",             "b1_gram_f1",     ""),
+        ("gram_on_mt_ctrl_stem", "Gram F1 ~ MT + Stem F1",   "b1_gram_f1",     "b1_stem_f1"),
+        ("bag_stem_on_mt",       "Bag Stem ~ MT",            "b1_stem_f1_bag", ""),
+        ("bag_gram_on_mt",       "Bag Gram ~ MT",            "b1_gram_f1_bag", ""),
+        ("bag_gram_on_mt_ctrl",  "Bag Gram ~ MT + Bag Stem", "b1_gram_f1_bag", "b1_stem_f1_bag"),
+    ]
+    ind_term = f" + {cfg.L2V_INDICATOR}" if (cfg.L2V_INDICATOR in df.columns and df[cfg.L2V_INDICATOR].nunique() > 1) else ""
+    for key, label, dv_col, extra_col in mixed_specs:
+        cols = [dv_col, "b2_chrf", "src_bpc_z", "log_params_z", "l2v_dist_z", "mpw_z", "lang", "model"]
+        if extra_col:
+            cols.append(extra_col)
+        if ind_term:
+            cols.append(cfg.L2V_INDICATOR)
+        sub = df.dropna(subset=cols).copy()
+        sub["y_z"] = (sub[dv_col] - sub[dv_col].mean()) / sub[dv_col].std(ddof=1)
+        sub["x_z"] = (sub["b2_chrf"] - sub["b2_chrf"].mean()) / sub["b2_chrf"].std(ddof=1)
+        rhs = f"x_z + src_bpc_z + log_params_z + l2v_dist_z + mpw_z{ind_term}"
+        if extra_col:
+            sub["e_z"] = (sub[extra_col] - sub[extra_col].mean()) / sub[extra_col].std(ddof=1)
+            rhs += " + e_z"
+        fit, re_desc = fit_mixedlm(f"y_z ~ {rhs}", sub)
+        if fit is None:
+            continue
+        r2m, r2c = nakagawa_r2(fit)
+        entry = {
+            "label": label, "re_structure": re_desc, "n": int(fit.nobs),
+            "r2_marginal": r2m, "r2_conditional": r2c,
+            "beta_mt": coef(fit, "x_z"),
+        }
+        if extra_col:
+            entry["beta_ctrl"] = coef(fit, "e_z")
+        mixed[key] = entry
+
+    # Plain-text & LaTeX tables
+    txt = ["", "=" * 82,
+           "TABLE E3b — Lexical vs. Grammatical Decomposition & Metric-Symmetry Check (RQ1)",
+           "=" * 82,
+           f"{'Partial correlation (| C = M3 + family)':<34} {'r':>7} {'95% CI':>18} {'ρ':>7} {'n':>6}",
+           "-" * 82]
+    for key, _, _, _, _, _ in partial_specs:
+        r = partials[key]
+        txt.append(f"{r['label']:<34} {r['r']:>+7.3f} [{r['ci_lo']:>+6.3f}, {r['ci_hi']:>+6.3f}] "
+                   f"{r['rho']:>+7.3f} {r['n']:>6}")
+    txt += ["", f"{'Crossed MixedLM (1|lang)+(1|model)':<34} {'β_MT':>7} {'95% CI':>18} {'p':>9} {'R²m':>6} {'R²c':>6}",
+            "-" * 82]
+    for key, _, _, _ in mixed_specs:
+        if key not in mixed:
+            continue
+        m = mixed[key]
+        b = m["beta_mt"]
+        txt.append(f"{m['label']:<34} {b['coef']:>+7.3f} [{b['ci_lo']:>+6.3f}, {b['ci_hi']:>+6.3f}] "
+                   f"{pstr(b['p']):>9} {m['r2_marginal']:>6.3f} {m['r2_conditional']:>6.3f}")
+    txt_str = "\n".join(txt)
+    print(txt_str)
+    write_text(txt_str, odir / "table_e3b_stem_gram.txt")
+
+    tex = [r"\begin{tabular}{lrrr}", r"\toprule",
+           r"Relationship (controlling for $\mathcal{C}$) & Partial $r$ & 95\% CI & Spearman $\rho$ \\",
+           r"\midrule"]
+    for key in ("mt_vs_neg_mer", "mt_vs_igt_chrf", "mt_vs_stem", "mt_vs_gram",
+                "mt_vs_stem_ctrl_gram", "mt_vs_gram_ctrl_stem",
+                "mt_vs_bag_stem_ctrl", "mt_vs_bag_gram_ctrl"):
+        r = partials[key]
+        lab = r["label"].replace("↔", r"$\leftrightarrow$").replace("−", r"$-$").replace("| C", r"$\mid \mathcal{C}$")
+        tex.append(f"{lab} & ${r['r']:+.3f}$ & $[{r['ci_lo']:+.3f}, {r['ci_hi']:+.3f}]$ & ${r['rho']:+.3f}$ \\\\")
+    tex += [r"\bottomrule", r"\end{tabular}"]
+    write_text("\n".join(tex), odir / "table_e3b_stem_gram.tex")
+
+    # Compact horizontal forest plot (Fig 1c)
+    plot_keys = [
+        ("mt_vs_neg_mer",        "−MER | C",               cfg.C_NEUTRAL),
+        ("mt_vs_igt_chrf",       "IGT ChrF++ | C",         cfg.C_NEUTRAL),
+        ("mt_vs_stem",           "Stem F1 | C",            cfg.C_LEX),
+        ("mt_vs_gram",           "Gram F1 | C",            cfg.C_GRAM),
+        ("mt_vs_stem_ctrl_gram", "Stem F1 | C, Gram",      cfg.C_LEX),
+        ("mt_vs_gram_ctrl_stem", "Gram F1 | C, Stem",      cfg.C_GRAM),
+        ("mt_vs_bag_stem_ctrl",  "Bag Stem | C, Bag Gram", cfg.C_LEX),
+        ("mt_vs_bag_gram_ctrl",  "Bag Gram | C, Bag Stem", cfg.C_GRAM),
+    ]
+    fig, ax = plt.subplots(figsize=(cfg.TEXT_WIDTH_IN * 0.82, 3.6))
+    ys = np.arange(len(plot_keys))[::-1]
+    for y, (k, lab, col) in zip(ys, plot_keys):
+        r = partials[k]
+        ax.plot([r["ci_lo"], r["ci_hi"]], [y, y], color=col, lw=2.0)
+        ax.plot(r["r"], y, "o", color=col, markersize=6.5, zorder=3)
+    ax.axvline(0.0, color="#666666", lw=1.0, ls="--")
+    ax.set_yticks(ys)
+    ax.set_yticklabels([lab for _, lab, _ in plot_keys], fontsize=10)
+    ax.set_xlabel("Partial Pearson $r$ with MT (ChrF++)")
+    ax.set_xlim(-0.22, 0.82)
+    fig.tight_layout()
+    cfg.save_fig(fig, odir, "fig1c_stem_gram_decomp")
+
+    out = {"partials": partials, "mixed": mixed}
+    save_json(out, odir / "e3b_stem_gram_decomp.json")
+    return out
+
+
 # ─────────────────────────────────────────────────────────────────────────────
 # Collinearity (appendix)
 # ─────────────────────────────────────────────────────────────────────────────
@@ -422,7 +596,8 @@ def main():
     odir = Path(args.output_dir)
     odir.mkdir(parents=True, exist_ok=True)
 
-    sub = complete_rows(load_dataframe(Path(args.dataframe) if args.dataframe else None))
+    df_raw = load_dataframe(Path(args.dataframe) if args.dataframe else None)
+    sub = complete_rows(df_raw)
 
     print("\n── E1: sequential OLS ───────────────────────────────────────────")
     e1_igt = e1_sequential_ols(sub, IGT_Z, MT_Z)
@@ -444,6 +619,9 @@ def main():
     print("\n── E3: residual correlation ─────────────────────────────────────")
     resid = e3_residual_correlation(sub, odir)
     save_json(resid, odir / "e3_residual_corr.json")
+
+    print("\n── E3b: lexical vs. grammatical decomposition & metric symmetry ─")
+    e3b_stem_gram_decomposition(df_raw, odir)
 
     save_json(vif_table(sub), odir / "vif.json")
 

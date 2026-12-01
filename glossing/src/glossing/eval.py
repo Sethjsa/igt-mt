@@ -99,6 +99,8 @@ def _f1_stems_grams(pred: List[List[str]], gold: List[List[str]]) -> dict:
     }
 
     for entry_pred, entry_gold in zip(pred, gold):
+        entry_pred = [t for t in entry_pred if t != IGT.SEP_TOKEN]
+        entry_gold = [t for t in entry_gold if t != IGT.SEP_TOKEN]
         for token_index in range(len(entry_gold)):
             # We can determine if a token is a stem or gram by checking if it is all uppercase
             token_type = "gram" if entry_gold[token_index].isupper() else "stem"
@@ -113,6 +115,11 @@ def _f1_stems_grams(pred: List[List[str]], gold: List[List[str]]) -> dict:
                 if entry_pred[token_index] == entry_gold[token_index]:
                     # Correct prediction
                     perf[token_type]["correct"] += 1
+        for token_index in range(len(entry_gold), len(entry_pred)):
+            pred_token_type = (
+                "gram" if entry_pred[token_index].isupper() else "stem"
+            )
+            perf[pred_token_type]["pred"] += 1
 
     stem_perf = {
         "prec": 0
@@ -155,32 +162,39 @@ def _f1_stems_grams(pred: List[List[str]], gold: List[List[str]]) -> dict:
 
 
 def _error_rate(preds: List[List[str]], golds: List[List[str]]) -> float:
+    try:
+        from rapidfuzz.distance import Levenshtein as _RFLev
+        _lev_dist = _RFLev.distance
+    except Exception:
+        _lev_dist = None
+
     def _normalized_edit_dist(pred: List[str], gold: List[str]):
         """DP edit distance (clamped at 1) as in https://en.wikipedia.org/wiki/Levenshtein_distance"""
         pred = [p for p in pred if p != IGT.SEP_TOKEN]
         gold = [g for g in gold if g != IGT.SEP_TOKEN]
-        if len(pred) == 0:
-            return len(gold)
-        if len(gold) == 0:
-            return len(pred)
+        lg = len(gold)
+        lp = len(pred)
+        if lg == 0:
+            return 0.0 if lp == 0 else 1.0
+        if lp == 0 or lp >= 2 * lg:
+            # Lower bound: Levenshtein(pred, gold) >= |lp - lg| >= lg → clamped to 1.0
+            return 1.0
+        if pred == gold:
+            return 0.0
 
-        dists = [[0 for _ in range(len(gold) + 1)] for _ in range(len(pred) + 1)]
+        if _lev_dist is not None:
+            d = _lev_dist(pred, gold, score_cutoff=lg)
+            return min(d / lg, 1.0)
 
-        for i in range(1, len(pred) + 1):
-            dists[i][0] = i
-        for j in range(1, len(gold) + 1):
-            dists[0][j] = j
-
-        for j in range(1, len(gold) + 1):
-            for i in range(1, len(pred) + 1):
-                subst_cost = 0 if pred[i - 1] == gold[j - 1] else 1
-                dists[i][j] = min(
-                    dists[i - 1][j] + 1,
-                    dists[i][j - 1] + 1,
-                    dists[i - 1][j - 1] + subst_cost,
-                )
-        edit_dist = dists[-1][-1] / len(gold)
-        return min(edit_dist, 1)
+        prev = list(range(lg + 1))
+        for i in range(1, lp + 1):
+            pi = pred[i - 1]
+            curr = [i] + [0] * lg
+            for j in range(1, lg + 1):
+                cost = 0 if pi == gold[j - 1] else 1
+                curr[j] = min(prev[j] + 1, curr[j - 1] + 1, prev[j - 1] + cost)
+            prev = curr
+        return min(prev[lg] / lg, 1.0)
 
     edit_dists = [_normalized_edit_dist(p, g) for p, g in zip(preds, golds)]
     return sum(edit_dists) / len(edit_dists)

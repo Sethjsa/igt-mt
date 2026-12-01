@@ -274,11 +274,25 @@ def section_b2_self_penalty(languages: set[str], odir: Path) -> dict:
     sub = sub.dropna(subset=["comet_b2", "comet_s1", "s1_chrf", "b2_chrf"])
     print(f"[rebuttal]   self-penalty subset: {len(sub)} rows")
 
-    chrf_pen = ((sub["b2_chrf"] - sub["s1_chrf"]) / sub["b2_chrf"]).to_numpy()
-    comet_pen = ((sub["comet_b2"] - sub["comet_s1"]) / sub["comet_b2"]).to_numpy()
+    sub["chrf_pen"] = (sub["b2_chrf"] - sub["s1_chrf"]) / sub["b2_chrf"]
+    sub["comet_pen"] = (sub["comet_b2"] - sub["comet_s1"]) / sub["comet_b2"]
 
-    chrf_med, chrf_lo, chrf_hi = boot_median_ci(chrf_pen)
-    comet_med, comet_lo, comet_hi = boot_median_ci(comet_pen)
+    def _cluster_boot_median_ci(frame: pd.DataFrame, col: str) -> tuple[float, float, float]:
+        langs = frame["lang"].unique()
+        by_lang = [frame.loc[frame["lang"] == lg, col].to_numpy() for lg in langs]
+        rng = np.random.default_rng(cfg.BOOTSTRAP_SEED)
+        boots = np.empty(cfg.BOOTSTRAP_B, dtype=float)
+        for b in range(cfg.BOOTSTRAP_B):
+            idx = rng.integers(0, len(langs), size=len(langs))
+            boots[b] = np.median(np.concatenate([by_lang[i] for i in idx]))
+        return (
+            float(np.median(frame[col].to_numpy())),
+            float(np.percentile(boots, 2.5)),
+            float(np.percentile(boots, 97.5)),
+        )
+
+    chrf_med, chrf_lo, chrf_hi = _cluster_boot_median_ci(sub, "chrf_pen")
+    comet_med, comet_lo, comet_hi = _cluster_boot_median_ci(sub, "comet_pen")
 
     print(f"[rebuttal]   MT self-penalty (n={len(sub)}): "
           f"chrf median={chrf_med:+.4f} [{chrf_lo:+.4f},{chrf_hi:+.4f}]   "
